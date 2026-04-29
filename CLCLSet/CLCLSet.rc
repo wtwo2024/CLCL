@@ -13,7 +13,7 @@
 #undef APSTUDIO_READONLY_SYMBOLS
 
 /////////////////////////////////////////////////////////////////////////////
-// “ú–{Œê (“ú–{) resources
+// ï¿½ï¿½ï¿½{ï¿½ï¿½ (ï¿½ï¿½ï¿½{) resources
 
 #if !defined(AFX_RESOURCE_DLL) || defined(AFX_TARG_JPN)
 LANGUAGE LANG_JAPANESE, SUBLANG_DEFAULT
@@ -52,399 +52,399 @@ END
 
 IDD_DIALOG_HISTORY DIALOGEX 0, 0, 241, 209
 STYLE DS_SETFONT | DS_MODALFRAME | WS_POPUP | WS_CAPTION | WS_SYSMENU
-CAPTION "—š—ð"
-FONT 9, "‚l‚r ‚oƒSƒVƒbƒN", 0, 0, 0x0
+CAPTION "ï¿½ï¿½ï¿½ï¿½"
+FONT 9, "ï¿½lï¿½r ï¿½oï¿½Sï¿½Vï¿½bï¿½N", 0, 0, 0x0
 BEGIN
-    LTEXT           "—š—ð‚ÉŽc‚·Œ”(&M):",IDC_STATIC,11,10,100,8
+    LTEXT           "ï¿½ï¿½ï¿½ï¿½ï¿½ÉŽcï¿½ï¿½ï¿½ï¿½ï¿½ï¿½(&M):",IDC_STATIC,11,10,100,8
     EDITTEXT        IDC_EDIT_MAX,111,7,40,13,ES_RIGHT | ES_AUTOHSCROLL | ES_NUMBER
     CONTROL         "Spin1",IDC_SPIN_MAX,"msctls_updown32",UDS_SETBUDDYINT | UDS_ALIGNRIGHT | UDS_AUTOBUDDY | UDS_ARROWKEYS | UDS_NOTHOUSANDS,201,5,11,15
-    LTEXT           "Œ",IDC_STATIC,155,11,41,10
-    LTEXT           "—š—ð‚É’Ç‰Á‚·‚é‚Ü‚Å‚ÌŽžŠÔ(&H):",IDC_STATIC,11,26,100,8
+    LTEXT           "ï¿½ï¿½",IDC_STATIC,155,11,41,10
+    LTEXT           "ï¿½ï¿½ï¿½ï¿½ï¿½É’Ç‰ï¿½ï¿½ï¿½ï¿½ï¿½Ü‚Å‚ÌŽï¿½ï¿½ï¿½(&H):",IDC_STATIC,11,26,100,8
     EDITTEXT        IDC_EDIT_ADD_INTERVAL,111,24,40,13,ES_RIGHT | ES_AUTOHSCROLL | ES_NUMBER
     CONTROL         "Spin2",IDC_SPIN_ADD_INTERVAL,"msctls_updown32",UDS_SETBUDDYINT | UDS_ALIGNRIGHT | UDS_AUTOBUDDY | UDS_ARROWKEYS | UDS_NOTHOUSANDS,201,25,11,15
-    LTEXT           "ƒ~ƒŠ•b",IDC_STATIC,155,28,41,8
-    CONTROL         "I—¹Žž‚É—š—ð‚ð•Û‘¶‚·‚é(&X)",IDC_CHECK_SAVE,"Button",BS_AUTOCHECKBOX | WS_TABSTOP,11,41,160,10
-    CONTROL         "—š—ð‚É•ÏX‚ª‚ ‚ê‚Îí‚É•Û‘¶‚·‚é(&P)",IDC_CHECK_ALWAYS_SAVE,"Button",BS_AUTOCHECKBOX | WS_TABSTOP,21,55,145,10
-    CONTROL         "—š—ð‚ðƒNƒŠƒbƒvƒ{[ƒh‚É‘—‚é‚Æíœ‚·‚é(&S)",IDC_CHECK_DELETE,"Button",BS_AUTOCHECKBOX | WS_TABSTOP,11,69,160,10
-    CONTROL         "“o˜^ƒAƒCƒeƒ€‚Í—š—ð‚ÉŽc‚³‚È‚¢(&E)",IDC_CHECK_IGNORE_REGIST_ITEM,"Button",BS_AUTOCHECKBOX | WS_TABSTOP,11,83,160,10
-    GROUPBOX        "—š—ð‚Ìd•¡ƒ`ƒFƒbƒN",IDC_STATIC,9,102,222,70
-    CONTROL         "ƒ`ƒFƒbƒN‚µ‚È‚¢(&N)",IDC_RADIO_CHECK_NO,"Button",BS_AUTORADIOBUTTON | WS_GROUP,17,114,190,10
-    CONTROL         "ÅV‚Ì‚PŒ‚Ì‚Ýƒ`ƒFƒbƒN‚·‚é(&O)",IDC_RADIO_CHECK_ONE,"Button",BS_AUTORADIOBUTTON,17,127,190,10
-    CONTROL         "‘S‚Ä‚Ì—š—ð‚ðƒ`ƒFƒbƒN‚·‚é(&A)",IDC_RADIO_CHECK_ALL,"Button",BS_AUTORADIOBUTTON,17,140,190,10
-    CONTROL         "‘S‚Ä‚Ì—š—ð‚ðƒ`ƒFƒbƒN‚µd•¡‚·‚é—š—ð‚ðíœ‚·‚é(&D)",IDC_RADIO_CHECK_ALL_DELETE,
+    LTEXT           "ï¿½~ï¿½ï¿½ï¿½b",IDC_STATIC,155,28,41,8
+    CONTROL         "ï¿½Iï¿½ï¿½ï¿½ï¿½ï¿½É—ï¿½ï¿½ï¿½ï¿½ï¿½Û‘ï¿½ï¿½ï¿½ï¿½ï¿½(&X)",IDC_CHECK_SAVE,"Button",BS_AUTOCHECKBOX | WS_TABSTOP,11,41,160,10
+    CONTROL         "ï¿½ï¿½ï¿½ï¿½ï¿½É•ÏXï¿½ï¿½ï¿½ï¿½ï¿½ï¿½Îï¿½É•Û‘ï¿½ï¿½ï¿½ï¿½ï¿½(&P)",IDC_CHECK_ALWAYS_SAVE,"Button",BS_AUTOCHECKBOX | WS_TABSTOP,21,55,145,10
+    CONTROL         "ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½Nï¿½ï¿½ï¿½bï¿½vï¿½{ï¿½[ï¿½hï¿½É‘ï¿½ï¿½ï¿½Æíœï¿½ï¿½ï¿½ï¿½(&S)",IDC_CHECK_DELETE,"Button",BS_AUTOCHECKBOX | WS_TABSTOP,11,69,160,10
+    CONTROL         "ï¿½oï¿½^ï¿½Aï¿½Cï¿½eï¿½ï¿½ï¿½Í—ï¿½ï¿½ï¿½ï¿½ÉŽcï¿½ï¿½ï¿½È‚ï¿½(&E)",IDC_CHECK_IGNORE_REGIST_ITEM,"Button",BS_AUTOCHECKBOX | WS_TABSTOP,11,83,160,10
+    GROUPBOX        "ï¿½ï¿½ï¿½ï¿½ï¿½Ìdï¿½ï¿½ï¿½`ï¿½Fï¿½bï¿½N",IDC_STATIC,9,102,222,70
+    CONTROL         "ï¿½`ï¿½Fï¿½bï¿½Nï¿½ï¿½ï¿½È‚ï¿½(&N)",IDC_RADIO_CHECK_NO,"Button",BS_AUTORADIOBUTTON | WS_GROUP,17,114,190,10
+    CONTROL         "ï¿½ÅVï¿½Ì‚Pï¿½ï¿½ï¿½Ì‚Ýƒ`ï¿½Fï¿½bï¿½Nï¿½ï¿½ï¿½ï¿½(&O)",IDC_RADIO_CHECK_ONE,"Button",BS_AUTORADIOBUTTON,17,127,190,10
+    CONTROL         "ï¿½Sï¿½Ä‚Ì—ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½`ï¿½Fï¿½bï¿½Nï¿½ï¿½ï¿½ï¿½(&A)",IDC_RADIO_CHECK_ALL,"Button",BS_AUTORADIOBUTTON,17,140,190,10
+    CONTROL         "ï¿½Sï¿½Ä‚Ì—ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½`ï¿½Fï¿½bï¿½Nï¿½ï¿½ï¿½dï¿½ï¿½ï¿½ï¿½ï¿½é—šï¿½ï¿½ï¿½ï¿½ï¿½íœï¿½ï¿½ï¿½ï¿½(&D)",IDC_RADIO_CHECK_ALL_DELETE,
                     "Button",BS_AUTORADIOBUTTON,17,153,190,10
 END
 
 IDD_DIALOG_ACTION DIALOG 0, 0, 241, 209
 STYLE DS_SETFONT | DS_MODALFRAME | WS_POPUP | WS_CAPTION | WS_SYSMENU
-CAPTION "“®ì"
-FONT 9, "‚l‚r ‚oƒSƒVƒbƒN"
+CAPTION "ï¿½ï¿½ï¿½ï¿½"
+FONT 9, "ï¿½lï¿½r ï¿½oï¿½Sï¿½Vï¿½bï¿½N"
 BEGIN
-    LTEXT           "“o˜^‚³‚ê‚Ä‚¢‚é“®ì(&S):",IDC_STATIC,10,10,200,8
+    LTEXT           "ï¿½oï¿½^ï¿½ï¿½ï¿½ï¿½Ä‚ï¿½ï¿½é“®ï¿½ï¿½(&S):",IDC_STATIC,10,10,200,8
     CONTROL         "List1",IDC_LIST_ACTION,"SysListView32",LVS_REPORT | LVS_SINGLESEL | LVS_SHOWSELALWAYS | LVS_NOSORTHEADER | WS_BORDER | WS_TABSTOP,5,20,212,165
-    CONTROL         "ã‚Ö(&U)",IDC_BUTTON_UP,"Button",BS_OWNERDRAW | WS_TABSTOP,220,70,15,15
-    CONTROL         "‰º‚Ö(&W)",IDC_BUTTON_DOWN,"Button",BS_OWNERDRAW | WS_TABSTOP,220,120,15,15
-    PUSHBUTTON      "’Ç‰Á(&A)...",IDC_BUTTON_ADD,20,190,50,14
-    PUSHBUTTON      "•ÒW(&E)...",IDC_BUTTON_EDIT,75,190,50,14
-    PUSHBUTTON      "íœ(&D)",IDC_BUTTON_DELETE,130,190,50,14
-    PUSHBUTTON      "ƒRƒs[(&C)",IDC_BUTTON_COPY,185,190,50,14
+    CONTROL         "ï¿½ï¿½ï¿½(&U)",IDC_BUTTON_UP,"Button",BS_OWNERDRAW | WS_TABSTOP,220,70,15,15
+    CONTROL         "ï¿½ï¿½ï¿½ï¿½(&W)",IDC_BUTTON_DOWN,"Button",BS_OWNERDRAW | WS_TABSTOP,220,120,15,15
+    PUSHBUTTON      "ï¿½Ç‰ï¿½(&A)...",IDC_BUTTON_ADD,20,190,50,14
+    PUSHBUTTON      "ï¿½ÒW(&E)...",IDC_BUTTON_EDIT,75,190,50,14
+    PUSHBUTTON      "ï¿½íœ(&D)",IDC_BUTTON_DELETE,130,190,50,14
+    PUSHBUTTON      "ï¿½Rï¿½sï¿½[(&C)",IDC_BUTTON_COPY,185,190,50,14
 END
 
 IDD_DIALOG_ACTION_SET DIALOG 0, 0, 265, 279
 STYLE DS_SETFONT | DS_MODALFRAME | WS_POPUP | WS_CAPTION | WS_SYSMENU
-CAPTION "“®ì‚Ì•ÒW"
-FONT 9, "‚l‚r ‚oƒSƒVƒbƒN"
+CAPTION "ï¿½ï¿½ï¿½ï¿½Ì•ÒW"
+FONT 9, "ï¿½lï¿½r ï¿½oï¿½Sï¿½Vï¿½bï¿½N"
 BEGIN
-    LTEXT           "“®ì(&A):",IDC_STATIC,5,10,55,10
+    LTEXT           "ï¿½ï¿½ï¿½ï¿½(&A):",IDC_STATIC,5,10,55,10
     COMBOBOX        IDC_COMBO_ACTION,65,5,100,115,CBS_DROPDOWNLIST | WS_VSCROLL | WS_TABSTOP
-    LTEXT           "ŒÄ‚Ño‚µ•û–@(&C):",IDC_STATIC,5,27,55,10
+    LTEXT           "ï¿½Ä‚Ñoï¿½ï¿½ï¿½ï¿½ï¿½@(&C):",IDC_STATIC,5,27,55,10
     COMBOBOX        IDC_COMBO_TYPE,65,23,100,143,CBS_DROPDOWNLIST | WS_VSCROLL | WS_TABSTOP
-    LTEXT           "ƒzƒbƒgƒL[(&H):",IDC_STATIC,5,44,55,10
+    LTEXT           "ï¿½zï¿½bï¿½gï¿½Lï¿½[(&H):",IDC_STATIC,5,44,55,10
     CONTROL         "",IDC_HOTKEY,"select_key",WS_BORDER | WS_TABSTOP,65,41,100,13
-    CONTROL         "—LŒø(&E)",IDC_CHECK_ENABLE,"Button",BS_AUTOCHECKBOX | WS_TABSTOP,170,7,85,10
-    CONTROL         "“\‚è•t‚¯(&P)",IDC_CHECK_PASTE,"Button",BS_AUTOCHECKBOX | WS_TABSTOP,170,32,85,10
-    CONTROL         "ƒLƒƒƒŒƒbƒgˆÊ’u‚É•\Ž¦(&R)",IDC_CHECK_CARET,"Button",BS_AUTOCHECKBOX | WS_TABSTOP,170,45,90,10
-    GROUPBOX        "ƒƒjƒ…[(&M)",IDC_STATIC,5,60,255,195
+    CONTROL         "ï¿½Lï¿½ï¿½(&E)",IDC_CHECK_ENABLE,"Button",BS_AUTOCHECKBOX | WS_TABSTOP,170,7,85,10
+    CONTROL         "ï¿½\ï¿½ï¿½tï¿½ï¿½(&P)",IDC_CHECK_PASTE,"Button",BS_AUTOCHECKBOX | WS_TABSTOP,170,32,85,10
+    CONTROL         "ï¿½Lï¿½ï¿½ï¿½ï¿½ï¿½bï¿½gï¿½Ê’uï¿½É•\ï¿½ï¿½(&R)",IDC_CHECK_CARET,"Button",BS_AUTOCHECKBOX | WS_TABSTOP,170,45,90,10
+    GROUPBOX        "ï¿½ï¿½ï¿½jï¿½ï¿½ï¿½[(&M)",IDC_STATIC,5,60,255,195
     CONTROL         "Tree1",IDC_TREE_MENU,"SysTreeView32",TVS_HASBUTTONS | TVS_HASLINES | TVS_DISABLEDRAGDROP | TVS_SHOWSELALWAYS | WS_BORDER | WS_TABSTOP,10,70,100,165
-    CONTROL         "ã‚Ö(&U)",IDC_BUTTON_UP,"Button",BS_OWNERDRAW | WS_TABSTOP,10,237,13,13
-    CONTROL         "‰º‚Ö(&W)",IDC_BUTTON_DOWN,"Button",BS_OWNERDRAW | WS_TABSTOP,28,237,13,13
-    PUSHBUTTON      "íœ(&D)",IDC_BUTTON_DELETE,76,237,34,13
-    LTEXT           "€–Ú(&N):",IDC_STATIC,115,70,120,10
+    CONTROL         "ï¿½ï¿½ï¿½(&U)",IDC_BUTTON_UP,"Button",BS_OWNERDRAW | WS_TABSTOP,10,237,13,13
+    CONTROL         "ï¿½ï¿½ï¿½ï¿½(&W)",IDC_BUTTON_DOWN,"Button",BS_OWNERDRAW | WS_TABSTOP,28,237,13,13
+    PUSHBUTTON      "ï¿½íœ(&D)",IDC_BUTTON_DELETE,76,237,34,13
+    LTEXT           "ï¿½ï¿½ï¿½ï¿½(&N):",IDC_STATIC,115,70,120,10
     COMBOBOX        IDC_COMBO_CONTENT,115,80,125,185,CBS_DROPDOWNLIST | WS_VSCROLL | WS_TABSTOP
-    LTEXT           "ƒ^ƒCƒgƒ‹(&T):",IDC_STATIC,115,97,120,9
+    LTEXT           "ï¿½^ï¿½Cï¿½gï¿½ï¿½(&T):",IDC_STATIC,115,97,120,9
     EDITTEXT        IDC_EDIT_TITLE,115,107,125,12,ES_AUTOHSCROLL
-    LTEXT           "ƒpƒX(&H):",IDC_STATIC_PATH,115,123,120,8
+    LTEXT           "ï¿½pï¿½X(&H):",IDC_STATIC_PATH,115,123,120,8
     EDITTEXT        IDC_EDIT_PATH,115,133,125,12,ES_AUTOHSCROLL
     PUSHBUTTON      "...",IDC_BUTTON_PATH_SELECT,242,133,12,12
-    LTEXT           "ƒRƒ}ƒ“ƒhƒ‰ƒCƒ“(&L):",IDC_STATIC,115,149,120,8
+    LTEXT           "ï¿½Rï¿½}ï¿½ï¿½ï¿½hï¿½ï¿½ï¿½Cï¿½ï¿½(&L):",IDC_STATIC,115,149,120,8
     EDITTEXT        IDC_EDIT_CMD,115,159,125,12,ES_AUTOHSCROLL
-    LTEXT           "ƒAƒCƒRƒ“ƒtƒ@ƒCƒ‹(&O):",IDC_STATIC,115,175,120,8
+    LTEXT           "ï¿½Aï¿½Cï¿½Rï¿½ï¿½ï¿½tï¿½@ï¿½Cï¿½ï¿½(&O):",IDC_STATIC,115,175,120,8
     EDITTEXT        IDC_EDIT_ICON_FILE,115,185,125,12,ES_AUTOHSCROLL
     PUSHBUTTON      "...",IDC_BUTTON_ICON_FILE_SELECT,242,185,12,12
-    LTEXT           "ƒAƒCƒRƒ“ƒCƒ“ƒfƒbƒNƒX(&I):",IDC_STATIC,115,201,120,8
+    LTEXT           "ï¿½Aï¿½Cï¿½Rï¿½ï¿½ï¿½Cï¿½ï¿½ï¿½fï¿½bï¿½Nï¿½X(&I):",IDC_STATIC,115,201,120,8
     EDITTEXT        IDC_EDIT_ICON_INDEX,115,211,40,12,ES_RIGHT | ES_AUTOHSCROLL | ES_NUMBER
     CONTROL         "Spin1",IDC_SPIN_ICON_INDEX,"msctls_updown32",UDS_SETBUDDYINT | UDS_ALIGNRIGHT | UDS_AUTOBUDDY | UDS_ARROWKEYS | UDS_NOTHOUSANDS,160,210,10,15
-    LTEXT           "•\Ž¦”ÍˆÍ(0‚ÅŽw’è‚È‚µ)(&G):",IDC_STATIC,115,227,120,8
+    LTEXT           "ï¿½\ï¿½ï¿½ï¿½Íˆï¿½(0ï¿½ÅŽwï¿½ï¿½È‚ï¿½)(&G):",IDC_STATIC,115,227,120,8
     EDITTEXT        IDC_EDIT_MIN,115,237,40,12,ES_RIGHT | ES_AUTOHSCROLL | ES_NUMBER
     CONTROL         "Spin2",IDC_SPIN_MIN,"msctls_updown32",UDS_SETBUDDYINT | UDS_ALIGNRIGHT | UDS_AUTOBUDDY | UDS_ARROWKEYS | UDS_NOTHOUSANDS,220,235,11,15
-    LTEXT           "`",IDC_STATIC,160,240,10,10
+    LTEXT           "ï¿½`",IDC_STATIC,160,240,10,10
     EDITTEXT        IDC_EDIT_MAX,172,237,40,12,ES_RIGHT | ES_AUTOHSCROLL | ES_NUMBER
     CONTROL         "Spin2",IDC_SPIN_MAX,"msctls_updown32",UDS_SETBUDDYINT | UDS_ALIGNRIGHT | UDS_AUTOBUDDY | UDS_ARROWKEYS | UDS_NOTHOUSANDS,235,235,11,15
     DEFPUSHBUTTON   "OK",IDOK,153,260,50,14
-    PUSHBUTTON      "ƒLƒƒƒ“ƒZƒ‹",IDCANCEL,209,260,50,14
+    PUSHBUTTON      "ï¿½Lï¿½ï¿½ï¿½ï¿½ï¿½Zï¿½ï¿½",IDCANCEL,209,260,50,14
 END
 
 IDD_DIALOG_SELECT_ICON DIALOG 0, 0, 207, 215
 STYLE DS_SETFONT | DS_MODALFRAME | WS_POPUP | WS_CAPTION | WS_SYSMENU
-CAPTION "ƒAƒCƒRƒ“‚Ì‘I‘ð"
-FONT 9, "‚l‚r ‚oƒSƒVƒbƒN"
+CAPTION "ï¿½Aï¿½Cï¿½Rï¿½ï¿½ï¿½Ì‘Iï¿½ï¿½"
+FONT 9, "ï¿½lï¿½r ï¿½oï¿½Sï¿½Vï¿½bï¿½N"
 BEGIN
     CONTROL         "List1",IDC_LIST_ICON,"SysListView32",LVS_SINGLESEL | LVS_SHOWSELALWAYS | LVS_AUTOARRANGE | LVS_ALIGNLEFT | WS_BORDER | WS_TABSTOP,5,25,195,165
     DEFPUSHBUTTON   "OK",IDOK,95,195,50,14
-    PUSHBUTTON      "ƒLƒƒƒ“ƒZƒ‹",IDCANCEL,150,195,50,14
+    PUSHBUTTON      "ï¿½Lï¿½ï¿½ï¿½ï¿½ï¿½Zï¿½ï¿½",IDCANCEL,150,195,50,14
     EDITTEXT        IDC_EDIT_FILE,5,5,157,12,ES_AUTOHSCROLL
-    PUSHBUTTON      "ŽQÆ(&B)...",IDC_BUTTON_BROWS,165,5,35,12
+    PUSHBUTTON      "ï¿½Qï¿½ï¿½(&B)...",IDC_BUTTON_BROWS,165,5,35,12
 END
 
 IDD_DIALOG_SELECT_FOLDER DIALOG 0, 0, 211, 195
 STYLE DS_SETFONT | DS_MODALFRAME | WS_POPUP | WS_CAPTION | WS_SYSMENU
-CAPTION "ƒtƒHƒ‹ƒ_‚Ì‘I‘ð"
-FONT 9, "‚l‚r ‚oƒSƒVƒbƒN"
+CAPTION "ï¿½tï¿½Hï¿½ï¿½ï¿½_ï¿½Ì‘Iï¿½ï¿½"
+FONT 9, "ï¿½lï¿½r ï¿½oï¿½Sï¿½Vï¿½bï¿½N"
 BEGIN
-    LTEXT           "ƒtƒHƒ‹ƒ_‚ð‘I‘ð‚µ‚Ä‚­‚¾‚³‚¢B",IDC_STATIC,5,5,203,10
+    LTEXT           "ï¿½tï¿½Hï¿½ï¿½ï¿½_ï¿½ï¿½Iï¿½ï¿½ï¿½ï¿½ï¿½Ä‚ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½B",IDC_STATIC,5,5,203,10
     CONTROL         "Tree1",IDC_TREE,"SysTreeView32",TVS_HASBUTTONS | TVS_HASLINES | TVS_DISABLEDRAGDROP | TVS_SHOWSELALWAYS | WS_BORDER | WS_TABSTOP,5,20,200,150
     DEFPUSHBUTTON   "OK",IDOK,100,175,50,14
-    PUSHBUTTON      "ƒLƒƒƒ“ƒZƒ‹",IDCANCEL,155,175,50,14
+    PUSHBUTTON      "ï¿½Lï¿½ï¿½ï¿½ï¿½ï¿½Zï¿½ï¿½",IDCANCEL,155,175,50,14
 END
 
 IDD_DIALOG_MENU DIALOG 0, 0, 241, 209
 STYLE DS_SETFONT | DS_MODALFRAME | WS_POPUP | WS_CAPTION | WS_SYSMENU
-CAPTION "ƒƒjƒ…["
-FONT 9, "‚l‚r ‚oƒSƒVƒbƒN"
+CAPTION "ï¿½ï¿½ï¿½jï¿½ï¿½ï¿½["
+FONT 9, "ï¿½lï¿½r ï¿½oï¿½Sï¿½Vï¿½bï¿½N"
 BEGIN
-    CONTROL         "ƒAƒCƒRƒ“‚ð•\Ž¦‚·‚é(&I)",IDC_CHECK_SHOW_ICON,"Button",BS_AUTOCHECKBOX | WS_TABSTOP,10,10,180,10
-    LTEXT           "ƒAƒCƒRƒ“‚ÌƒTƒCƒY(&C):",IDC_STATIC,21,24,80,11
+    CONTROL         "ï¿½Aï¿½Cï¿½Rï¿½ï¿½ï¿½ï¿½\ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½(&I)",IDC_CHECK_SHOW_ICON,"Button",BS_AUTOCHECKBOX | WS_TABSTOP,10,10,180,10
+    LTEXT           "ï¿½Aï¿½Cï¿½Rï¿½ï¿½ï¿½ÌƒTï¿½Cï¿½Y(&C):",IDC_STATIC,21,24,80,11
     EDITTEXT        IDC_EDIT_ICON_SIZE,101,22,39,13,ES_RIGHT | ES_AUTOHSCROLL | ES_NUMBER
     CONTROL         "Spin1",IDC_SPIN_ICON_SIZE,"msctls_updown32",UDS_SETBUDDYINT | UDS_ALIGNRIGHT | UDS_AUTOBUDDY | UDS_ARROWKEYS | UDS_NOTHOUSANDS,145,20,10,15
-    CONTROL         "‰æ‘œ‚ð•\Ž¦‚·‚é(&P)",IDC_CHECK_SHOW_BITMAP,"Button",BS_AUTOCHECKBOX | WS_TABSTOP,10,36,180,10
-    LTEXT           "‰æ‘œ‚ÌƒTƒCƒY(&U):",IDC_STATIC,21,50,80,11
+    CONTROL         "ï¿½æ‘œï¿½ï¿½\ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½(&P)",IDC_CHECK_SHOW_BITMAP,"Button",BS_AUTOCHECKBOX | WS_TABSTOP,10,36,180,10
+    LTEXT           "ï¿½æ‘œï¿½ÌƒTï¿½Cï¿½Y(&U):",IDC_STATIC,21,50,80,11
     EDITTEXT        IDC_EDIT_BMP_WIDTH,101,48,39,13,ES_RIGHT | ES_AUTOHSCROLL | ES_NUMBER
     CONTROL         "Spin2",IDC_SPIN_BMP_WIDTH,"msctls_updown32",UDS_SETBUDDYINT | UDS_ALIGNRIGHT | UDS_AUTOBUDDY | UDS_ARROWKEYS | UDS_NOTHOUSANDS,195,45,10,15
     LTEXT           "x",IDC_STATIC,143,50,8,8
     EDITTEXT        IDC_EDIT_BMP_HEIGHT,151,48,39,13,ES_RIGHT | ES_AUTOHSCROLL | ES_NUMBER
     CONTROL         "Spin3",IDC_SPIN_BMP_HEIGHT,"msctls_updown32",UDS_SETBUDDYINT | UDS_ALIGNRIGHT | UDS_AUTOBUDDY | UDS_ARROWKEYS | UDS_NOTHOUSANDS,210,45,11,15
-    CONTROL         "ƒc[ƒ‹ƒ`ƒbƒv‚ðo‚·(&T)",IDC_CHECK_SHOW_TOOLTIP,"Button",BS_AUTOCHECKBOX | WS_TABSTOP,10,62,180,10
-    LTEXT           "ƒc[ƒ‹ƒ`ƒbƒv‚ð•\Ž¦‚·‚é‚Ü‚Å‚ÌŽžŠÔ(&O):",IDC_STATIC,21,75,125,11
+    CONTROL         "ï¿½cï¿½[ï¿½ï¿½ï¿½`ï¿½bï¿½vï¿½ï¿½ï¿½oï¿½ï¿½(&T)",IDC_CHECK_SHOW_TOOLTIP,"Button",BS_AUTOCHECKBOX | WS_TABSTOP,10,62,180,10
+    LTEXT           "ï¿½cï¿½[ï¿½ï¿½ï¿½`ï¿½bï¿½vï¿½ï¿½\ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½Ü‚Å‚ÌŽï¿½ï¿½ï¿½(&O):",IDC_STATIC,21,75,125,11
     EDITTEXT        IDC_EDIT_SHOW_DELAY,151,74,39,13,ES_RIGHT | ES_AUTOHSCROLL | ES_NUMBER
     CONTROL         "Spin4",IDC_SPIN_SHOW_DELAY,"msctls_updown32",UDS_SETBUDDYINT | UDS_ALIGNRIGHT | UDS_AUTOBUDDY | UDS_ARROWKEYS | UDS_NOTHOUSANDS,220,75,10,15
-    LTEXT           "ƒ~ƒŠ•b",IDC_STATIC,195,77,21,10
-    CONTROL         "ƒzƒbƒgƒL[‚ð•\Ž¦‚·‚é(&H)",IDC_CHECK_SHOW_HOTKEY,"Button",BS_AUTOCHECKBOX | WS_TABSTOP,10,87,180,10
-    CONTROL         "ƒƒjƒ…[‚ª‰æ–Ê‚æ‚è‘å‚«‚¢ê‡‚ÍÜ‚è•Ô‚·(&L)",IDC_CHECK_BREAK,"Button",BS_AUTOCHECKBOX | WS_TABSTOP,10,101,180,10
-    CONTROL         "ƒƒjƒ…[‚ð‰EƒNƒŠƒbƒN‚·‚é‚Æƒc[ƒ‹ƒƒjƒ…[‚ðo‚·(&M)",IDC_CHECK_SHOW_TOOL_MENU,
+    LTEXT           "ï¿½~ï¿½ï¿½ï¿½b",IDC_STATIC,195,77,21,10
+    CONTROL         "ï¿½zï¿½bï¿½gï¿½Lï¿½[ï¿½ï¿½\ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½(&H)",IDC_CHECK_SHOW_HOTKEY,"Button",BS_AUTOCHECKBOX | WS_TABSTOP,10,87,180,10
+    CONTROL         "ï¿½ï¿½ï¿½jï¿½ï¿½ï¿½[ï¿½ï¿½ï¿½ï¿½Ê‚ï¿½ï¿½å‚«ï¿½ï¿½ï¿½ê‡ï¿½ÍÜ‚ï¿½Ô‚ï¿½(&L)",IDC_CHECK_BREAK,"Button",BS_AUTOCHECKBOX | WS_TABSTOP,10,101,180,10
+    CONTROL         "ï¿½ï¿½ï¿½jï¿½ï¿½ï¿½[ï¿½ï¿½ï¿½Eï¿½Nï¿½ï¿½ï¿½bï¿½Nï¿½ï¿½ï¿½ï¿½Æƒcï¿½[ï¿½ï¿½ï¿½ï¿½ï¿½jï¿½ï¿½ï¿½[ï¿½ï¿½ï¿½oï¿½ï¿½(&M)",IDC_CHECK_SHOW_TOOL_MENU,
                     "Button",BS_AUTOCHECKBOX | WS_TABSTOP,10,115,180,10
-    LTEXT           "ƒƒjƒ…[ƒeƒLƒXƒg‚Ì•\Ž¦Œ`Ž®(&F):",IDC_STATIC,10,135,175,10
+    LTEXT           "ï¿½ï¿½ï¿½jï¿½ï¿½ï¿½[ï¿½eï¿½Lï¿½Xï¿½gï¿½Ì•\ï¿½ï¿½ï¿½`ï¿½ï¿½(&F):",IDC_STATIC,10,135,175,10
     EDITTEXT        IDC_EDIT_TEXT_FORMAT,10,145,202,13,ES_AUTOHSCROLL
-    CONTROL         "‘I‘ð(&S)",IDC_BUTTON_FORMAT_SELECT,"Button",BS_OWNERDRAW | WS_TABSTOP,215,145,13,13
-    LTEXT           "ƒƒjƒ…[‚ÌÅ‘å•(&W):",IDC_STATIC,10,165,175,8
+    CONTROL         "ï¿½Iï¿½ï¿½(&S)",IDC_BUTTON_FORMAT_SELECT,"Button",BS_OWNERDRAW | WS_TABSTOP,215,145,13,13
+    LTEXT           "ï¿½ï¿½ï¿½jï¿½ï¿½ï¿½[ï¿½ÌÅ‘å•(&W):",IDC_STATIC,10,165,175,8
     EDITTEXT        IDC_EDIT_MAX_WIDTH,10,175,39,13,ES_RIGHT | ES_AUTOHSCROLL | ES_NUMBER
     CONTROL         "Spin5",IDC_SPIN_MAX_WIDTH,"msctls_updown32",UDS_SETBUDDYINT | UDS_ALIGNRIGHT | UDS_AUTOBUDDY | UDS_ARROWKEYS | UDS_NOTHOUSANDS,55,175,10,15
 END
 
 IDD_DIALOG_VIEWER DIALOG 0, 0, 241, 209
 STYLE DS_SETFONT | DS_MODALFRAME | WS_POPUP | WS_CAPTION | WS_SYSMENU
-CAPTION "ƒrƒ…[ƒA"
-FONT 9, "‚l‚r ‚oƒSƒVƒbƒN"
+CAPTION "ï¿½rï¿½ï¿½ï¿½[ï¿½A"
+FONT 9, "ï¿½lï¿½r ï¿½oï¿½Sï¿½Vï¿½bï¿½N"
 BEGIN
-    CONTROL         "•\Ž¦‚ðƒgƒOƒ‹‚·‚é(&T)",IDC_CHECK_TOGGLE,"Button",BS_AUTOCHECKBOX | WS_TABSTOP,10,10,145,10
-    CONTROL         "ƒNƒŠƒbƒvƒ{[ƒh‚ð“WŠJ‚µ‚Ä•\Ž¦‚·‚é(&C)",IDC_CHECK_CLIP_EXPAND,"Button",BS_AUTOCHECKBOX | WS_TABSTOP,10,23,145,10
-    CONTROL         "—š—ð‚ð“WŠJ‚µ‚Ä•\Ž¦‚·‚é(&H)",IDC_CHECK_HISTORY_EXPAND,"Button",BS_AUTOCHECKBOX | WS_TABSTOP,10,36,145,10
-    CONTROL         "“o˜^ƒAƒCƒeƒ€‚ð“WŠJ‚µ‚Ä•\Ž¦‚·‚é(&E)",IDC_CHECK_REGIST_EXPAND,"Button",BS_AUTOCHECKBOX | WS_TABSTOP,10,49,145,10
-    CONTROL         "ƒtƒHƒ‹ƒ_‚ð“WŠJ‚µ‚Ä•\Ž¦‚·‚é(&F)",IDC_CHECK_FOLDER_EXPAND,"Button",BS_AUTOCHECKBOX | WS_TABSTOP,20,62,145,11
-    GROUPBOX        "ƒcƒŠ[‚Ì•\Ž¦€–Ú‚Æ•\Ž¦‡",IDC_STATIC,10,78,220,70
-    LTEXT           "—˜—p‰Â”\‚È€–Ú(&V):",IDC_STATIC,20,90,70,8
+    CONTROL         "ï¿½\ï¿½ï¿½ï¿½ï¿½ï¿½gï¿½Oï¿½ï¿½ï¿½ï¿½ï¿½ï¿½(&T)",IDC_CHECK_TOGGLE,"Button",BS_AUTOCHECKBOX | WS_TABSTOP,10,10,145,10
+    CONTROL         "ï¿½Nï¿½ï¿½ï¿½bï¿½vï¿½{ï¿½[ï¿½hï¿½ï¿½Wï¿½Jï¿½ï¿½ï¿½Ä•\ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½(&C)",IDC_CHECK_CLIP_EXPAND,"Button",BS_AUTOCHECKBOX | WS_TABSTOP,10,23,145,10
+    CONTROL         "ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½Wï¿½Jï¿½ï¿½ï¿½Ä•\ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½(&H)",IDC_CHECK_HISTORY_EXPAND,"Button",BS_AUTOCHECKBOX | WS_TABSTOP,10,36,145,10
+    CONTROL         "ï¿½oï¿½^ï¿½Aï¿½Cï¿½eï¿½ï¿½ï¿½ï¿½Wï¿½Jï¿½ï¿½ï¿½Ä•\ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½(&E)",IDC_CHECK_REGIST_EXPAND,"Button",BS_AUTOCHECKBOX | WS_TABSTOP,10,49,145,10
+    CONTROL         "ï¿½tï¿½Hï¿½ï¿½ï¿½_ï¿½ï¿½Wï¿½Jï¿½ï¿½ï¿½Ä•\ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½(&F)",IDC_CHECK_FOLDER_EXPAND,"Button",BS_AUTOCHECKBOX | WS_TABSTOP,20,62,145,11
+    GROUPBOX        "ï¿½cï¿½ï¿½ï¿½[ï¿½Ì•\ï¿½ï¿½ï¿½ï¿½ï¿½Ú‚Æ•\ï¿½ï¿½ï¿½ï¿½",IDC_STATIC,10,78,220,70
+    LTEXT           "ï¿½ï¿½ï¿½pï¿½Â”\ï¿½Èï¿½ï¿½ï¿½(&V):",IDC_STATIC,20,90,70,8
     LISTBOX         IDC_LIST_FROM,20,100,82,40,LBS_NOINTEGRALHEIGHT | WS_VSCROLL | WS_TABSTOP
     PUSHBUTTON      "&>>",IDC_BUTTON_ADD,110,102,20,15
     PUSHBUTTON      "&<<",IDC_BUTTON_DELETE,110,122,20,15
-    LTEXT           "Œ»Ý‚Ì€–Ú(&U):",IDC_STATIC,138,90,70,10
+    LTEXT           "ï¿½ï¿½ï¿½Ý‚Ìï¿½ï¿½ï¿½(&U):",IDC_STATIC,138,90,70,10
     LISTBOX         IDC_LIST_TO,138,100,82,40,LBS_NOINTEGRALHEIGHT | WS_VSCROLL | WS_TABSTOP
-    GROUPBOX        "ƒŠƒXƒg‚ÌƒfƒtƒHƒ‹ƒg“®ì",IDC_STATIC,10,153,220,50
-    CONTROL         "ŠJ‚­(&O)",IDC_RADIO_DEF_OPEN,"Button",BS_AUTORADIOBUTTON,20,164,90,10
-    CONTROL         "ƒNƒŠƒbƒvƒ{[ƒh‚É‘—‚é(&S)",IDC_RADIO_DEF_CLIPBOARD,"Button",BS_AUTORADIOBUTTON,20,176,90,10
-    CONTROL         "–¼‘O‚ð•t‚¯‚Ä•Û‘¶(&A)",IDC_RADIO_DEF_SAVE,"Button",BS_AUTORADIOBUTTON,20,188,90,10
+    GROUPBOX        "ï¿½ï¿½ï¿½Xï¿½gï¿½Ìƒfï¿½tï¿½Hï¿½ï¿½ï¿½gï¿½ï¿½ï¿½ï¿½",IDC_STATIC,10,153,220,50
+    CONTROL         "ï¿½Jï¿½ï¿½(&O)",IDC_RADIO_DEF_OPEN,"Button",BS_AUTORADIOBUTTON,20,164,90,10
+    CONTROL         "ï¿½Nï¿½ï¿½ï¿½bï¿½vï¿½{ï¿½[ï¿½hï¿½É‘ï¿½ï¿½ï¿½(&S)",IDC_RADIO_DEF_CLIPBOARD,"Button",BS_AUTORADIOBUTTON,20,176,90,10
+    CONTROL         "ï¿½ï¿½ï¿½Oï¿½ï¿½tï¿½ï¿½ï¿½Ä•Û‘ï¿½(&A)",IDC_RADIO_DEF_SAVE,"Button",BS_AUTORADIOBUTTON,20,188,90,10
 END
 
 IDD_DIALOG_FORMAT DIALOG 0, 0, 241, 209
 STYLE DS_SETFONT | DS_MODALFRAME | WS_POPUP | WS_CAPTION | WS_SYSMENU
-CAPTION "Œ`Ž®"
-FONT 9, "‚l‚r ‚oƒSƒVƒbƒN"
+CAPTION "ï¿½`ï¿½ï¿½"
+FONT 9, "ï¿½lï¿½r ï¿½oï¿½Sï¿½Vï¿½bï¿½N"
 BEGIN
-    LTEXT           "“o˜^‚³‚ê‚Ä‚¢‚éƒNƒŠƒbƒvƒ{[ƒhŒ`Ž®(&S):",IDC_STATIC,10,10,200,8
+    LTEXT           "ï¿½oï¿½^ï¿½ï¿½ï¿½ï¿½Ä‚ï¿½ï¿½ï¿½Nï¿½ï¿½ï¿½bï¿½vï¿½{ï¿½[ï¿½hï¿½`ï¿½ï¿½(&S):",IDC_STATIC,10,10,200,8
     CONTROL         "List1",IDC_LIST_FORMAT,"SysListView32",LVS_REPORT | LVS_SINGLESEL | LVS_SHOWSELALWAYS | LVS_NOSORTHEADER | WS_BORDER | WS_TABSTOP,5,20,212,165
-    CONTROL         "ã‚Ö(&U)",IDC_BUTTON_UP,"Button",BS_OWNERDRAW | WS_TABSTOP,220,70,15,15
-    CONTROL         "‰º‚Ö(&W)",IDC_BUTTON_DOWN,"Button",BS_OWNERDRAW | WS_TABSTOP,220,120,15,15
-    PUSHBUTTON      "’Ç‰Á(&A)...",IDC_BUTTON_ADD,20,190,50,14
-    PUSHBUTTON      "•ÒW(&E)...",IDC_BUTTON_EDIT,75,190,50,14
-    PUSHBUTTON      "íœ(&D)",IDC_BUTTON_DELETE,130,190,50,14
-    PUSHBUTTON      "ƒvƒƒpƒeƒB(&P)...",IDC_BUTTON_PROP,185,190,50,14
+    CONTROL         "ï¿½ï¿½ï¿½(&U)",IDC_BUTTON_UP,"Button",BS_OWNERDRAW | WS_TABSTOP,220,70,15,15
+    CONTROL         "ï¿½ï¿½ï¿½ï¿½(&W)",IDC_BUTTON_DOWN,"Button",BS_OWNERDRAW | WS_TABSTOP,220,120,15,15
+    PUSHBUTTON      "ï¿½Ç‰ï¿½(&A)...",IDC_BUTTON_ADD,20,190,50,14
+    PUSHBUTTON      "ï¿½ÒW(&E)...",IDC_BUTTON_EDIT,75,190,50,14
+    PUSHBUTTON      "ï¿½íœ(&D)",IDC_BUTTON_DELETE,130,190,50,14
+    PUSHBUTTON      "ï¿½vï¿½ï¿½ï¿½pï¿½eï¿½B(&P)...",IDC_BUTTON_PROP,185,190,50,14
 END
 
 IDD_DIALOG_FORMAT_SET DIALOG 0, 0, 211, 129
 STYLE DS_SETFONT | DS_MODALFRAME | WS_POPUP | WS_CAPTION | WS_SYSMENU
-CAPTION "ƒNƒŠƒbƒvƒ{[ƒhŒ`Ž®‚Ì•ÒW"
-FONT 9, "‚l‚r ‚oƒSƒVƒbƒN"
+CAPTION "ï¿½Nï¿½ï¿½ï¿½bï¿½vï¿½{ï¿½[ï¿½hï¿½`ï¿½ï¿½ï¿½Ì•ÒW"
+FONT 9, "ï¿½lï¿½r ï¿½oï¿½Sï¿½Vï¿½bï¿½N"
 BEGIN
-    LTEXT           "Œ`Ž®–¼("",""‚Å‹æØ‚Á‚Ä•¡”Žw’è‰Â)(&N):",IDC_STATIC,10,10,150,10
+    LTEXT           "ï¿½`ï¿½ï¿½ï¿½ï¿½("",""ï¿½Å‹ï¿½Ø‚ï¿½ï¿½Ä•ï¿½ï¿½ï¿½ï¿½wï¿½ï¿½ï¿½)(&N):",IDC_STATIC,10,10,150,10
     EDITTEXT        IDC_EDIT_FORMAT_NAME,10,20,174,13,ES_AUTOHSCROLL
-    CONTROL         "Œ`Ž®(&F)",IDC_BUTTON_FORMAT,"Button",BS_OWNERDRAW | WS_TABSTOP,187,20,13,13
+    CONTROL         "ï¿½`ï¿½ï¿½(&F)",IDC_BUTTON_FORMAT,"Button",BS_OWNERDRAW | WS_TABSTOP,187,20,13,13
     LTEXT           "DLL(&D):",IDC_STATIC,10,45,150,10
     EDITTEXT        IDC_EDIT_LIB_PATH,10,55,152,13,ES_AUTOHSCROLL
-    PUSHBUTTON      "ŽQÆ(&B)...",IDC_BUTTON_FILE_SELECT,165,55,35,13
-    LTEXT           "ŠÖ”ƒwƒbƒ_(&H):",IDC_STATIC,10,72,150,10
+    PUSHBUTTON      "ï¿½Qï¿½ï¿½(&B)...",IDC_BUTTON_FILE_SELECT,165,55,35,13
+    LTEXT           "ï¿½Öï¿½ï¿½wï¿½bï¿½_(&H):",IDC_STATIC,10,72,150,10
     EDITTEXT        IDC_EDIT_HEADER,10,82,152,13,ES_AUTOHSCROLL | ES_READONLY
-    PUSHBUTTON      "‘I‘ð(&S)...",IDC_BUTTON_FUNC_SELECT,165,82,35,13
+    PUSHBUTTON      "ï¿½Iï¿½ï¿½(&S)...",IDC_BUTTON_FUNC_SELECT,165,82,35,13
     DEFPUSHBUTTON   "OK",IDOK,95,106,50,14
-    PUSHBUTTON      "ƒLƒƒƒ“ƒZƒ‹",IDCANCEL,150,106,50,14
+    PUSHBUTTON      "ï¿½Lï¿½ï¿½ï¿½ï¿½ï¿½Zï¿½ï¿½",IDCANCEL,150,106,50,14
 END
 
 IDD_DIALOG_SELECT_FUNC DIALOG 0, 0, 197, 179
 STYLE DS_SETFONT | DS_MODALFRAME | WS_POPUP | WS_CAPTION | WS_SYSMENU
-FONT 9, "‚l‚r ‚oƒSƒVƒbƒN"
+FONT 9, "ï¿½lï¿½r ï¿½oï¿½Sï¿½Vï¿½bï¿½N"
 BEGIN
     LTEXT           "",IDC_STATIC_MSG,5,5,185,10
     CONTROL         "List1",IDC_LIST_HEADER,"SysListView32",LVS_REPORT | LVS_SINGLESEL | LVS_SHOWSELALWAYS | LVS_NOSORTHEADER | WS_BORDER | WS_TABSTOP,5,20,185,135
     DEFPUSHBUTTON   "OK",IDOK,85,160,50,14
-    PUSHBUTTON      "ƒLƒƒƒ“ƒZƒ‹",IDCANCEL,141,160,50,14
+    PUSHBUTTON      "ï¿½Lï¿½ï¿½ï¿½ï¿½ï¿½Zï¿½ï¿½",IDCANCEL,141,160,50,14
 END
 
 IDD_DIALOG_FORMAT_PROP DIALOG 0, 0, 227, 79
 STYLE DS_SETFONT | DS_MODALFRAME | WS_POPUP | WS_CAPTION | WS_SYSMENU
-CAPTION "ƒvƒƒpƒeƒB"
-FONT 9, "‚l‚r ‚oƒSƒVƒbƒN"
+CAPTION "ï¿½vï¿½ï¿½ï¿½pï¿½eï¿½B"
+FONT 9, "ï¿½lï¿½r ï¿½oï¿½Sï¿½Vï¿½bï¿½N"
 BEGIN
-    GROUPBOX        "ƒeƒLƒXƒg",IDC_STATIC,5,5,215,50
-    LTEXT           "ƒƒjƒ…[‚Ìƒc[ƒ‹ƒ`ƒbƒv‚É•\Ž¦‚·‚éÅ‘å•¶Žš”(&M):",IDC_STATIC,15,20,185,8
+    GROUPBOX        "ï¿½eï¿½Lï¿½Xï¿½g",IDC_STATIC,5,5,215,50
+    LTEXT           "ï¿½ï¿½ï¿½jï¿½ï¿½ï¿½[ï¿½Ìƒcï¿½[ï¿½ï¿½ï¿½`ï¿½bï¿½vï¿½É•\ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½Å‘å•¶ï¿½ï¿½ï¿½ï¿½(&M):",IDC_STATIC,15,20,185,8
     EDITTEXT        IDC_EDIT_TOOLTIP_SIZE,15,30,45,13,ES_RIGHT | ES_AUTOHSCROLL | ES_NUMBER
     CONTROL         "Spin1",IDC_SPIN_TOOLTIP_SIZE,"msctls_updown32",UDS_SETBUDDYINT | UDS_ALIGNRIGHT | UDS_AUTOBUDDY | UDS_ARROWKEYS | UDS_NOTHOUSANDS,65,30,11,15
     DEFPUSHBUTTON   "OK",IDOK,115,60,50,14
-    PUSHBUTTON      "ƒLƒƒƒ“ƒZƒ‹",IDCANCEL,170,60,50,14
+    PUSHBUTTON      "ï¿½Lï¿½ï¿½ï¿½ï¿½ï¿½Zï¿½ï¿½",IDCANCEL,170,60,50,14
 END
 
 IDD_DIALOG_FILTER DIALOG 0, 0, 241, 209
 STYLE DS_SETFONT | DS_MODALFRAME | WS_POPUP | WS_CAPTION | WS_SYSMENU
-CAPTION "ƒtƒBƒ‹ƒ^"
-FONT 9, "‚l‚r ‚oƒSƒVƒbƒN"
+CAPTION "ï¿½tï¿½Bï¿½ï¿½ï¿½^"
+FONT 9, "ï¿½lï¿½r ï¿½oï¿½Sï¿½Vï¿½bï¿½N"
 BEGIN
-    CONTROL         "‚·‚×‚Ä‚ÌŒ`Ž®‚ð—š—ð‚É’Ç‰Á(&H)",IDC_RADIO_ALL_ADD,"Button",BS_AUTORADIOBUTTON | WS_GROUP,10,8,150,10
-    CONTROL         "‚·‚×‚Ä‚ÌŒ`Ž®‚ð—š—ð‚©‚çœŠO(&P)",IDC_RADIO_ALL_IGNORE,"Button",BS_AUTORADIOBUTTON,10,22,150,10
-    LTEXT           "“o˜^‚³‚ê‚Ä‚¢‚éƒtƒBƒ‹ƒ^(&S):",IDC_STATIC,10,40,200,8
+    CONTROL         "ï¿½ï¿½ï¿½×‚Ä‚ÌŒ`ï¿½ï¿½ï¿½ð—š—ï¿½ï¿½É’Ç‰ï¿½(&H)",IDC_RADIO_ALL_ADD,"Button",BS_AUTORADIOBUTTON | WS_GROUP,10,8,150,10
+    CONTROL         "ï¿½ï¿½ï¿½×‚Ä‚ÌŒ`ï¿½ï¿½ï¿½ð—š—ï¿½ï¿½ï¿½ï¿½çœï¿½O(&P)",IDC_RADIO_ALL_IGNORE,"Button",BS_AUTORADIOBUTTON,10,22,150,10
+    LTEXT           "ï¿½oï¿½^ï¿½ï¿½ï¿½ï¿½Ä‚ï¿½ï¿½ï¿½tï¿½Bï¿½ï¿½ï¿½^(&S):",IDC_STATIC,10,40,200,8
     CONTROL         "List1",IDC_LIST_FILTER,"SysListView32",LVS_REPORT | LVS_SINGLESEL | LVS_SHOWSELALWAYS | LVS_NOSORTHEADER | WS_BORDER | WS_TABSTOP,5,50,212,135
-    CONTROL         "ã‚Ö(&U)",IDC_BUTTON_UP,"Button",BS_OWNERDRAW | WS_TABSTOP,220,85,15,15
-    CONTROL         "‰º‚Ö(&W)",IDC_BUTTON_DOWN,"Button",BS_OWNERDRAW | WS_TABSTOP,220,135,15,15
-    PUSHBUTTON      "’Ç‰Á(&A)...",IDC_BUTTON_ADD,75,190,50,14
-    PUSHBUTTON      "•ÒW(&E)...",IDC_BUTTON_EDIT,130,190,50,14
-    PUSHBUTTON      "íœ(&D)",IDC_BUTTON_DELETE,185,190,50,14
+    CONTROL         "ï¿½ï¿½ï¿½(&U)",IDC_BUTTON_UP,"Button",BS_OWNERDRAW | WS_TABSTOP,220,85,15,15
+    CONTROL         "ï¿½ï¿½ï¿½ï¿½(&W)",IDC_BUTTON_DOWN,"Button",BS_OWNERDRAW | WS_TABSTOP,220,135,15,15
+    PUSHBUTTON      "ï¿½Ç‰ï¿½(&A)...",IDC_BUTTON_ADD,75,190,50,14
+    PUSHBUTTON      "ï¿½ÒW(&E)...",IDC_BUTTON_EDIT,130,190,50,14
+    PUSHBUTTON      "ï¿½íœ(&D)",IDC_BUTTON_DELETE,185,190,50,14
 END
 
 IDD_DIALOG_FILTER_SET DIALOG 0, 0, 191, 139
 STYLE DS_SETFONT | DS_MODALFRAME | WS_POPUP | WS_CAPTION | WS_SYSMENU
-CAPTION "ƒtƒBƒ‹ƒ^‚Ì•ÒW"
-FONT 9, "‚l‚r ‚oƒSƒVƒbƒN"
+CAPTION "ï¿½tï¿½Bï¿½ï¿½ï¿½^ï¿½Ì•ÒW"
+FONT 9, "ï¿½lï¿½r ï¿½oï¿½Sï¿½Vï¿½bï¿½N"
 BEGIN
-    LTEXT           "Œ`Ž®–¼("",""‚Å‹æØ‚Á‚Ä•¡”Žw’è‰Â)(&N):",IDC_STATIC,10,10,150,10
+    LTEXT           "ï¿½`ï¿½ï¿½ï¿½ï¿½("",""ï¿½Å‹ï¿½Ø‚ï¿½ï¿½Ä•ï¿½ï¿½ï¿½ï¿½wï¿½ï¿½ï¿½)(&N):",IDC_STATIC,10,10,150,10
     EDITTEXT        IDC_EDIT_FORMAT_NAME,10,20,154,13,ES_AUTOHSCROLL
-    CONTROL         "Œ`Ž®(&F)",IDC_BUTTON_FORMAT,"Button",BS_OWNERDRAW | WS_TABSTOP,167,20,13,13
-    GROUPBOX        "“®ì",IDC_STATIC,10,40,170,65
-    CONTROL         "—š—ð‚É’Ç‰Á(&A)",IDC_RADIO_ADD,"Button",BS_AUTORADIOBUTTON | WS_GROUP,20,51,65,10
-    CONTROL         "—š—ð‚©‚çœŠO(&I)",IDC_RADIO_IGNORE,"Button",BS_AUTORADIOBUTTON,20,65,65,10
-    CONTROL         "•Û‘¶‚µ‚È‚¢(&S)",IDC_CHECK_NOSAVE,"Button",BS_AUTOCHECKBOX | WS_TABSTOP,90,50,80,10
-    LTEXT           "’Ç‰Á‚Ì§ŒÀƒTƒCƒY(&L):",IDC_STATIC,90,65,80,8
+    CONTROL         "ï¿½`ï¿½ï¿½(&F)",IDC_BUTTON_FORMAT,"Button",BS_OWNERDRAW | WS_TABSTOP,167,20,13,13
+    GROUPBOX        "ï¿½ï¿½ï¿½ï¿½",IDC_STATIC,10,40,170,65
+    CONTROL         "ï¿½ï¿½ï¿½ï¿½ï¿½É’Ç‰ï¿½(&A)",IDC_RADIO_ADD,"Button",BS_AUTORADIOBUTTON | WS_GROUP,20,51,65,10
+    CONTROL         "ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½çœï¿½O(&I)",IDC_RADIO_IGNORE,"Button",BS_AUTORADIOBUTTON,20,65,65,10
+    CONTROL         "ï¿½Û‘ï¿½ï¿½ï¿½ï¿½È‚ï¿½(&S)",IDC_CHECK_NOSAVE,"Button",BS_AUTOCHECKBOX | WS_TABSTOP,90,50,80,10
+    LTEXT           "ï¿½Ç‰ï¿½ï¿½Ìï¿½ï¿½ï¿½ï¿½Tï¿½Cï¿½Y(&L):",IDC_STATIC,90,65,80,8
     EDITTEXT        IDC_EDIT_SIZE,90,75,50,13,ES_RIGHT | ES_AUTOHSCROLL | ES_NUMBER
     CONTROL         "Spin1",IDC_SPIN_SIZE,"msctls_updown32",UDS_SETBUDDYINT | UDS_ALIGNRIGHT | UDS_AUTOBUDDY | UDS_ARROWKEYS | UDS_NOTHOUSANDS,140,75,11,15
     LTEXT           "bytes",IDC_STATIC,146,79,24,10
-    LTEXT           "¦ 0 ‚Å§ŒÀ‚È‚µ",IDC_STATIC,90,92,80,8
+    LTEXT           "ï¿½ï¿½ 0 ï¿½Åï¿½ï¿½ï¿½ï¿½È‚ï¿½",IDC_STATIC,90,92,80,8
     DEFPUSHBUTTON   "OK",IDOK,75,115,50,14
-    PUSHBUTTON      "ƒLƒƒƒ“ƒZƒ‹",IDCANCEL,130,115,50,14
+    PUSHBUTTON      "ï¿½Lï¿½ï¿½ï¿½ï¿½ï¿½Zï¿½ï¿½",IDCANCEL,130,115,50,14
 END
 
 IDD_DIALOG_WINDOW DIALOG 0, 0, 241, 209
 STYLE DS_SETFONT | DS_MODALFRAME | WS_POPUP | WS_CAPTION | WS_SYSMENU
-CAPTION "ƒEƒBƒ“ƒhƒE"
-FONT 9, "‚l‚r ‚oƒSƒVƒbƒN"
+CAPTION "ï¿½Eï¿½Bï¿½ï¿½ï¿½hï¿½E"
+FONT 9, "ï¿½lï¿½r ï¿½oï¿½Sï¿½Vï¿½bï¿½N"
 BEGIN
-    LTEXT           "“o˜^‚³‚ê‚Ä‚¢‚éƒEƒBƒ“ƒhƒEÝ’è(&S):",IDC_STATIC,10,10,200,8
+    LTEXT           "ï¿½oï¿½^ï¿½ï¿½ï¿½ï¿½Ä‚ï¿½ï¿½ï¿½Eï¿½Bï¿½ï¿½ï¿½hï¿½Eï¿½Ý’ï¿½(&S):",IDC_STATIC,10,10,200,8
     CONTROL         "List1",IDC_LIST_WINDOW,"SysListView32",LVS_REPORT | LVS_SINGLESEL | LVS_SHOWSELALWAYS | LVS_NOSORTHEADER | WS_BORDER | WS_TABSTOP,5,20,212,165
-    CONTROL         "ã‚Ö(&U)",IDC_BUTTON_UP,"Button",BS_OWNERDRAW | WS_TABSTOP,220,70,15,15
-    CONTROL         "‰º‚Ö(&W)",IDC_BUTTON_DOWN,"Button",BS_OWNERDRAW | WS_TABSTOP,220,120,15,15
-    PUSHBUTTON      "’Ç‰Á(&A)...",IDC_BUTTON_ADD,75,190,50,14
-    PUSHBUTTON      "•ÒW(&E)...",IDC_BUTTON_EDIT,130,190,50,14
-    PUSHBUTTON      "íœ(&D)",IDC_BUTTON_DELETE,185,190,50,14
+    CONTROL         "ï¿½ï¿½ï¿½(&U)",IDC_BUTTON_UP,"Button",BS_OWNERDRAW | WS_TABSTOP,220,70,15,15
+    CONTROL         "ï¿½ï¿½ï¿½ï¿½(&W)",IDC_BUTTON_DOWN,"Button",BS_OWNERDRAW | WS_TABSTOP,220,120,15,15
+    PUSHBUTTON      "ï¿½Ç‰ï¿½(&A)...",IDC_BUTTON_ADD,75,190,50,14
+    PUSHBUTTON      "ï¿½ÒW(&E)...",IDC_BUTTON_EDIT,130,190,50,14
+    PUSHBUTTON      "ï¿½íœ(&D)",IDC_BUTTON_DELETE,185,190,50,14
 END
 
 IDD_DIALOG_WINDOW_SET DIALOGEX 0, 0, 227, 249
 STYLE DS_SETFONT | DS_MODALFRAME | WS_POPUP | WS_CAPTION | WS_SYSMENU
-CAPTION "ƒEƒBƒ“ƒhƒE–ˆ‚ÌÝ’è"
-FONT 9, "‚l‚r ‚oƒSƒVƒbƒN", 0, 0, 0x0
+CAPTION "ï¿½Eï¿½Bï¿½ï¿½ï¿½hï¿½Eï¿½ï¿½ï¿½ÌÝ’ï¿½"
+FONT 9, "ï¿½lï¿½r ï¿½oï¿½Sï¿½Vï¿½bï¿½N", 0, 0, 0x0
 BEGIN
-    LTEXT           "Œ»Ý‚ÌƒEƒBƒ“ƒhƒEˆê——(&W):",IDC_STATIC,5,10,170,8
+    LTEXT           "ï¿½ï¿½ï¿½Ý‚ÌƒEï¿½Bï¿½ï¿½ï¿½hï¿½Eï¿½ê——(&W):",IDC_STATIC,5,10,170,8
     CONTROL         "List1",IDC_LIST_WINDOW,"SysListView32",LVS_REPORT | LVS_SINGLESEL | LVS_SHOWSELALWAYS | LVS_SORTASCENDING | WS_BORDER | WS_TABSTOP,5,20,215,65
-    CONTROL         "‘I‘ð(&S)",IDC_BUTTON_SELECT,"Button",BS_OWNERDRAW | WS_TABSTOP,95,90,35,15
-    GROUPBOX        "•ÒW",IDC_STATIC,5,105,215,120
-    LTEXT           "ƒ^ƒCƒgƒ‹(&T):",IDC_STATIC,14,117,90,8
+    CONTROL         "ï¿½Iï¿½ï¿½(&S)",IDC_BUTTON_SELECT,"Button",BS_OWNERDRAW | WS_TABSTOP,95,90,35,15
+    GROUPBOX        "ï¿½ÒW",IDC_STATIC,5,105,215,120
+    LTEXT           "ï¿½^ï¿½Cï¿½gï¿½ï¿½(&T):",IDC_STATIC,14,117,90,8
     EDITTEXT        IDC_EDIT_TITLE,14,127,196,11,ES_AUTOHSCROLL
-    LTEXT           "ƒNƒ‰ƒX–¼(&C):",IDC_STATIC,14,141,90,8
+    LTEXT           "ï¿½Nï¿½ï¿½ï¿½Xï¿½ï¿½(&C):",IDC_STATIC,14,141,90,8
     EDITTEXT        IDC_EDIT_CLASSNAME,14,151,196,11,ES_AUTOHSCROLL
-    LTEXT           "¦ ""*"" ‚Æ ""?"" ‚ÍƒƒCƒ‹ƒhƒJ[ƒh‚É‚È‚è‚Ü‚·B",IDC_STATIC,14,166,155,8
-    CONTROL         "—š—ð‚É’Ç‰Á‚µ‚È‚¢(&I)",IDC_CHECK_IGNORE,"Button",BS_AUTOCHECKBOX | WS_TABSTOP,15,180,170,10
-    CONTROL         "ƒtƒH[ƒJƒX‚ðÝ’è‚µ‚È‚¢(&F)",IDC_CHECK_FOCUS,"Button",BS_AUTOCHECKBOX | WS_TABSTOP,15,193,170,10
-    CONTROL         "ƒc[ƒ‹‚ðƒLƒƒƒ“ƒZƒ‹‚µ‚Ä‚à“\‚è•t‚¯‚ð‚·‚é(&P)",IDC_CHECK_PASTE,"Button",BS_AUTOCHECKBOX | WS_TABSTOP,15,207,170,10
+    LTEXT           "ï¿½ï¿½ ""*"" ï¿½ï¿½ ""?"" ï¿½Íƒï¿½ï¿½Cï¿½ï¿½ï¿½hï¿½Jï¿½[ï¿½hï¿½É‚È‚ï¿½Ü‚ï¿½ï¿½B",IDC_STATIC,14,166,155,8
+    CONTROL         "ï¿½ï¿½ï¿½ï¿½ï¿½É’Ç‰ï¿½ï¿½ï¿½ï¿½È‚ï¿½(&I)",IDC_CHECK_IGNORE,"Button",BS_AUTOCHECKBOX | WS_TABSTOP,15,180,170,10
+    CONTROL         "ï¿½tï¿½Hï¿½[ï¿½Jï¿½Xï¿½ï¿½Ý’è‚µï¿½È‚ï¿½(&F)",IDC_CHECK_FOCUS,"Button",BS_AUTOCHECKBOX | WS_TABSTOP,15,193,170,10
+    CONTROL         "ï¿½cï¿½[ï¿½ï¿½ï¿½ï¿½ï¿½Lï¿½ï¿½ï¿½ï¿½ï¿½Zï¿½ï¿½ï¿½ï¿½ï¿½Ä‚ï¿½ï¿½\ï¿½ï¿½tï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½(&P)",IDC_CHECK_PASTE,"Button",BS_AUTOCHECKBOX | WS_TABSTOP,15,207,170,10
     DEFPUSHBUTTON   "OK",IDOK,115,230,50,14
-    PUSHBUTTON      "ƒLƒƒƒ“ƒZƒ‹",IDCANCEL,170,230,50,14
-    PUSHBUTTON      "XV(&U)",IDC_BUTTON_RELOAD,180,8,40,12
+    PUSHBUTTON      "ï¿½Lï¿½ï¿½ï¿½ï¿½ï¿½Zï¿½ï¿½",IDCANCEL,170,230,50,14
+    PUSHBUTTON      "ï¿½Xï¿½V(&U)",IDC_BUTTON_RELOAD,180,8,40,12
 END
 
 IDD_DIALOG_SENDKEY DIALOGEX 0, 0, 241, 209
 STYLE DS_SETFONT | DS_MODALFRAME | WS_POPUP | WS_CAPTION | WS_SYSMENU
-CAPTION "ƒL["
-FONT 9, "‚l‚r ‚oƒSƒVƒbƒN", 0, 0, 0x0
+CAPTION "ï¿½Lï¿½["
+FONT 9, "ï¿½lï¿½r ï¿½oï¿½Sï¿½Vï¿½bï¿½N", 0, 0, 0x0
 BEGIN
-    GROUPBOX        "ƒfƒtƒHƒ‹ƒg‚ÌƒL[Ý’è",IDC_STATIC,5,5,230,65
-    LTEXT           "ƒRƒs[(&C):",IDC_STATIC,15,15,50,10
+    GROUPBOX        "ï¿½fï¿½tï¿½Hï¿½ï¿½ï¿½gï¿½ÌƒLï¿½[ï¿½Ý’ï¿½",IDC_STATIC,5,5,230,65
+    LTEXT           "ï¿½Rï¿½sï¿½[(&C):",IDC_STATIC,15,15,50,10
     CONTROL         "",IDC_HOTKEY_COPY,"select_key",WS_BORDER | WS_TABSTOP,15,25,50,13
-    LTEXT           "ƒRƒs[‚Ì‘Ò‚¿ŽžŠÔ(&L):",IDC_STATIC,16,41,74,10
+    LTEXT           "ï¿½Rï¿½sï¿½[ï¿½Ì‘Ò‚ï¿½ï¿½ï¿½ï¿½ï¿½(&L):",IDC_STATIC,16,41,74,10
     EDITTEXT        IDC_EDIT_COPY_WAIT,15,51,50,13,ES_RIGHT | ES_AUTOHSCROLL | ES_NUMBER
     CONTROL         "Spin1",IDC_SPIN_COPY_WAIT,"msctls_updown32",UDS_SETBUDDYINT | UDS_ALIGNRIGHT | UDS_AUTOBUDDY | UDS_ARROWKEYS | UDS_NOTHOUSANDS,185,50,11,15
-    LTEXT           "ƒ~ƒŠ•b",IDC_STATIC,69,54,21,10
-    LTEXT           "“\‚è•t‚¯(&P):",IDC_STATIC,99,15,50,10
+    LTEXT           "ï¿½~ï¿½ï¿½ï¿½b",IDC_STATIC,69,54,21,10
+    LTEXT           "ï¿½\ï¿½ï¿½tï¿½ï¿½(&P):",IDC_STATIC,99,15,50,10
     CONTROL         "",IDC_HOTKEY_PASTE,"select_key",WS_BORDER | WS_TABSTOP,98,25,50,13
-    LTEXT           "“\‚è•t‚¯‚Ì‘Ò‚¿ŽžŠÔ(&Y):",IDC_STATIC,99,41,90,10
+    LTEXT           "ï¿½\ï¿½ï¿½tï¿½ï¿½ï¿½Ì‘Ò‚ï¿½ï¿½ï¿½ï¿½ï¿½(&Y):",IDC_STATIC,99,41,90,10
     EDITTEXT        IDC_EDIT_PASTE_WAIT,98,51,50,13,ES_RIGHT | ES_AUTOHSCROLL | ES_NUMBER
     CONTROL         "Spin2",IDC_SPIN_PASTE_WAIT,"msctls_updown32",UDS_SETBUDDYINT | UDS_ALIGNRIGHT | UDS_AUTOBUDDY | UDS_ARROWKEYS | UDS_NOTHOUSANDS,200,50,11,15
-    LTEXT           "ƒ~ƒŠ•b",IDC_STATIC,152,54,31,10
-    LTEXT           "“o˜^‚³‚ê‚Ä‚¢‚éƒL[Ý’è(&S):",IDC_STATIC,10,75,200,8
+    LTEXT           "ï¿½~ï¿½ï¿½ï¿½b",IDC_STATIC,152,54,31,10
+    LTEXT           "ï¿½oï¿½^ï¿½ï¿½ï¿½ï¿½Ä‚ï¿½ï¿½ï¿½Lï¿½[ï¿½Ý’ï¿½(&S):",IDC_STATIC,10,75,200,8
     CONTROL         "List1",IDC_LIST_SENDKEY,"SysListView32",LVS_REPORT | LVS_SINGLESEL | LVS_SHOWSELALWAYS | LVS_NOSORTHEADER | WS_BORDER | WS_TABSTOP,5,85,212,100
-    CONTROL         "ã‚Ö(&U)",IDC_BUTTON_UP,"Button",BS_OWNERDRAW | WS_TABSTOP,220,103,15,15
-    CONTROL         "‰º‚Ö(&W)",IDC_BUTTON_DOWN,"Button",BS_OWNERDRAW | WS_TABSTOP,220,152,15,15
-    PUSHBUTTON      "’Ç‰Á(&A)...",IDC_BUTTON_ADD,75,190,50,14
-    PUSHBUTTON      "•ÒW(&E)...",IDC_BUTTON_EDIT,130,190,50,14
-    PUSHBUTTON      "íœ(&D)",IDC_BUTTON_DELETE,185,190,50,14
+    CONTROL         "ï¿½ï¿½ï¿½(&U)",IDC_BUTTON_UP,"Button",BS_OWNERDRAW | WS_TABSTOP,220,103,15,15
+    CONTROL         "ï¿½ï¿½ï¿½ï¿½(&W)",IDC_BUTTON_DOWN,"Button",BS_OWNERDRAW | WS_TABSTOP,220,152,15,15
+    PUSHBUTTON      "ï¿½Ç‰ï¿½(&A)...",IDC_BUTTON_ADD,75,190,50,14
+    PUSHBUTTON      "ï¿½ÒW(&E)...",IDC_BUTTON_EDIT,130,190,50,14
+    PUSHBUTTON      "ï¿½íœ(&D)",IDC_BUTTON_DELETE,185,190,50,14
 END
 
 IDD_DIALOG_SENDKEY_SET DIALOGEX 0, 0, 227, 265
 STYLE DS_SETFONT | DS_MODALFRAME | WS_POPUP | WS_CAPTION | WS_SYSMENU
-CAPTION "ƒEƒBƒ“ƒhƒE–ˆ‚ÌƒL[Ý’è"
-FONT 9, "‚l‚r ‚oƒSƒVƒbƒN", 0, 0, 0x0
+CAPTION "ï¿½Eï¿½Bï¿½ï¿½ï¿½hï¿½Eï¿½ï¿½ï¿½ÌƒLï¿½[ï¿½Ý’ï¿½"
+FONT 9, "ï¿½lï¿½r ï¿½oï¿½Sï¿½Vï¿½bï¿½N", 0, 0, 0x0
 BEGIN
-    LTEXT           "Œ»Ý‚ÌƒEƒBƒ“ƒhƒEˆê——(&W):",IDC_STATIC,5,10,170,8
+    LTEXT           "ï¿½ï¿½ï¿½Ý‚ÌƒEï¿½Bï¿½ï¿½ï¿½hï¿½Eï¿½ê——(&W):",IDC_STATIC,5,10,170,8
     CONTROL         "List1",IDC_LIST_WINDOW,"SysListView32",LVS_REPORT | LVS_SINGLESEL | LVS_SHOWSELALWAYS | LVS_SORTASCENDING | WS_BORDER | WS_TABSTOP,5,20,215,65
-    CONTROL         "‘I‘ð(&S)",IDC_BUTTON_SELECT,"Button",BS_OWNERDRAW | WS_TABSTOP,95,90,35,15
-    GROUPBOX        "•ÒW",IDC_STATIC,5,105,215,135
-    LTEXT           "ƒ^ƒCƒgƒ‹(&T):",IDC_STATIC,14,117,90,8
+    CONTROL         "ï¿½Iï¿½ï¿½(&S)",IDC_BUTTON_SELECT,"Button",BS_OWNERDRAW | WS_TABSTOP,95,90,35,15
+    GROUPBOX        "ï¿½ÒW",IDC_STATIC,5,105,215,135
+    LTEXT           "ï¿½^ï¿½Cï¿½gï¿½ï¿½(&T):",IDC_STATIC,14,117,90,8
     EDITTEXT        IDC_EDIT_TITLE,14,127,196,11,ES_AUTOHSCROLL
-    LTEXT           "ƒNƒ‰ƒX–¼(&C):",IDC_STATIC,14,141,90,8
+    LTEXT           "ï¿½Nï¿½ï¿½ï¿½Xï¿½ï¿½(&C):",IDC_STATIC,14,141,90,8
     EDITTEXT        IDC_EDIT_CLASSNAME,14,151,196,11,ES_AUTOHSCROLL
-    LTEXT           "¦ ""*"" ‚Æ ""?"" ‚ÍƒƒCƒ‹ƒhƒJ[ƒh‚É‚È‚è‚Ü‚·B",IDC_STATIC,14,166,155,8
-    LTEXT           "ƒRƒs[(&O):",IDC_STATIC,15,182,50,10
+    LTEXT           "ï¿½ï¿½ ""*"" ï¿½ï¿½ ""?"" ï¿½Íƒï¿½ï¿½Cï¿½ï¿½ï¿½hï¿½Jï¿½[ï¿½hï¿½É‚È‚ï¿½Ü‚ï¿½ï¿½B",IDC_STATIC,14,166,155,8
+    LTEXT           "ï¿½Rï¿½sï¿½[(&O):",IDC_STATIC,15,182,50,10
     CONTROL         "",IDC_HOTKEY_COPY,"select_key",WS_BORDER | WS_TABSTOP,15,192,50,13
-    LTEXT           "ƒRƒs[‚Ì‘Ò‚¿ŽžŠÔ(&L):",IDC_STATIC,16,208,74,10
+    LTEXT           "ï¿½Rï¿½sï¿½[ï¿½Ì‘Ò‚ï¿½ï¿½ï¿½ï¿½ï¿½(&L):",IDC_STATIC,16,208,74,10
     EDITTEXT        IDC_EDIT_COPY_WAIT,15,218,50,13,ES_RIGHT | ES_AUTOHSCROLL | ES_NUMBER
     CONTROL         "Spin1",IDC_SPIN_COPY_WAIT,"msctls_updown32",UDS_SETBUDDYINT | UDS_ALIGNRIGHT | UDS_AUTOBUDDY | UDS_ARROWKEYS | UDS_NOTHOUSANDS,180,215,11,15
-    LTEXT           "ƒ~ƒŠ•b",IDC_STATIC,69,221,21,10
-    LTEXT           "“\‚è•t‚¯(&P):",IDC_STATIC,100,182,50,10
+    LTEXT           "ï¿½~ï¿½ï¿½ï¿½b",IDC_STATIC,69,221,21,10
+    LTEXT           "ï¿½\ï¿½ï¿½tï¿½ï¿½(&P):",IDC_STATIC,100,182,50,10
     CONTROL         "",IDC_HOTKEY_PASTE,"select_key",WS_BORDER | WS_TABSTOP,99,192,50,13
-    LTEXT           "“\‚è•t‚¯‚Ì‘Ò‚¿ŽžŠÔ(&Y):",IDC_STATIC,100,208,86,10
+    LTEXT           "ï¿½\ï¿½ï¿½tï¿½ï¿½ï¿½Ì‘Ò‚ï¿½ï¿½ï¿½ï¿½ï¿½(&Y):",IDC_STATIC,100,208,86,10
     EDITTEXT        IDC_EDIT_PASTE_WAIT,99,218,50,13,ES_RIGHT | ES_AUTOHSCROLL | ES_NUMBER
     CONTROL         "Spin2",IDC_SPIN_PASTE_WAIT,"msctls_updown32",UDS_SETBUDDYINT | UDS_ALIGNRIGHT | UDS_AUTOBUDDY | UDS_ARROWKEYS | UDS_NOTHOUSANDS,195,215,10,15
-    LTEXT           "ƒ~ƒŠ•b",IDC_STATIC,153,221,27,10
+    LTEXT           "ï¿½~ï¿½ï¿½ï¿½b",IDC_STATIC,153,221,27,10
     DEFPUSHBUTTON   "OK",IDOK,115,245,50,14
-    PUSHBUTTON      "ƒLƒƒƒ“ƒZƒ‹",IDCANCEL,170,245,50,14
-    PUSHBUTTON      "XV(&U)",IDC_BUTTON_RELOAD,180,8,40,12
+    PUSHBUTTON      "ï¿½Lï¿½ï¿½ï¿½ï¿½ï¿½Zï¿½ï¿½",IDCANCEL,170,245,50,14
+    PUSHBUTTON      "ï¿½Xï¿½V(&U)",IDC_BUTTON_RELOAD,180,8,40,12
 END
 
 IDD_DIALOG_TOOL DIALOG 0, 0, 241, 209
 STYLE DS_SETFONT | DS_MODALFRAME | WS_POPUP | WS_CAPTION | WS_SYSMENU
-CAPTION "ƒc[ƒ‹"
-FONT 9, "‚l‚r ‚oƒSƒVƒbƒN"
+CAPTION "ï¿½cï¿½[ï¿½ï¿½"
+FONT 9, "ï¿½lï¿½r ï¿½oï¿½Sï¿½Vï¿½bï¿½N"
 BEGIN
-    LTEXT           "“o˜^‚³‚ê‚Ä‚¢‚éƒc[ƒ‹(&S):",IDC_STATIC,10,10,200,8
+    LTEXT           "ï¿½oï¿½^ï¿½ï¿½ï¿½ï¿½Ä‚ï¿½ï¿½ï¿½cï¿½[ï¿½ï¿½(&S):",IDC_STATIC,10,10,200,8
     CONTROL         "List1",IDC_LIST_TOOL,"SysListView32",LVS_REPORT | LVS_SINGLESEL | LVS_SHOWSELALWAYS | LVS_NOSORTHEADER | WS_BORDER | WS_TABSTOP,5,20,212,165
-    CONTROL         "ã‚Ö(&U)",IDC_BUTTON_UP,"Button",BS_OWNERDRAW | WS_TABSTOP,220,70,15,15
-    CONTROL         "‰º‚Ö(&W)",IDC_BUTTON_DOWN,"Button",BS_OWNERDRAW | WS_TABSTOP,220,120,15,15
-    PUSHBUTTON      "’Ç‰Á(&A)...",IDC_BUTTON_ADD,20,190,50,14
-    PUSHBUTTON      "•ÒW(&E)...",IDC_BUTTON_EDIT,75,190,50,14
-    PUSHBUTTON      "íœ(&D)",IDC_BUTTON_DELETE,130,190,50,14
-    PUSHBUTTON      "ƒvƒƒpƒeƒB(&P)...",IDC_BUTTON_PROP,185,190,50,14
+    CONTROL         "ï¿½ï¿½ï¿½(&U)",IDC_BUTTON_UP,"Button",BS_OWNERDRAW | WS_TABSTOP,220,70,15,15
+    CONTROL         "ï¿½ï¿½ï¿½ï¿½(&W)",IDC_BUTTON_DOWN,"Button",BS_OWNERDRAW | WS_TABSTOP,220,120,15,15
+    PUSHBUTTON      "ï¿½Ç‰ï¿½(&A)...",IDC_BUTTON_ADD,20,190,50,14
+    PUSHBUTTON      "ï¿½ÒW(&E)...",IDC_BUTTON_EDIT,75,190,50,14
+    PUSHBUTTON      "ï¿½íœ(&D)",IDC_BUTTON_DELETE,130,190,50,14
+    PUSHBUTTON      "ï¿½vï¿½ï¿½ï¿½pï¿½eï¿½B(&P)...",IDC_BUTTON_PROP,185,190,50,14
 END
 
 IDD_DIALOG_TOOL_SET DIALOG 0, 0, 219, 263
 STYLE DS_SETFONT | DS_MODALFRAME | WS_POPUP | WS_CAPTION | WS_SYSMENU
-CAPTION "ƒc[ƒ‹‚Ì•ÒW"
-FONT 9, "‚l‚r ‚oƒSƒVƒbƒN"
+CAPTION "ï¿½cï¿½[ï¿½ï¿½ï¿½Ì•ÒW"
+FONT 9, "ï¿½lï¿½r ï¿½oï¿½Sï¿½Vï¿½bï¿½N"
 BEGIN
-    LTEXT           "ƒ^ƒCƒgƒ‹(&T):",IDC_STATIC,10,5,150,10
+    LTEXT           "ï¿½^ï¿½Cï¿½gï¿½ï¿½(&T):",IDC_STATIC,10,5,150,10
     EDITTEXT        IDC_EDIT_TITLE,10,15,162,13,ES_AUTOHSCROLL
-    LTEXT           "( - ‚Å‹æØ‚è)",IDC_STATIC,175,18,43,10
+    LTEXT           "( - ï¿½Å‹ï¿½Ø‚ï¿½)",IDC_STATIC,175,18,43,10
     LTEXT           "DLL(&D):",IDC_STATIC,10,34,150,10
     EDITTEXT        IDC_EDIT_LIB_PATH,10,44,162,13,ES_AUTOHSCROLL
-    PUSHBUTTON      "ŽQÆ(&B)...",IDC_BUTTON_FILE_SELECT,175,44,35,13
-    LTEXT           "ŠÖ”–¼(&F):",IDC_STATIC,10,62,150,10
+    PUSHBUTTON      "ï¿½Qï¿½ï¿½(&B)...",IDC_BUTTON_FILE_SELECT,175,44,35,13
+    LTEXT           "ï¿½Öï¿½ï¿½ï¿½(&F):",IDC_STATIC,10,62,150,10
     EDITTEXT        IDC_EDIT_HEADER,10,72,162,13,ES_AUTOHSCROLL | ES_READONLY
-    PUSHBUTTON      "‘I‘ð(&S)...",IDC_BUTTON_FUNC_SELECT,175,72,35,13
-    LTEXT           "ƒRƒ}ƒ“ƒhƒ‰ƒCƒ“(&M):",IDC_STATIC,10,88,150,10
+    PUSHBUTTON      "ï¿½Iï¿½ï¿½(&S)...",IDC_BUTTON_FUNC_SELECT,175,72,35,13
+    LTEXT           "ï¿½Rï¿½}ï¿½ï¿½ï¿½hï¿½ï¿½ï¿½Cï¿½ï¿½(&M):",IDC_STATIC,10,88,150,10
     EDITTEXT        IDC_EDIT_CMD_LINE,10,98,200,13,ES_AUTOHSCROLL
-    GROUPBOX        "ŽÀs‚·‚éƒ^ƒCƒ~ƒ“ƒO",IDC_STATIC,10,115,200,125
-    CONTROL         "“®ìƒƒjƒ…[(&A)",IDC_CHECK_MENU,"Button",BS_AUTOCHECKBOX | WS_TABSTOP,20,127,110,10
-    CONTROL         "ƒRƒs[‚Æ“\‚è•t‚¯‚ð‘—‚é(&P)",IDC_CHECK_COPY_PATE,"Button",BS_AUTOCHECKBOX | WS_TABSTOP,30,139,100,10
-    LTEXT           "ƒzƒbƒgƒL[(&K):",IDC_STATIC,135,125,50,10
+    GROUPBOX        "ï¿½ï¿½ï¿½sï¿½ï¿½ï¿½ï¿½^ï¿½Cï¿½~ï¿½ï¿½ï¿½O",IDC_STATIC,10,115,200,125
+    CONTROL         "ï¿½ï¿½ï¿½ìƒï¿½jï¿½ï¿½ï¿½[(&A)",IDC_CHECK_MENU,"Button",BS_AUTOCHECKBOX | WS_TABSTOP,20,127,110,10
+    CONTROL         "ï¿½Rï¿½sï¿½[ï¿½Æ“\ï¿½ï¿½tï¿½ï¿½ï¿½ð‘—‚ï¿½(&P)",IDC_CHECK_COPY_PATE,"Button",BS_AUTOCHECKBOX | WS_TABSTOP,30,139,100,10
+    LTEXT           "ï¿½zï¿½bï¿½gï¿½Lï¿½[(&K):",IDC_STATIC,135,125,50,10
     CONTROL         "",IDC_HOTKEY_TOOL,"select_key",WS_BORDER | WS_TABSTOP,135,136,65,13
-    CONTROL         "ƒrƒ…[ƒA‚Ìƒƒjƒ…[(&V)",IDC_CHECK_VIEWER,"Button",BS_AUTOCHECKBOX | WS_TABSTOP,20,152,165,10
-    CONTROL         "ƒrƒ…[ƒA‚ðŠJ‚¢‚½Žž(&O)",IDC_CHECK_VIEWER_OPEN,"Button",BS_AUTOCHECKBOX | WS_TABSTOP,20,164,157,10
-    CONTROL         "ƒrƒ…[ƒA‚ð•Â‚¶‚éŽž(&L)",IDC_CHECK_VIEWER_CLOSE,"Button",BS_AUTOCHECKBOX | WS_TABSTOP,20,176,157,10
-    CONTROL         "—š—ð‚Éƒf[ƒ^‚ª’Ç‰Á‚³‚ê‚½Žž(&I)",IDC_CHECK_HISTORY,"Button",BS_AUTOCHECKBOX | WS_TABSTOP,20,188,165,10
-    CONTROL         "ƒf[ƒ^‚ðƒNƒŠƒbƒvƒ{[ƒh‚É‘—‚éŽž(&C)",IDC_CHECK_CLIPBOARD,"Button",BS_AUTOCHECKBOX | WS_TABSTOP,20,200,165,10
-    CONTROL         "‹N“®Žž(&R)",IDC_CHECK_START,"Button",BS_AUTOCHECKBOX | WS_TABSTOP,20,212,165,10
-    CONTROL         "I—¹Žž(&X)",IDC_CHECK_END,"Button",BS_AUTOCHECKBOX | WS_TABSTOP,20,224,165,10
+    CONTROL         "ï¿½rï¿½ï¿½ï¿½[ï¿½Aï¿½Ìƒï¿½ï¿½jï¿½ï¿½ï¿½[(&V)",IDC_CHECK_VIEWER,"Button",BS_AUTOCHECKBOX | WS_TABSTOP,20,152,165,10
+    CONTROL         "ï¿½rï¿½ï¿½ï¿½[ï¿½Aï¿½ï¿½ï¿½Jï¿½ï¿½ï¿½ï¿½ï¿½ï¿½(&O)",IDC_CHECK_VIEWER_OPEN,"Button",BS_AUTOCHECKBOX | WS_TABSTOP,20,164,157,10
+    CONTROL         "ï¿½rï¿½ï¿½ï¿½[ï¿½Aï¿½ï¿½Â‚ï¿½ï¿½éŽž(&L)",IDC_CHECK_VIEWER_CLOSE,"Button",BS_AUTOCHECKBOX | WS_TABSTOP,20,176,157,10
+    CONTROL         "ï¿½ï¿½ï¿½ï¿½ï¿½Éƒfï¿½[ï¿½^ï¿½ï¿½ï¿½Ç‰ï¿½ï¿½ï¿½ï¿½ê‚½ï¿½ï¿½(&I)",IDC_CHECK_HISTORY,"Button",BS_AUTOCHECKBOX | WS_TABSTOP,20,188,165,10
+    CONTROL         "ï¿½fï¿½[ï¿½^ï¿½ï¿½ï¿½Nï¿½ï¿½ï¿½bï¿½vï¿½{ï¿½[ï¿½hï¿½É‘ï¿½ï¿½éŽž(&C)",IDC_CHECK_CLIPBOARD,"Button",BS_AUTOCHECKBOX | WS_TABSTOP,20,200,165,10
+    CONTROL         "ï¿½Nï¿½ï¿½ï¿½ï¿½(&R)",IDC_CHECK_START,"Button",BS_AUTOCHECKBOX | WS_TABSTOP,20,212,165,10
+    CONTROL         "ï¿½Iï¿½ï¿½ï¿½ï¿½(&X)",IDC_CHECK_END,"Button",BS_AUTOCHECKBOX | WS_TABSTOP,20,224,165,10
     DEFPUSHBUTTON   "OK",IDOK,105,245,50,14
-    PUSHBUTTON      "ƒLƒƒƒ“ƒZƒ‹",IDCANCEL,161,245,50,14
+    PUSHBUTTON      "ï¿½Lï¿½ï¿½ï¿½ï¿½ï¿½Zï¿½ï¿½",IDCANCEL,161,245,50,14
     CONTROL         "old",IDC_CHECK_OLD,"Button",BS_AUTOCHECKBOX | NOT WS_VISIBLE | WS_TABSTOP,10,245,45,10
 END
 
@@ -703,178 +703,178 @@ END
 
 STRINGTABLE
 BEGIN
-    IDS_MENU_REGIST         "“o˜^ƒAƒCƒeƒ€(&R)"
-    IDS_MENU_CANCEL         "ƒLƒƒƒ“ƒZƒ‹(&C)"
-    IDS_MENU_EXIT           "I—¹(&X)"
-    IDS_MENU_VIEWER         "ƒrƒ…[ƒA(&V)..."
-    IDS_MENU_OPTION         "ƒIƒvƒVƒ‡ƒ“(&O)..."
-    IDS_MENU_CLIPBOARD_WATCH "ƒNƒŠƒbƒvƒ{[ƒhŠÄŽ‹(&W)"
-    IDS_TREEITEM_REGIST     "“o˜^ƒAƒCƒeƒ€"
+    IDS_MENU_REGIST         "ï¿½oï¿½^ï¿½Aï¿½Cï¿½eï¿½ï¿½(&R)"
+    IDS_MENU_CANCEL         "ï¿½Lï¿½ï¿½ï¿½ï¿½ï¿½Zï¿½ï¿½(&C)"
+    IDS_MENU_EXIT           "ï¿½Iï¿½ï¿½(&X)"
+    IDS_MENU_VIEWER         "ï¿½rï¿½ï¿½ï¿½[ï¿½A(&V)..."
+    IDS_MENU_OPTION         "ï¿½Iï¿½vï¿½Vï¿½ï¿½ï¿½ï¿½(&O)..."
+    IDS_MENU_CLIPBOARD_WATCH "ï¿½Nï¿½ï¿½ï¿½bï¿½vï¿½{ï¿½[ï¿½hï¿½ÄŽï¿½(&W)"
+    IDS_TREEITEM_REGIST     "ï¿½oï¿½^ï¿½Aï¿½Cï¿½eï¿½ï¿½"
 END
 
 STRINGTABLE
 BEGIN
-    IDS_OPTION_TITLE        "CLCL - ƒIƒvƒVƒ‡ƒ“"
-    IDS_OPTION_START_ERROR  "–{‘Ì‚ÆƒIƒvƒVƒ‡ƒ“‚Ìƒo[ƒWƒ‡ƒ“‚ªˆá‚¤‚½‚ß‹N“®‚Å‚«‚Ü‚¹‚ñB"
-    IDS_OPTION_DELETE       "‘I‘ð‚µ‚Ä‚¢‚é€–Ú‚ðíœ‚µ‚Ä‚à‚æ‚ë‚µ‚¢‚Å‚·‚©H"
+    IDS_OPTION_TITLE        "CLCL - ï¿½Iï¿½vï¿½Vï¿½ï¿½ï¿½ï¿½"
+    IDS_OPTION_START_ERROR  "ï¿½{ï¿½Ì‚ÆƒIï¿½vï¿½Vï¿½ï¿½ï¿½ï¿½ï¿½Ìƒoï¿½[ï¿½Wï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½á‚¤ï¿½ï¿½ï¿½ß‹Nï¿½ï¿½ï¿½Å‚ï¿½ï¿½Ü‚ï¿½ï¿½ï¿½B"
+    IDS_OPTION_DELETE       "ï¿½Iï¿½ï¿½ï¿½ï¿½ï¿½Ä‚ï¿½ï¿½é€ï¿½Ú‚ï¿½ï¿½íœï¿½ï¿½ï¿½Ä‚ï¿½ï¿½ï¿½ë‚µï¿½ï¿½ï¿½Å‚ï¿½ï¿½ï¿½ï¿½H"
 END
 
 STRINGTABLE
 BEGIN
-    IDS_MENU_FORMAT_1       "%1d - ”Žš (10i”)"
-    IDS_MENU_FORMAT_2       "%1x - ”Žš (16i” ¬•¶Žš)"
-    IDS_MENU_FORMAT_3       "%1X - ”Žš (16i”)"
-    IDS_MENU_FORMAT_4       "%n - 1Œ…‚Ì”Žš‚ÌŒJ‚è•Ô‚µ"
-    IDS_MENU_FORMAT_5       "%a - ƒAƒ‹ƒtƒ@ƒxƒbƒg (¬•¶Žš)"
-    IDS_MENU_FORMAT_6       "%A - ƒAƒ‹ƒtƒ@ƒxƒbƒg"
-    IDS_MENU_FORMAT_7       "%b - ƒAƒ‹ƒtƒ@ƒxƒbƒg + ”Žš (¬•¶Žš)"
-    IDS_MENU_FORMAT_8       "%B - ƒAƒ‹ƒtƒ@ƒxƒbƒg + ”Žš"
-    IDS_MENU_FORMAT_9       "%c - ”Žš + ƒAƒ‹ƒtƒ@ƒxƒbƒg (¬•¶Žš)"
-    IDS_MENU_FORMAT_10      "%C - ”Žš + ƒAƒ‹ƒtƒ@ƒxƒbƒg"
-    IDS_MENU_FORMAT_11      "%t - ƒeƒLƒXƒg"
+    IDS_MENU_FORMAT_1       "%1d - ï¿½ï¿½ï¿½ï¿½ (10ï¿½iï¿½ï¿½)"
+    IDS_MENU_FORMAT_2       "%1x - ï¿½ï¿½ï¿½ï¿½ (16ï¿½iï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½)"
+    IDS_MENU_FORMAT_3       "%1X - ï¿½ï¿½ï¿½ï¿½ (16ï¿½iï¿½ï¿½)"
+    IDS_MENU_FORMAT_4       "%n - 1ï¿½ï¿½ï¿½Ìï¿½ï¿½ï¿½ï¿½ÌŒJï¿½ï¿½Ô‚ï¿½"
+    IDS_MENU_FORMAT_5       "%a - ï¿½Aï¿½ï¿½ï¿½tï¿½@ï¿½xï¿½bï¿½g (ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½)"
+    IDS_MENU_FORMAT_6       "%A - ï¿½Aï¿½ï¿½ï¿½tï¿½@ï¿½xï¿½bï¿½g"
+    IDS_MENU_FORMAT_7       "%b - ï¿½Aï¿½ï¿½ï¿½tï¿½@ï¿½xï¿½bï¿½g + ï¿½ï¿½ï¿½ï¿½ (ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½)"
+    IDS_MENU_FORMAT_8       "%B - ï¿½Aï¿½ï¿½ï¿½tï¿½@ï¿½xï¿½bï¿½g + ï¿½ï¿½ï¿½ï¿½"
+    IDS_MENU_FORMAT_9       "%c - ï¿½ï¿½ï¿½ï¿½ + ï¿½Aï¿½ï¿½ï¿½tï¿½@ï¿½xï¿½bï¿½g (ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½)"
+    IDS_MENU_FORMAT_10      "%C - ï¿½ï¿½ï¿½ï¿½ + ï¿½Aï¿½ï¿½ï¿½tï¿½@ï¿½xï¿½bï¿½g"
+    IDS_MENU_FORMAT_11      "%t - ï¿½eï¿½Lï¿½Xï¿½g"
 END
 
 STRINGTABLE
 BEGIN
-    IDS_VIEWER_CLIPBOARD    "ƒNƒŠƒbƒvƒ{[ƒh"
-    IDS_VIEWER_HISTORY      "—š—ð"
-    IDS_VIEWER_REGIST       "“o˜^ƒAƒCƒeƒ€"
+    IDS_VIEWER_CLIPBOARD    "ï¿½Nï¿½ï¿½ï¿½bï¿½vï¿½{ï¿½[ï¿½h"
+    IDS_VIEWER_HISTORY      "ï¿½ï¿½ï¿½ï¿½"
+    IDS_VIEWER_REGIST       "ï¿½oï¿½^ï¿½Aï¿½Cï¿½eï¿½ï¿½"
 END
 
 STRINGTABLE
 BEGIN
-    IDS_FORMAT_LIST_NAME    "Œ`Ž®–¼"
+    IDS_FORMAT_LIST_NAME    "ï¿½`ï¿½ï¿½ï¿½ï¿½"
     IDS_FORMAT_LIST_DLL     "DLL"
-    IDS_FORMAT_LIST_HEADER  "ŠÖ”ƒwƒbƒ_"
-    IDS_FORMAT_LIST_COMMENT "ƒRƒƒ“ƒg"
-    IDS_FORMAT_LIST_FORMAT  "‘Î‰žŒ`Ž®"
-    IDS_FORMAT_NON_PROP     "Ý’è‰Â”\‚ÈƒvƒƒpƒeƒB‚Í‚ ‚è‚Ü‚¹‚ñB"
-    IDS_FORMAT_COMMENT_TEXT "ƒeƒLƒXƒgˆ—"
-    IDS_FORMAT_COMMENT_BITMAP "‰æ‘œˆ—"
+    IDS_FORMAT_LIST_HEADER  "ï¿½Öï¿½ï¿½wï¿½bï¿½_"
+    IDS_FORMAT_LIST_COMMENT "ï¿½Rï¿½ï¿½ï¿½ï¿½ï¿½g"
+    IDS_FORMAT_LIST_FORMAT  "ï¿½Î‰ï¿½ï¿½`ï¿½ï¿½"
+    IDS_FORMAT_NON_PROP     "ï¿½Ý’ï¿½Â”\ï¿½Èƒvï¿½ï¿½ï¿½pï¿½eï¿½Bï¿½Í‚ï¿½ï¿½ï¿½Ü‚ï¿½ï¿½ï¿½B"
+    IDS_FORMAT_COMMENT_TEXT "ï¿½eï¿½Lï¿½Xï¿½gï¿½ï¿½ï¿½ï¿½"
+    IDS_FORMAT_COMMENT_BITMAP "ï¿½æ‘œï¿½ï¿½ï¿½ï¿½"
 END
 
 STRINGTABLE
 BEGIN
-    IDS_ACTION_LIST_HEAD_ACTION "“®ì"
-    IDS_ACTION_LIST_HEAD_TYPE "ŒÄ‚Ño‚µ•û–@"
-    IDS_ACTION_POPUPMEMU    "ƒƒjƒ…["
-    IDS_ACTION_VIEWER       "ƒrƒ…[ƒA"
-    IDS_ACTION_OPTION       "ƒIƒvƒVƒ‡ƒ“"
-    IDS_ACTION_CLIPBOARD_WATCH "ƒNƒŠƒbƒvƒ{[ƒhŠÄŽ‹Ø‘Ö"
-    IDS_ACTION_EXIT         "I—¹"
-    IDS_ACTION_TYPE_HOTKEY  "ƒzƒbƒgƒL["
+    IDS_ACTION_LIST_HEAD_ACTION "ï¿½ï¿½ï¿½ï¿½"
+    IDS_ACTION_LIST_HEAD_TYPE "ï¿½Ä‚Ñoï¿½ï¿½ï¿½ï¿½ï¿½@"
+    IDS_ACTION_POPUPMEMU    "ï¿½ï¿½ï¿½jï¿½ï¿½ï¿½["
+    IDS_ACTION_VIEWER       "ï¿½rï¿½ï¿½ï¿½[ï¿½A"
+    IDS_ACTION_OPTION       "ï¿½Iï¿½vï¿½Vï¿½ï¿½ï¿½ï¿½"
+    IDS_ACTION_CLIPBOARD_WATCH "ï¿½Nï¿½ï¿½ï¿½bï¿½vï¿½{ï¿½[ï¿½hï¿½ÄŽï¿½ï¿½Ø‘ï¿½"
+    IDS_ACTION_EXIT         "ï¿½Iï¿½ï¿½"
+    IDS_ACTION_TYPE_HOTKEY  "ï¿½zï¿½bï¿½gï¿½Lï¿½["
     IDS_ACTION_TYPE_CTRL_CTRL "Ctrl + Ctrl"
     IDS_ACTION_TYPE_SHIFT_SHIFT "Shift + Shift"
     IDS_ACTION_TYPE_ALT_ALT "Alt + Alt"
-    IDS_ACTION_TYPE_TRAY_LEFT "ƒ^ƒXƒNƒgƒŒƒC¶ƒNƒŠƒbƒN"
-    IDS_ACTION_TYPE_TRAY_LEFT_DBLCLK "ƒ^ƒXƒNƒgƒŒƒC¶ƒ_ƒuƒ‹ƒNƒŠƒbƒN"
-    IDS_ACTION_TYPE_TRAY_RIGHT "ƒ^ƒXƒNƒgƒŒƒC‰EƒNƒŠƒbƒN"
-    IDS_ACTION_TYPE_TRAY_RIGHT_DBLCLK "ƒ^ƒXƒNƒgƒŒƒC‰Eƒ_ƒuƒ‹ƒNƒŠƒbƒN"
-    IDS_ACTION_CONTENT_SEPARATOR "‹æØ‚è"
+    IDS_ACTION_TYPE_TRAY_LEFT "ï¿½^ï¿½Xï¿½Nï¿½gï¿½ï¿½ï¿½Cï¿½ï¿½ï¿½Nï¿½ï¿½ï¿½bï¿½N"
+    IDS_ACTION_TYPE_TRAY_LEFT_DBLCLK "ï¿½^ï¿½Xï¿½Nï¿½gï¿½ï¿½ï¿½Cï¿½ï¿½ï¿½_ï¿½uï¿½ï¿½ï¿½Nï¿½ï¿½ï¿½bï¿½N"
+    IDS_ACTION_TYPE_TRAY_RIGHT "ï¿½^ï¿½Xï¿½Nï¿½gï¿½ï¿½ï¿½Cï¿½Eï¿½Nï¿½ï¿½ï¿½bï¿½N"
+    IDS_ACTION_TYPE_TRAY_RIGHT_DBLCLK "ï¿½^ï¿½Xï¿½Nï¿½gï¿½ï¿½ï¿½Cï¿½Eï¿½_ï¿½uï¿½ï¿½ï¿½Nï¿½ï¿½ï¿½bï¿½N"
+    IDS_ACTION_CONTENT_SEPARATOR "ï¿½ï¿½Ø‚ï¿½"
 END
 
 STRINGTABLE
 BEGIN
-    IDS_ACTION_CONTENT_HISTORY "—š—ð(¸‡)"
-    IDS_ACTION_CONTENT_HISTORY_DESC "—š—ð(~‡)"
-    IDS_ACTION_CONTENT_REGIST "“o˜^ƒAƒCƒeƒ€(¸‡)"
-    IDS_ACTION_CONTENT_REGIST_DESC "“o˜^ƒAƒCƒeƒ€(~‡)"
-    IDS_ACTION_CONTENT_POPUP "ƒ|ƒbƒvƒAƒbƒvƒƒjƒ…["
-    IDS_ACTION_CONTENT_VIEWER "ƒrƒ…[ƒA"
-    IDS_ACTION_CONTENT_OPTION "ƒIƒvƒVƒ‡ƒ“"
-    IDS_ACTION_CONTENT_CLIPBOARD_WATCH "ƒNƒŠƒbƒvƒ{[ƒhŠÄŽ‹Ø‘Ö"
-    IDS_ACTION_CONTENT_TOOL "ƒc[ƒ‹"
-    IDS_ACTION_CONTENT_APP  "ŠO•”ƒAƒvƒŠƒP[ƒVƒ‡ƒ“"
-    IDS_ACTION_CONTENT_CANCEL "ƒLƒƒƒ“ƒZƒ‹"
-    IDS_ACTION_CONTENT_EXIT "I—¹"
-    IDS_ACTION_TREE_MENU    "ƒƒjƒ…["
-    IDS_ACTION_TREE_NEW     "(V‹Kì¬)"
+    IDS_ACTION_CONTENT_HISTORY "ï¿½ï¿½ï¿½ï¿½(ï¿½ï¿½ï¿½ï¿½)"
+    IDS_ACTION_CONTENT_HISTORY_DESC "ï¿½ï¿½ï¿½ï¿½(ï¿½~ï¿½ï¿½)"
+    IDS_ACTION_CONTENT_REGIST "ï¿½oï¿½^ï¿½Aï¿½Cï¿½eï¿½ï¿½(ï¿½ï¿½ï¿½ï¿½)"
+    IDS_ACTION_CONTENT_REGIST_DESC "ï¿½oï¿½^ï¿½Aï¿½Cï¿½eï¿½ï¿½(ï¿½~ï¿½ï¿½)"
+    IDS_ACTION_CONTENT_POPUP "ï¿½|ï¿½bï¿½vï¿½Aï¿½bï¿½vï¿½ï¿½ï¿½jï¿½ï¿½ï¿½["
+    IDS_ACTION_CONTENT_VIEWER "ï¿½rï¿½ï¿½ï¿½[ï¿½A"
+    IDS_ACTION_CONTENT_OPTION "ï¿½Iï¿½vï¿½Vï¿½ï¿½ï¿½ï¿½"
+    IDS_ACTION_CONTENT_CLIPBOARD_WATCH "ï¿½Nï¿½ï¿½ï¿½bï¿½vï¿½{ï¿½[ï¿½hï¿½ÄŽï¿½ï¿½Ø‘ï¿½"
+    IDS_ACTION_CONTENT_TOOL "ï¿½cï¿½[ï¿½ï¿½"
+    IDS_ACTION_CONTENT_APP  "ï¿½Oï¿½ï¿½ï¿½Aï¿½vï¿½ï¿½ï¿½Pï¿½[ï¿½Vï¿½ï¿½ï¿½ï¿½"
+    IDS_ACTION_CONTENT_CANCEL "ï¿½Lï¿½ï¿½ï¿½ï¿½ï¿½Zï¿½ï¿½"
+    IDS_ACTION_CONTENT_EXIT "ï¿½Iï¿½ï¿½"
+    IDS_ACTION_TREE_MENU    "ï¿½ï¿½ï¿½jï¿½ï¿½ï¿½["
+    IDS_ACTION_TREE_NEW     "(ï¿½Vï¿½Kï¿½ì¬)"
     IDS_ACTION_TREE_SEP     "------------------"
-    IDS_ACTION_ERR_ACTION   "u“®ìv‚ª‘I‘ð‚³‚ê‚Ä‚¢‚Ü‚¹‚ñB"
+    IDS_ACTION_ERR_ACTION   "ï¿½uï¿½ï¿½ï¿½ï¿½vï¿½ï¿½ï¿½Iï¿½ï¿½ï¿½ï¿½ï¿½ï¿½Ä‚ï¿½ï¿½Ü‚ï¿½ï¿½ï¿½B"
 END
 
 STRINGTABLE
 BEGIN
-    IDS_FILTER_LIST_NAME    "Œ`Ž®–¼"
-    IDS_FILTER_LIST_ACTION  "“®ì"
-    IDS_FILTER_LIST_SIZE    "§ŒÀƒTƒCƒY"
-    IDS_FILTER_ACTION_ADD   "’Ç‰Á"
-    IDS_FILTER_ACTION_ADD_NOSAVE "’Ç‰Á(•Û‘¶‚µ‚È‚¢)"
-    IDS_FILTER_ACTION_IGNORE "œŠO"
-    IDS_FILTER_ERR_NAME     "uŒ`Ž®–¼v‚ª“ü—Í‚³‚ê‚Ä‚¢‚Ü‚¹‚ñB"
+    IDS_FILTER_LIST_NAME    "ï¿½`ï¿½ï¿½ï¿½ï¿½"
+    IDS_FILTER_LIST_ACTION  "ï¿½ï¿½ï¿½ï¿½"
+    IDS_FILTER_LIST_SIZE    "ï¿½ï¿½ï¿½ï¿½ï¿½Tï¿½Cï¿½Y"
+    IDS_FILTER_ACTION_ADD   "ï¿½Ç‰ï¿½"
+    IDS_FILTER_ACTION_ADD_NOSAVE "ï¿½Ç‰ï¿½(ï¿½Û‘ï¿½ï¿½ï¿½ï¿½È‚ï¿½)"
+    IDS_FILTER_ACTION_IGNORE "ï¿½ï¿½ï¿½O"
+    IDS_FILTER_ERR_NAME     "ï¿½uï¿½`ï¿½ï¿½ï¿½ï¿½ï¿½vï¿½ï¿½ï¿½ï¿½ï¿½Í‚ï¿½ï¿½ï¿½Ä‚ï¿½ï¿½Ü‚ï¿½ï¿½ï¿½B"
 END
 
 STRINGTABLE
 BEGIN
-    IDS_WINDOW_LIST_TITLE   "ƒ^ƒCƒgƒ‹"
-    IDS_WINDOW_LIST_CLASSNAME "ƒNƒ‰ƒX–¼"
-    IDS_WINDOW_LIST_IGNORE  "—š—ð"
-    IDS_WINDOW_LIST_FOCUS   "ƒtƒH[ƒJƒX"
-    IDS_WINDOW_LIST_PASTE   "“\‚è•t‚¯"
-    IDS_WINDOW_LIST_IGNORE_ON "’Ç‰Á‚µ‚È‚¢"
-    IDS_WINDOW_LIST_IGNORE_OFF "’Ç‰Á‚·‚é"
-    IDS_WINDOW_LIST_FOCUS_ON "Ý’è‚µ‚È‚¢"
+    IDS_WINDOW_LIST_TITLE   "ï¿½^ï¿½Cï¿½gï¿½ï¿½"
+    IDS_WINDOW_LIST_CLASSNAME "ï¿½Nï¿½ï¿½ï¿½Xï¿½ï¿½"
+    IDS_WINDOW_LIST_IGNORE  "ï¿½ï¿½ï¿½ï¿½"
+    IDS_WINDOW_LIST_FOCUS   "ï¿½tï¿½Hï¿½[ï¿½Jï¿½X"
+    IDS_WINDOW_LIST_PASTE   "ï¿½\ï¿½ï¿½tï¿½ï¿½"
+    IDS_WINDOW_LIST_IGNORE_ON "ï¿½Ç‰ï¿½ï¿½ï¿½ï¿½È‚ï¿½"
+    IDS_WINDOW_LIST_IGNORE_OFF "ï¿½Ç‰ï¿½ï¿½ï¿½ï¿½ï¿½"
+    IDS_WINDOW_LIST_FOCUS_ON "ï¿½Ý’è‚µï¿½È‚ï¿½"
 END
 
 STRINGTABLE
 BEGIN
-    IDS_SENDKEY_LIST_TITLE  "ƒ^ƒCƒgƒ‹"
-    IDS_SENDKEY_LIST_CLASSNAME "ƒNƒ‰ƒX–¼"
-    IDS_SENDKEY_LIST_COPY   "ƒRƒs["
-    IDS_SENDKEY_LIST_PASTE  "“\‚è•t‚¯"
-    IDS_SENDKEY_ERR_INPUT   "uƒ^ƒCƒgƒ‹v‚ÆuƒNƒ‰ƒX–¼v‚Ì—¼•û‚ª“ü—Í‚³‚ê‚Ä‚¢‚Ü‚¹‚ñB"
+    IDS_SENDKEY_LIST_TITLE  "ï¿½^ï¿½Cï¿½gï¿½ï¿½"
+    IDS_SENDKEY_LIST_CLASSNAME "ï¿½Nï¿½ï¿½ï¿½Xï¿½ï¿½"
+    IDS_SENDKEY_LIST_COPY   "ï¿½Rï¿½sï¿½["
+    IDS_SENDKEY_LIST_PASTE  "ï¿½\ï¿½ï¿½tï¿½ï¿½"
+    IDS_SENDKEY_ERR_INPUT   "ï¿½uï¿½^ï¿½Cï¿½gï¿½ï¿½ï¿½vï¿½Æuï¿½Nï¿½ï¿½ï¿½Xï¿½ï¿½ï¿½vï¿½Ì—ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½Í‚ï¿½ï¿½ï¿½Ä‚ï¿½ï¿½Ü‚ï¿½ï¿½ï¿½B"
 END
 
 STRINGTABLE
 BEGIN
-    IDS_ACTION_ERR_TYPE     "uŒÄ‚Ño‚µ•û–@v‚ª‘I‘ð‚³‚ê‚Ä‚¢‚Ü‚¹‚ñB"
-    IDS_ACTION_TYPE_NOTHING "‚È‚µ"
-    IDS_ACTION_TOOL_ALL     "(‚·‚×‚Ä‚Ìƒc[ƒ‹)"
-    IDS_ACTION_TITLE_PATH   "ƒpƒX(&H):"
-    IDS_ACTION_TITLE_TOOL   "ƒc[ƒ‹(&H):"
+    IDS_ACTION_ERR_TYPE     "ï¿½uï¿½Ä‚Ñoï¿½ï¿½ï¿½ï¿½ï¿½@ï¿½vï¿½ï¿½ï¿½Iï¿½ï¿½ï¿½ï¿½ï¿½ï¿½Ä‚ï¿½ï¿½Ü‚ï¿½ï¿½ï¿½B"
+    IDS_ACTION_TYPE_NOTHING "ï¿½È‚ï¿½"
+    IDS_ACTION_TOOL_ALL     "(ï¿½ï¿½ï¿½×‚Ä‚Ìƒcï¿½[ï¿½ï¿½)"
+    IDS_ACTION_TITLE_PATH   "ï¿½pï¿½X(&H):"
+    IDS_ACTION_TITLE_TOOL   "ï¿½cï¿½[ï¿½ï¿½(&H):"
 END
 
 STRINGTABLE
 BEGIN
-    IDS_FORMAT_COMMENT_FILE "ƒhƒƒbƒvƒtƒ@ƒCƒ‹ˆ—"
-    IDS_FORMAT_SELECT_TITLE "Œ`Ž®‘I‘ð"
-    IDS_FORMAT_SELECT_MSG   "Œ`Ž®‚ð‘I‘ð‚µ‚Ä‚­‚¾‚³‚¢B"
-    IDS_FORMAT_HEAD_SELECT_TITLE "ŠÖ”ƒwƒbƒ_‘I‘ð"
-    IDS_FORMAT_HEAD_SELECT_MSG "ŠÖ”ƒwƒbƒ_‚ð‘I‘ð‚µ‚Ä‚­‚¾‚³‚¢B"
-    IDS_FORMAT_ERR_NAME     "uŒ`Ž®–¼v‚ª“ü—Í‚³‚ê‚Ä‚¢‚Ü‚¹‚ñB"
+    IDS_FORMAT_COMMENT_FILE "ï¿½hï¿½ï¿½ï¿½bï¿½vï¿½tï¿½@ï¿½Cï¿½ï¿½ï¿½ï¿½ï¿½ï¿½"
+    IDS_FORMAT_SELECT_TITLE "ï¿½`ï¿½ï¿½ï¿½Iï¿½ï¿½"
+    IDS_FORMAT_SELECT_MSG   "ï¿½`ï¿½ï¿½ï¿½ï¿½Iï¿½ï¿½ï¿½ï¿½ï¿½Ä‚ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½B"
+    IDS_FORMAT_HEAD_SELECT_TITLE "ï¿½Öï¿½ï¿½wï¿½bï¿½_ï¿½Iï¿½ï¿½"
+    IDS_FORMAT_HEAD_SELECT_MSG "ï¿½Öï¿½ï¿½wï¿½bï¿½_ï¿½ï¿½Iï¿½ï¿½ï¿½ï¿½ï¿½Ä‚ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½B"
+    IDS_FORMAT_ERR_NAME     "ï¿½uï¿½`ï¿½ï¿½ï¿½ï¿½ï¿½vï¿½ï¿½ï¿½ï¿½ï¿½Í‚ï¿½ï¿½ï¿½Ä‚ï¿½ï¿½Ü‚ï¿½ï¿½ï¿½B"
 END
 
 STRINGTABLE
 BEGIN
-    IDS_TOOL_LIST_TITLE     "ƒ^ƒCƒgƒ‹"
+    IDS_TOOL_LIST_TITLE     "ï¿½^ï¿½Cï¿½gï¿½ï¿½"
     IDS_TOOL_LIST_DLL       "DLL"
-    IDS_TOOL_LIST_FUNC      "ŠÖ”–¼"
-    IDS_TOOL_LIST_CMD_LINE  "ƒRƒ}ƒ“ƒhƒ‰ƒCƒ“"
-    IDS_TOOL_LIST_HOTKEY    "ƒzƒbƒgƒL["
-    IDS_TOOL_SELECT_TITLE   "ƒc[ƒ‹‘I‘ð"
-    IDS_TOOL_SELECT_MSG     "ƒc[ƒ‹‚ð‘I‘ð‚µ‚Ä‚­‚¾‚³‚¢B"
-    IDS_TOOL_NON_PROP       "Ý’è‰Â”\‚ÈƒvƒƒpƒeƒB‚Í‚ ‚è‚Ü‚¹‚ñB"
+    IDS_TOOL_LIST_FUNC      "ï¿½Öï¿½ï¿½ï¿½"
+    IDS_TOOL_LIST_CMD_LINE  "ï¿½Rï¿½}ï¿½ï¿½ï¿½hï¿½ï¿½ï¿½Cï¿½ï¿½"
+    IDS_TOOL_LIST_HOTKEY    "ï¿½zï¿½bï¿½gï¿½Lï¿½["
+    IDS_TOOL_SELECT_TITLE   "ï¿½cï¿½[ï¿½ï¿½ï¿½Iï¿½ï¿½"
+    IDS_TOOL_SELECT_MSG     "ï¿½cï¿½[ï¿½ï¿½ï¿½ï¿½Iï¿½ï¿½ï¿½ï¿½ï¿½Ä‚ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½B"
+    IDS_TOOL_NON_PROP       "ï¿½Ý’ï¿½Â”\ï¿½Èƒvï¿½ï¿½ï¿½pï¿½eï¿½Bï¿½Í‚ï¿½ï¿½ï¿½Ü‚ï¿½ï¿½ï¿½B"
 END
 
 STRINGTABLE
 BEGIN
-    IDS_TOOL_ERR_TITLE      "uƒ^ƒCƒgƒ‹v‚ª“ü—Í‚³‚ê‚Ä‚¢‚Ü‚¹‚ñB"
+    IDS_TOOL_ERR_TITLE      "ï¿½uï¿½^ï¿½Cï¿½gï¿½ï¿½ï¿½vï¿½ï¿½ï¿½ï¿½ï¿½Í‚ï¿½ï¿½ï¿½Ä‚ï¿½ï¿½Ü‚ï¿½ï¿½ï¿½B"
 END
 
 STRINGTABLE
 BEGIN
-    IDS_WINDOW_LIST_FOCUS_OFF "Ý’è‚·‚é"
-    IDS_WINDOW_LIST_PASTE_ON "‚·‚é"
-    IDS_WINDOW_LIST_PASTE_OFF "‚µ‚È‚¢"
-    IDS_WINDOW_ERR_INPUT    "uƒ^ƒCƒgƒ‹v‚ÆuƒNƒ‰ƒX–¼v‚Ì—¼•û‚ª“ü—Í‚³‚ê‚Ä‚¢‚Ü‚¹‚ñB"
+    IDS_WINDOW_LIST_FOCUS_OFF "ï¿½Ý’è‚·ï¿½ï¿½"
+    IDS_WINDOW_LIST_PASTE_ON "ï¿½ï¿½ï¿½ï¿½"
+    IDS_WINDOW_LIST_PASTE_OFF "ï¿½ï¿½ï¿½È‚ï¿½"
+    IDS_WINDOW_ERR_INPUT    "ï¿½uï¿½^ï¿½Cï¿½gï¿½ï¿½ï¿½vï¿½Æuï¿½Nï¿½ï¿½ï¿½Xï¿½ï¿½ï¿½vï¿½Ì—ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½Í‚ï¿½ï¿½ï¿½Ä‚ï¿½ï¿½Ü‚ï¿½ï¿½ï¿½B"
 END
 
-#endif    // “ú–{Œê (“ú–{) resources
+#endif    // ï¿½ï¿½ï¿½{ï¿½ï¿½ (ï¿½ï¿½ï¿½{) resources
 /////////////////////////////////////////////////////////////////////////////
 
 
 /////////////////////////////////////////////////////////////////////////////
-// ‰pŒê (•Ä‘) resources
+// ï¿½pï¿½ï¿½ (ï¿½Äï¿½) resources
 
 #if !defined(AFX_RESOURCE_DLL) || defined(AFX_TARG_ENU)
 LANGUAGE LANG_ENGLISH, SUBLANG_ENGLISH_US
@@ -1685,9 +1685,605 @@ BEGIN
     IDS_WINDOW_ERR_INPUT    "You must type ""Title"" and ""Class name."""
 END
 
-#endif    // ‰pŒê (•Ä‘) resources
+#endif    // è‹±èªž (ç±³å›½) resources
 /////////////////////////////////////////////////////////////////////////////
 
+
+/////////////////////////////////////////////////////////////////////////////
+// ä¸­æ–‡ (ä¸­å›½) resources
+
+#if !defined(AFX_RESOURCE_DLL) || defined(AFX_TARG_CHS)
+LANGUAGE LANG_CHINESE, SUBLANG_CHINESE_SIMPLIFIED
+#pragma code_page(936)
+
+/////////////////////////////////////////////////////////////////////////////
+//
+// Dialog
+//
+
+IDD_DIALOG_HISTORY DIALOGEX 0, 0, 273, 225
+STYLE DS_SETFONT | DS_MODALFRAME | WS_POPUP | WS_CAPTION | WS_SYSMENU
+CAPTION "åŽ†å²è®°å½•"
+FONT 9, "å¾®è½¯é›…é»‘", 0, 0, 0x0
+BEGIN
+    LTEXT           "æœ€å¤§é¡¹ç›®æ•°(&M):",IDC_STATIC,12,11,90,8
+    EDITTEXT        IDC_EDIT_MAX,112,8,40,13,ES_RIGHT | ES_AUTOHSCROLL | ES_NUMBER
+    CONTROL         "Spin1",IDC_SPIN_MAX,"msctls_updown32",UDS_SETBUDDYINT | UDS_ALIGNRIGHT | UDS_AUTOBUDDY | UDS_ARROWKEYS | UDS_NOTHOUSANDS,203,6,13,15
+    LTEXT           "ä¸ª",IDC_STATIC,156,10,41,10
+    LTEXT           "ç©ºé—²åŽæ·»åŠ åˆ°åŽ†å²(&H):",IDC_STATIC,12,28,95,8
+    EDITTEXT        IDC_EDIT_ADD_INTERVAL,112,25,40,13,ES_RIGHT | ES_AUTOHSCROLL | ES_NUMBER
+    CONTROL         "Spin2",IDC_SPIN_ADD_INTERVAL,"msctls_updown32",UDS_SETBUDDYINT | UDS_ALIGNRIGHT | UDS_AUTOBUDDY | UDS_ARROWKEYS | UDS_NOTHOUSANDS,203,26,13,15
+    LTEXT           "æ¯«ç§’",IDC_STATIC,156,28,41,8
+    CONTROL         "é€€å‡ºæ—¶ä¿å­˜åŽ†å²(&X)",IDC_CHECK_SAVE,
+                    "Button",BS_AUTOCHECKBOX | WS_TABSTOP,12,43,160,10
+    CONTROL         "å§‹ç»ˆæ›´æ–°å¹¶ä¿å­˜åŽ†å²(&A)",IDC_CHECK_ALWAYS_SAVE,
+                    "Button",BS_AUTOCHECKBOX | WS_TABSTOP,22,56,175,10
+    CONTROL         "å‘é€åˆ°å‰ªè´´æ¿æ—¶åˆ é™¤åŽ†å²(&D)",IDC_CHECK_DELETE,
+                    "Button",BS_AUTOCHECKBOX | WS_TABSTOP,12,69,160,10
+    CONTROL         "æŽ’é™¤æ¨¡æ¿(&E)",IDC_CHECK_IGNORE_REGIST_ITEM,
+                    "Button",BS_AUTOCHECKBOX | WS_TABSTOP,12,83,187,11
+    GROUPBOX        "åŽ†å²è®°å½•é‡å¤æ£€æŸ¥",IDC_STATIC,9,103,253,70
+    CONTROL         "ä¸æ£€æŸ¥(&N)",IDC_RADIO_CHECK_NO,"Button",BS_AUTORADIOBUTTON | WS_GROUP,16,115,218,10
+    CONTROL         "ä»…æ£€æŸ¥æœ€åŽä¸€æ¡åŽ†å²(&O)",IDC_RADIO_CHECK_ONE,
+                    "Button",BS_AUTORADIOBUTTON,16,128,218,10
+    CONTROL         "æ£€æŸ¥æ‰€æœ‰åŽ†å²(&A)",IDC_RADIO_CHECK_ALL,"Button",BS_AUTORADIOBUTTON,16,141,218,10
+    CONTROL         "æ£€æŸ¥æ‰€æœ‰åŽ†å²å¹¶åˆ é™¤é‡å¤(&D)",IDC_RADIO_CHECK_ALL_DELETE,
+                    "Button",BS_AUTORADIOBUTTON,16,154,218,10
+END
+
+IDD_DIALOG_ACTION DIALOGEX 0, 0, 273, 228
+STYLE DS_SETFONT | DS_MODALFRAME | WS_POPUP | WS_CAPTION | WS_SYSMENU
+CAPTION "åŠ¨ä½œ"
+FONT 9, "å¾®è½¯é›…é»‘", 0, 0, 0x0
+BEGIN
+    LTEXT           "åŠ¨ä½œè®¾ç½®(&S):",IDC_STATIC,10,10,200,8
+    CONTROL         "List1",IDC_LIST_ACTION,"SysListView32",LVS_REPORT | LVS_SINGLESEL | LVS_SHOWSELALWAYS | LVS_NOSORTHEADER | WS_BORDER | WS_TABSTOP,5,20,240,165
+    CONTROL         "ä¸Šç§»(&U)",IDC_BUTTON_UP,"Button",BS_OWNERDRAW | WS_TABSTOP,249,71,17,14
+    CONTROL         "ä¸‹ç§»(&D)",IDC_BUTTON_DOWN,"Button",BS_OWNERDRAW | WS_TABSTOP,249,122,17,14
+    PUSHBUTTON      "æ·»åŠ (&A)...",IDC_BUTTON_ADD,50,190,50,14
+    PUSHBUTTON      "ç¼–è¾‘(&E)...",IDC_BUTTON_EDIT,105,190,50,14
+    PUSHBUTTON      "åˆ é™¤(&D)",IDC_BUTTON_DELETE,160,190,50,14
+    PUSHBUTTON      "å¤åˆ¶(&C)",IDC_BUTTON_COPY,216,190,50,14
+END
+
+IDD_DIALOG_ACTION_SET DIALOG 0, 0, 307, 279
+STYLE DS_SETFONT | DS_MODALFRAME | WS_POPUP | WS_CAPTION | WS_SYSMENU
+CAPTION "ç¼–è¾‘åŠ¨ä½œ"
+FONT 9, "å¾®è½¯é›…é»‘"
+BEGIN
+    LTEXT           "åŠ¨ä½œ(&A):",IDC_STATIC,5,10,35,10
+    COMBOBOX        IDC_COMBO_ACTION,45,5,155,115,CBS_DROPDOWNLIST | WS_VSCROLL | WS_TABSTOP
+    LTEXT           "è°ƒç”¨ç±»åž‹(&T):",IDC_STATIC,5,27,35,10
+    COMBOBOX        IDC_COMBO_TYPE,45,23,155,143,CBS_DROPDOWNLIST | WS_VSCROLL | WS_TABSTOP
+    LTEXT           "çƒ­é”®(&H):",IDC_STATIC,5,44,35,10
+    CONTROL         "",IDC_HOTKEY,"select_key",WS_BORDER | WS_TABSTOP,45,41,155,12
+    CONTROL         "å¯ç”¨(&E)",IDC_CHECK_ENABLE,"Button",BS_AUTOCHECKBOX | WS_TABSTOP,209,7,85,10
+    CONTROL         "ç²˜è´´(&P)",IDC_CHECK_PASTE,"Button",BS_AUTOCHECKBOX | WS_TABSTOP,209,32,85,10
+    CONTROL         "æ˜¾ç¤ºåœ¨å…‰æ ‡ä½ç½®(&R)",IDC_CHECK_CARET,"Button",BS_AUTOCHECKBOX | WS_TABSTOP,209,44,90,10
+    GROUPBOX        "èœå•(&M)",IDC_STATIC,5,60,295,195
+    CONTROL         "Tree1",IDC_TREE_MENU,"SysTreeView32",TVS_HASBUTTONS | TVS_HASLINES | TVS_DISABLEDRAGDROP | TVS_SHOWSELALWAYS | WS_BORDER | WS_TABSTOP,10,70,110,165
+    CONTROL         "ä¸Šç§»(&U)",IDC_BUTTON_UP,"Button",BS_OWNERDRAW | WS_TABSTOP,10,237,15,13
+    CONTROL         "ä¸‹ç§»(&D)",IDC_BUTTON_DOWN,"Button",BS_OWNERDRAW | WS_TABSTOP,30,237,15,13
+    PUSHBUTTON      "åˆ é™¤(&D)",IDC_BUTTON_DELETE,86,237,34,13
+    LTEXT           "å†…å®¹(&C):",IDC_STATIC,125,70,110,10
+    COMBOBOX        IDC_COMBO_CONTENT,125,80,150,185,CBS_DROPDOWNLIST | WS_VSCROLL | WS_TABSTOP
+    LTEXT           "æ ‡é¢˜(&T):",IDC_STATIC,125,97,110,9
+    EDITTEXT        IDC_EDIT_TITLE,125,107,150,12,ES_AUTOHSCROLL
+    LTEXT           "è·¯å¾„(&P):",IDC_STATIC_PATH,125,123,110,8
+    EDITTEXT        IDC_EDIT_PATH,125,133,150,12,ES_AUTOHSCROLL
+    PUSHBUTTON      "...",IDC_BUTTON_PATH_SELECT,278,133,14,12
+    LTEXT           "å‘½ä»¤è¡Œ(&L):",IDC_STATIC,125,149,110,8
+    EDITTEXT        IDC_EDIT_CMD,125,159,150,12,ES_AUTOHSCROLL
+    LTEXT           "å›¾æ ‡è·¯å¾„(&I):",IDC_STATIC,125,175,105,8
+    EDITTEXT        IDC_EDIT_ICON_FILE,125,185,150,12,ES_AUTOHSCROLL
+    PUSHBUTTON      "...",IDC_BUTTON_ICON_FILE_SELECT,278,185,14,12
+    LTEXT           "å›¾æ ‡ç´¢å¼•(&N):",IDC_STATIC,125,201,110,8
+    EDITTEXT        IDC_EDIT_ICON_INDEX,125,211,40,12,ES_RIGHT | ES_AUTOHSCROLL | ES_NUMBER
+    CONTROL         "Spin1",IDC_SPIN_ICON_INDEX,"msctls_updown32",UDS_SETBUDDYINT | UDS_ALIGNRIGHT | UDS_AUTOBUDDY | UDS_ARROWKEYS | UDS_NOTHOUSANDS,180,210,13,15
+    LTEXT           "æ˜¾ç¤ºèŒƒå›´(&R):",IDC_STATIC,125,227,110,8
+    EDITTEXT        IDC_EDIT_MIN,125,237,40,12,ES_RIGHT | ES_AUTOHSCROLL | ES_NUMBER
+    CONTROL         "Spin2",IDC_SPIN_MIN,"msctls_updown32",UDS_SETBUDDYINT | UDS_ALIGNRIGHT | UDS_AUTOBUDDY | UDS_ARROWKEYS | UDS_NOTHOUSANDS,235,235,13,15
+    CONTROL         "",IDC_STATIC,"Static",SS_BLACKRECT,170,242,5,1
+    EDITTEXT        IDC_EDIT_MAX,180,237,40,12,ES_RIGHT | ES_AUTOHSCROLL | ES_NUMBER
+    CONTROL         "Spin2",IDC_SPIN_MAX,"msctls_updown32",UDS_SETBUDDYINT | UDS_ALIGNRIGHT | UDS_AUTOBUDDY | UDS_ARROWKEYS | UDS_NOTHOUSANDS,255,235,13,15
+    DEFPUSHBUTTON   "ç¡®å®š",IDOK,195,260,50,14
+    PUSHBUTTON      "å–æ¶ˆ",IDCANCEL,251,260,50,14
+END
+
+IDD_DIALOG_SELECT_ICON DIALOG 0, 0, 231, 203
+STYLE DS_SETFONT | DS_MODALFRAME | WS_POPUP | WS_CAPTION | WS_SYSMENU
+CAPTION "é€‰æ‹©å›¾æ ‡"
+FONT 9, "å¾®è½¯é›…é»‘"
+BEGIN
+    CONTROL         "List1",IDC_LIST_ICON,"SysListView32",LVS_SINGLESEL | LVS_SHOWSELALWAYS | LVS_AUTOARRANGE | LVS_ALIGNLEFT | WS_BORDER | WS_TABSTOP,5,25,220,155
+    DEFPUSHBUTTON   "ç¡®å®š",IDOK,120,185,50,14
+    PUSHBUTTON      "å–æ¶ˆ",IDCANCEL,175,185,50,14
+    EDITTEXT        IDC_EDIT_FILE,5,5,180,12,ES_AUTOHSCROLL
+    PUSHBUTTON      "æµè§ˆ(&B)...",IDC_BUTTON_BROWS,190,5,35,12
+END
+
+IDD_DIALOG_SELECT_FOLDER DIALOG 0, 0, 232, 195
+STYLE DS_SETFONT | DS_MODALFRAME | WS_POPUP | WS_CAPTION | WS_SYSMENU
+CAPTION "æµè§ˆæ–‡ä»¶å¤¹"
+FONT 9, "å¾®è½¯é›…é»‘"
+BEGIN
+    LTEXT           "è¯·é€‰æ‹©ä¸€ä¸ªæ–‡ä»¶å¤¹ã€‚",IDC_STATIC,5,5,220,10
+    CONTROL         "Tree1",IDC_TREE,"SysTreeView32",TVS_HASBUTTONS | TVS_HASLINES | TVS_DISABLEDRAGDROP | TVS_SHOWSELALWAYS | WS_BORDER | WS_TABSTOP,5,20,220,150
+    DEFPUSHBUTTON   "ç¡®å®š",IDOK,120,175,50,14
+    PUSHBUTTON      "å–æ¶ˆ",IDCANCEL,175,175,50,14
+END
+
+IDD_DIALOG_MENU DIALOGEX 0, 0, 273, 228
+STYLE DS_SETFONT | DS_MODALFRAME | WS_POPUP | WS_CAPTION | WS_SYSMENU
+CAPTION "èœå•"
+FONT 9, "å¾®è½¯é›…é»‘", 0, 0, 0x0
+BEGIN
+    CONTROL         "æ˜¾ç¤ºå›¾æ ‡(&I)",IDC_CHECK_SHOW_ICON,"Button",BS_AUTOCHECKBOX | WS_TABSTOP,10,10,175,10
+    LTEXT           "å›¾æ ‡å¤§å°(&C):",IDC_STATIC,22,24,53,9
+    EDITTEXT        IDC_EDIT_ICON_SIZE,81,22,40,13,ES_RIGHT | ES_AUTOHSCROLL | ES_NUMBER
+    CONTROL         "Spin1",IDC_SPIN_ICON_SIZE,"msctls_updown32",UDS_SETBUDDYINT | UDS_ALIGNRIGHT | UDS_AUTOBUDDY | UDS_ARROWKEYS | UDS_NOTHOUSANDS,130,20,13,15
+    CONTROL         "æ˜¾ç¤ºå›¾ç‰‡(&P)",IDC_CHECK_SHOW_BITMAP,"Button",BS_AUTOCHECKBOX | WS_TABSTOP,10,36,175,10
+    LTEXT           "å›¾ç‰‡å¤§å°(&U):",IDC_STATIC,22,50,58,9
+    EDITTEXT        IDC_EDIT_BMP_WIDTH,81,47,40,13,ES_RIGHT | ES_AUTOHSCROLL | ES_NUMBER
+    CONTROL         "Spin2",IDC_SPIN_BMP_WIDTH,"msctls_updown32",UDS_SETBUDDYINT | UDS_ALIGNRIGHT | UDS_AUTOBUDDY | UDS_ARROWKEYS | UDS_NOTHOUSANDS,185,45,13,15
+    LTEXT           "x",IDC_STATIC,125,50,8,9
+    EDITTEXT        IDC_EDIT_BMP_HEIGHT,133,47,40,13,ES_RIGHT | ES_AUTOHSCROLL | ES_NUMBER
+    CONTROL         "Spin3",IDC_SPIN_BMP_HEIGHT,"msctls_updown32",UDS_SETBUDDYINT | UDS_ALIGNRIGHT | UDS_AUTOBUDDY | UDS_ARROWKEYS | UDS_NOTHOUSANDS,205,45,13,15
+    CONTROL         "æ˜¾ç¤ºå·¥å…·æç¤º(&T)",IDC_CHECK_SHOW_TOOLTIP,"Button",BS_AUTOCHECKBOX | WS_TABSTOP,10,62,175,9
+    LTEXT           "ç©ºé—²åŽæ˜¾ç¤ºå·¥å…·æç¤º(&D):",IDC_STATIC,22,74,108,10
+    EDITTEXT        IDC_EDIT_SHOW_DELAY,133,72,40,13,ES_RIGHT | ES_AUTOHSCROLL | ES_NUMBER
+    CONTROL         "Spin4",IDC_SPIN_SHOW_DELAY,"msctls_updown32",UDS_SETBUDDYINT | UDS_ALIGNRIGHT | UDS_AUTOBUDDY | UDS_ARROWKEYS | UDS_NOTHOUSANDS,225,70,13,15
+    LTEXT           "æ¯«ç§’",IDC_STATIC,177,75,43,10
+    CONTROL         "æ˜¾ç¤ºçƒ­é”®(&H)",IDC_CHECK_SHOW_HOTKEY,"Button",BS_AUTOCHECKBOX | WS_TABSTOP,10,85,175,10
+    CONTROL         "å¤šåˆ—èœå•(&M)",IDC_CHECK_BREAK,"Button",BS_AUTOCHECKBOX | WS_TABSTOP,10,98,180,10
+    CONTROL         "å³é”®ç‚¹å‡»èœå•æ˜¾ç¤ºå·¥å…·(&L)",IDC_CHECK_SHOW_TOOL_MENU,
+                    "Button",BS_AUTOCHECKBOX | WS_TABSTOP,10,111,175,10
+    LTEXT           "èœå•æ˜¾ç¤ºæ ¼å¼(&F):",IDC_STATIC,10,131,175,9
+    EDITTEXT        IDC_EDIT_TEXT_FORMAT,10,140,235,13,ES_AUTOHSCROLL
+    CONTROL         "é€‰æ‹©(&S)",IDC_BUTTON_FORMAT_SELECT,"Button",BS_OWNERDRAW | WS_TABSTOP,248,140,15,13
+    LTEXT           "èœå•æœ€å¤§å®½åº¦(&W):",IDC_STATIC,10,161,175,8
+    EDITTEXT        IDC_EDIT_MAX_WIDTH,10,171,40,13,ES_RIGHT | ES_AUTOHSCROLL | ES_NUMBER
+    CONTROL         "Spin5",IDC_SPIN_MAX_WIDTH,"msctls_updown32",UDS_SETBUDDYINT | UDS_ALIGNRIGHT | UDS_AUTOBUDDY | UDS_ARROWKEYS | UDS_NOTHOUSANDS,60,170,13,15
+END
+
+IDD_DIALOG_VIEWER DIALOGEX 0, 0, 273, 228
+STYLE DS_SETFONT | DS_MODALFRAME | WS_POPUP | WS_CAPTION | WS_SYSMENU
+CAPTION "æŸ¥çœ‹å™¨"
+FONT 9, "å¾®è½¯é›…é»‘", 0, 0, 0x0
+BEGIN
+    CONTROL         "åˆ‡æ¢çª—å£(&T)",IDC_CHECK_TOGGLE,"Button",BS_AUTOCHECKBOX | WS_TABSTOP,10,10,145,10
+    CONTROL         "å±•å¼€å‰ªè´´æ¿(&C)",IDC_CHECK_CLIP_EXPAND,"Button",BS_AUTOCHECKBOX | WS_TABSTOP,10,23,145,10
+    CONTROL         "å±•å¼€åŽ†å²(&H)",IDC_CHECK_HISTORY_EXPAND,"Button",BS_AUTOCHECKBOX | WS_TABSTOP,10,36,145,10
+    CONTROL         "å±•å¼€æ¨¡æ¿(&E)",IDC_CHECK_REGIST_EXPAND,"Button",BS_AUTOCHECKBOX | WS_TABSTOP,10,49,145,10
+    CONTROL         "å±•å¼€æ‰€æœ‰æ–‡ä»¶å¤¹(&F)",IDC_CHECK_FOLDER_EXPAND,"Button",BS_AUTOCHECKBOX | WS_TABSTOP,20,62,145,11
+    GROUPBOX        "æ ‘æ˜¾ç¤ºé¡¹ç›®å’Œé¡ºåº",IDC_STATIC,10,77,250,68
+    LTEXT           "å¯ç”¨é¡¹ç›®(&A):",IDC_STATIC,20,88,95,8
+    LISTBOX         IDC_LIST_FROM,20,98,95,40,LBS_NOINTEGRALHEIGHT | WS_VSCROLL | WS_TABSTOP
+    PUSHBUTTON      ">>",IDC_BUTTON_ADD,126,101,20,15
+    PUSHBUTTON      "<<",IDC_BUTTON_DELETE,126,120,20,15
+    LTEXT           "å½“å‰é¡¹ç›®(&C):",IDC_STATIC,155,88,95,10
+    LISTBOX         IDC_LIST_TO,155,98,95,40,LBS_NOINTEGRALHEIGHT | WS_VSCROLL | WS_TABSTOP
+    GROUPBOX        "åˆ—è¡¨é»˜è®¤åŠ¨ä½œ",IDC_STATIC,10,150,250,52
+    CONTROL         "æ‰“å¼€(&O)",IDC_RADIO_DEF_OPEN,"Button",BS_AUTORADIOBUTTON,20,160,105,11
+    CONTROL         "å‘é€åˆ°å‰ªè´´æ¿(&C)",IDC_RADIO_DEF_CLIPBOARD,"Button",BS_AUTORADIOBUTTON,20,172,105,11
+    CONTROL         "å¦å­˜ä¸º(&S)",IDC_RADIO_DEF_SAVE,"Button",BS_AUTORADIOBUTTON,20,185,105,11
+END
+
+IDD_DIALOG_FORMAT DIALOGEX 0, 0, 273, 225
+STYLE DS_SETFONT | DS_MODALFRAME | WS_POPUP | WS_CAPTION | WS_SYSMENU
+CAPTION "æ ¼å¼"
+FONT 9, "å¾®è½¯é›…é»‘", 0, 0, 0x0
+BEGIN
+    LTEXT           "å‰ªè´´æ¿æ ¼å¼è®¾ç½®(&S):",IDC_STATIC,10,10,200,8
+    CONTROL         "List1",IDC_LIST_FORMAT,"SysListView32",LVS_REPORT | LVS_SINGLESEL | LVS_SHOWSELALWAYS | LVS_NOSORTHEADER | WS_BORDER | WS_TABSTOP,5,20,240,165
+    CONTROL         "ä¸Šç§»(&U)",IDC_BUTTON_UP,"Button",BS_OWNERDRAW | WS_TABSTOP,249,71,17,14
+    CONTROL         "ä¸‹ç§»(&D)",IDC_BUTTON_DOWN,"Button",BS_OWNERDRAW | WS_TABSTOP,249,122,17,14
+    PUSHBUTTON      "æ·»åŠ (&A)...",IDC_BUTTON_ADD,50,190,50,14
+    PUSHBUTTON      "ç¼–è¾‘(&E)...",IDC_BUTTON_EDIT,105,190,50,14
+    PUSHBUTTON      "åˆ é™¤(&D)",IDC_BUTTON_DELETE,160,190,50,14
+    PUSHBUTTON      "å±žæ€§(&P)...",IDC_BUTTON_PROP,216,190,50,14
+END
+
+IDD_DIALOG_FORMAT_SET DIALOG 0, 0, 237, 129
+STYLE DS_SETFONT | DS_MODALFRAME | WS_POPUP | WS_CAPTION | WS_SYSMENU
+CAPTION "ç¼–è¾‘å‰ªè´´æ¿æ ¼å¼"
+FONT 9, "å¾®è½¯é›…é»‘"
+BEGIN
+    LTEXT           "æ ¼å¼åç§°(&N):",IDC_STATIC,10,10,150,10
+    EDITTEXT        IDC_EDIT_FORMAT_NAME,10,20,195,13,ES_AUTOHSCROLL
+    CONTROL         "æ ¼å¼(&F)",IDC_BUTTON_FORMAT,"Button",BS_OWNERDRAW | WS_TABSTOP,210,20,15,13
+    LTEXT           "DLL(&D):",IDC_STATIC,10,45,150,10
+    EDITTEXT        IDC_EDIT_LIB_PATH,10,55,175,13,ES_AUTOHSCROLL
+    PUSHBUTTON      "æµè§ˆ(&B)...",IDC_BUTTON_FILE_SELECT,190,55,35,13
+    LTEXT           "å‡½æ•°å¤´(&H):",IDC_STATIC,10,72,150,10
+    EDITTEXT        IDC_EDIT_HEADER,10,82,175,13,ES_AUTOHSCROLL | ES_READONLY
+    PUSHBUTTON      "é€‰æ‹©(&S)...",IDC_BUTTON_FUNC_SELECT,190,82,35,13
+    DEFPUSHBUTTON   "ç¡®å®š",IDOK,120,106,50,14
+    PUSHBUTTON      "å–æ¶ˆ",IDCANCEL,175,106,50,14
+END
+
+IDD_DIALOG_SELECT_FUNC DIALOG 0, 0, 227, 179
+STYLE DS_SETFONT | DS_MODALFRAME | WS_POPUP | WS_CAPTION | WS_SYSMENU
+FONT 9, "å¾®è½¯é›…é»‘"
+BEGIN
+    LTEXT           "",IDC_STATIC_MSG,5,5,215,10
+    CONTROL         "List1",IDC_LIST_HEADER,"SysListView32",LVS_REPORT | LVS_SINGLESEL | LVS_SHOWSELALWAYS | LVS_NOSORTHEADER | WS_BORDER | WS_TABSTOP,5,20,215,135
+    DEFPUSHBUTTON   "ç¡®å®š",IDOK,115,160,50,14
+    PUSHBUTTON      "å–æ¶ˆ",IDCANCEL,171,160,50,14
+END
+
+IDD_DIALOG_FORMAT_PROP DIALOG 0, 0, 227, 78
+STYLE DS_SETFONT | DS_MODALFRAME | WS_POPUP | WS_CAPTION | WS_SYSMENU
+CAPTION "å±žæ€§"
+FONT 9, "å¾®è½¯é›…é»‘"
+BEGIN
+    GROUPBOX        "æ–‡æœ¬",IDC_STATIC,5,5,215,50
+    LTEXT           "èœå•å·¥å…·æç¤ºæœ€å¤§å­—ç¬¦æ•°(&M):",IDC_STATIC,15,20,195,8
+    EDITTEXT        IDC_EDIT_TOOLTIP_SIZE,15,30,45,13,ES_RIGHT | ES_AUTOHSCROLL | ES_NUMBER
+    CONTROL         "Spin1",IDC_SPIN_TOOLTIP_SIZE,"msctls_updown32",UDS_SETBUDDYINT | UDS_ALIGNRIGHT | UDS_AUTOBUDDY | UDS_ARROWKEYS | UDS_NOTHOUSANDS,65,30,13,15
+    DEFPUSHBUTTON   "ç¡®å®š",IDOK,115,60,50,14
+    PUSHBUTTON      "å–æ¶ˆ",IDCANCEL,170,60,50,14
+END
+
+IDD_DIALOG_FILTER DIALOG 0, 0, 272, 209
+STYLE DS_SETFONT | DS_MODALFRAME | WS_POPUP | WS_CAPTION | WS_SYSMENU
+CAPTION "è¿‡æ»¤å™¨"
+FONT 9, "å¾®è½¯é›…é»‘"
+BEGIN
+    CONTROL         "æ‰€æœ‰æ ¼å¼æ·»åŠ åˆ°åŽ†å²(&H)",IDC_RADIO_ALL_ADD,
+                    "Button",BS_AUTORADIOBUTTON | WS_GROUP,10,8,150,10
+    CONTROL         "æ‰€æœ‰æ ¼å¼æŽ’é™¤åœ¨åŽ†å²ä¹‹å¤–(&P)",IDC_RADIO_ALL_IGNORE,
+                    "Button",BS_AUTORADIOBUTTON,10,22,150,10
+    LTEXT           "è¿‡æ»¤å™¨è®¾ç½®(&S):",IDC_STATIC,10,40,200,8
+    CONTROL         "List1",IDC_LIST_FILTER,"SysListView32",LVS_REPORT | LVS_SINGLESEL | LVS_SHOWSELALWAYS | LVS_NOSORTHEADER | WS_BORDER | WS_TABSTOP,5,50,240,135
+    CONTROL         "ä¸Šç§»(&U)",IDC_BUTTON_UP,"Button",BS_OWNERDRAW | WS_TABSTOP,249,85,17,14
+    CONTROL         "ä¸‹ç§»(&D)",IDC_BUTTON_DOWN,"Button",BS_OWNERDRAW | WS_TABSTOP,249,136,17,14
+    PUSHBUTTON      "æ·»åŠ (&A)...",IDC_BUTTON_ADD,105,190,50,14
+    PUSHBUTTON      "ç¼–è¾‘(&E)...",IDC_BUTTON_EDIT,160,190,50,14
+    PUSHBUTTON      "åˆ é™¤(&D)",IDC_BUTTON_DELETE,215,190,50,14
+END
+
+IDD_DIALOG_FILTER_SET DIALOG 0, 0, 212, 139
+STYLE DS_SETFONT | DS_MODALFRAME | WS_POPUP | WS_CAPTION | WS_SYSMENU
+CAPTION "ç¼–è¾‘è¿‡æ»¤å™¨"
+FONT 9, "å¾®è½¯é›…é»‘"
+BEGIN
+    LTEXT           "æ ¼å¼åç§°(&N):",IDC_STATIC,10,10,150,10
+    EDITTEXT        IDC_EDIT_FORMAT_NAME,10,20,173,13,ES_AUTOHSCROLL
+    CONTROL         "æ ¼å¼(&F)",IDC_BUTTON_FORMAT,"Button",BS_OWNERDRAW | WS_TABSTOP,187,20,15,13
+    GROUPBOX        "åŠ¨ä½œ",IDC_STATIC,10,40,193,65
+    CONTROL         "æ·»åŠ åˆ°åŽ†å²(&A)",IDC_RADIO_ADD,"Button",BS_AUTORADIOBUTTON | WS_GROUP,20,50,85,10
+    CONTROL         "å¿½ç•¥æ ¼å¼(&I)",IDC_RADIO_IGNORE,"Button",BS_AUTORADIOBUTTON,20,65,85,10
+    CONTROL         "ä¸ä¿å­˜(&S)",IDC_CHECK_NOSAVE,"Button",BS_AUTOCHECKBOX | WS_TABSTOP,118,50,80,10
+    LTEXT           "å¤§å°é™åˆ¶(&L):",IDC_STATIC,118,65,80,8
+    EDITTEXT        IDC_EDIT_SIZE,118,75,50,13,ES_RIGHT | ES_AUTOHSCROLL | ES_NUMBER
+    CONTROL         "Spin1",IDC_SPIN_SIZE,"msctls_updown32",UDS_SETBUDDYINT | UDS_ALIGNRIGHT | UDS_AUTOBUDDY | UDS_ARROWKEYS | UDS_NOTHOUSANDS,165,75,13,15
+    LTEXT           "bytes",IDC_STATIC,174,79,24,10
+    LTEXT           "0è¡¨ç¤ºæ— é™åˆ¶",IDC_STATIC,118,92,80,8
+    DEFPUSHBUTTON   "ç¡®å®š",IDOK,98,115,50,14
+    PUSHBUTTON      "å–æ¶ˆ",IDCANCEL,153,115,50,14
+END
+
+IDD_DIALOG_WINDOW DIALOGEX 0, 0, 273, 228
+STYLE DS_SETFONT | DS_MODALFRAME | WS_POPUP | WS_CAPTION | WS_SYSMENU
+CAPTION "çª—å£"
+FONT 9, "å¾®è½¯é›…é»‘", 0, 0, 0x0
+BEGIN
+    LTEXT           "çª—å£è®¾ç½®(&S):",IDC_STATIC,10,10,200,8
+    CONTROL         "List1",IDC_LIST_WINDOW,"SysListView32",LVS_REPORT | LVS_SINGLESEL | LVS_SHOWSELALWAYS | LVS_NOSORTHEADER | WS_BORDER | WS_TABSTOP,5,20,240,165
+    CONTROL         "ä¸Šç§»(&U)",IDC_BUTTON_UP,"Button",BS_OWNERDRAW | WS_TABSTOP,249,71,17,14
+    CONTROL         "ä¸‹ç§»(&D)",IDC_BUTTON_DOWN,"Button",BS_OWNERDRAW | WS_TABSTOP,249,122,17,14
+    PUSHBUTTON      "æ·»åŠ (&A)...",IDC_BUTTON_ADD,105,190,50,14
+    PUSHBUTTON      "ç¼–è¾‘(&E)...",IDC_BUTTON_EDIT,160,190,50,14
+    PUSHBUTTON      "åˆ é™¤(&D)",IDC_BUTTON_DELETE,216,190,50,14
+END
+
+IDD_DIALOG_WINDOW_SET DIALOGEX 0, 0, 267, 248
+STYLE DS_SETFONT | DS_MODALFRAME | WS_POPUP | WS_CAPTION | WS_SYSMENU
+CAPTION "ç¼–è¾‘çª—å£"
+FONT 9, "å¾®è½¯é›…é»‘", 0, 0, 0x0
+BEGIN
+    LTEXT           "å½“å‰çª—å£åˆ—è¡¨(&W):",IDC_STATIC,5,10,170,8
+    CONTROL         "List1",IDC_LIST_WINDOW,"SysListView32",LVS_REPORT | LVS_SINGLESEL | LVS_SHOWSELALWAYS | LVS_SORTASCENDING | WS_BORDER | WS_TABSTOP,5,20,255,65
+    CONTROL         "é€‰æ‹©(&S)",IDC_BUTTON_SELECT,"Button",BS_OWNERDRAW | WS_TABSTOP,120,90,35,13
+    GROUPBOX        "ç¼–è¾‘",IDC_STATIC,5,105,255,120
+    LTEXT           "æ ‡é¢˜(&T):",IDC_STATIC,14,117,90,8
+    EDITTEXT        IDC_EDIT_TITLE,14,127,236,11,ES_AUTOHSCROLL
+    LTEXT           "ç±»å(&C):",IDC_STATIC,14,141,90,8
+    EDITTEXT        IDC_EDIT_CLASSNAME,14,151,236,11,ES_AUTOHSCROLL
+    LTEXT           "(""*"" å’Œ ""?"" å¯ç”¨ä½œé€šé…ç¬¦)",IDC_STATIC,14,166,155,8
+    CONTROL         "å¿½ç•¥çª—å£(&I)",IDC_CHECK_IGNORE,"Button",BS_AUTOCHECKBOX | WS_TABSTOP,15,178,199,11
+    CONTROL         "ä¸è®¾ç½®ç„¦ç‚¹(&F)",IDC_CHECK_FOCUS,"Button",BS_AUTOCHECKBOX | WS_TABSTOP,15,193,199,11
+    CONTROL         "å–æ¶ˆæ—¶ç²˜è´´(&P)",IDC_CHECK_PASTE,"Button",BS_AUTOCHECKBOX | WS_TABSTOP,15,208,199,11
+    DEFPUSHBUTTON   "ç¡®å®š",IDOK,155,230,50,14
+    PUSHBUTTON      "å–æ¶ˆ",IDCANCEL,210,230,50,14
+    PUSHBUTTON      "æ›´æ–°(&U)",IDC_BUTTON_RELOAD,219,8,40,12
+END
+
+IDD_DIALOG_SENDKEY DIALOGEX 0, 0, 272, 209
+STYLE DS_SETFONT | DS_MODALFRAME | WS_POPUP | WS_CAPTION | WS_SYSMENU
+CAPTION "æŒ‰é”®"
+FONT 9, "å¾®è½¯é›…é»‘", 0, 0, 0x0
+BEGIN
+    GROUPBOX        "é»˜è®¤æŒ‰é”®è®¾ç½®",IDC_STATIC,5,5,260,65
+    LTEXT           "å¤åˆ¶(&C):",IDC_STATIC,15,15,50,10
+    CONTROL         "",IDC_HOTKEY_COPY,"select_key",WS_BORDER | WS_TABSTOP,15,25,50,13
+    LTEXT           "å¤åˆ¶å»¶è¿Ÿ(&L):",IDC_STATIC,16,41,74,10
+    EDITTEXT        IDC_EDIT_COPY_WAIT,15,51,50,13,ES_RIGHT | ES_AUTOHSCROLL | ES_NUMBER
+    CONTROL         "Spin1",IDC_SPIN_COPY_WAIT,"msctls_updown32",UDS_SETBUDDYINT | UDS_ALIGNRIGHT | UDS_AUTOBUDDY | UDS_ARROWKEYS | UDS_NOTHOUSANDS,225,45,13,15
+    LTEXT           "æ¯«ç§’",IDC_STATIC,69,54,41,10
+    LTEXT           "ç²˜è´´(&P):",IDC_STATIC,117,15,50,10
+    CONTROL         "",IDC_HOTKEY_PASTE,"select_key",WS_BORDER | WS_TABSTOP,115,25,50,13
+    LTEXT           "ç²˜è´´å»¶è¿Ÿ(&Y):",IDC_STATIC,117,41,100,10
+    EDITTEXT        IDC_EDIT_PASTE_WAIT,115,51,50,13,ES_RIGHT | ES_AUTOHSCROLL | ES_NUMBER
+    CONTROL         "Spin1",IDC_SPIN_PASTE_WAIT,"msctls_updown32",UDS_SETBUDDYINT | UDS_ALIGNRIGHT | UDS_AUTOBUDDY | UDS_ARROWKEYS | UDS_NOTHOUSANDS,245,45,13,15
+    LTEXT           "æ¯«ç§’",IDC_STATIC,169,54,44,10
+    LTEXT           "æŒ‰é”®è®¾ç½®(&S):",IDC_STATIC,10,75,200,8
+    CONTROL         "List1",IDC_LIST_SENDKEY,"SysListView32",LVS_REPORT | LVS_SINGLESEL | LVS_SHOWSELALWAYS | LVS_NOSORTHEADER | WS_BORDER | WS_TABSTOP,5,85,240,100
+    CONTROL         "ä¸Šç§»(&U)",IDC_BUTTON_UP,"Button",BS_OWNERDRAW | WS_TABSTOP,249,103,17,14
+    CONTROL         "ä¸‹ç§»(&D)",IDC_BUTTON_DOWN,"Button",BS_OWNERDRAW | WS_TABSTOP,249,154,17,14
+    PUSHBUTTON      "æ·»åŠ (&A)...",IDC_BUTTON_ADD,105,190,50,14
+    PUSHBUTTON      "ç¼–è¾‘(&E)...",IDC_BUTTON_EDIT,160,190,50,14
+    PUSHBUTTON      "åˆ é™¤(&D)",IDC_BUTTON_DELETE,215,190,50,14
+END
+
+IDD_DIALOG_SENDKEY_SET DIALOGEX 0, 0, 267, 264
+STYLE DS_SETFONT | DS_MODALFRAME | WS_POPUP | WS_CAPTION | WS_SYSMENU
+CAPTION "ç¼–è¾‘æŒ‰é”®"
+FONT 9, "å¾®è½¯é›…é»‘", 0, 0, 0x0
+BEGIN
+    LTEXT           "å½“å‰çª—å£åˆ—è¡¨(&W):",IDC_STATIC,5,10,170,8
+    CONTROL         "List1",IDC_LIST_WINDOW,"SysListView32",LVS_REPORT | LVS_SINGLESEL | LVS_SHOWSELALWAYS | LVS_SORTASCENDING | WS_BORDER | WS_TABSTOP,5,20,255,65
+    CONTROL         "é€‰æ‹©(&S)",IDC_BUTTON_SELECT,"Button",BS_OWNERDRAW | WS_TABSTOP,120,90,35,13
+    GROUPBOX        "ç¼–è¾‘",IDC_STATIC,5,105,255,135
+    LTEXT           "æ ‡é¢˜(&T):",IDC_STATIC,14,117,90,8
+    EDITTEXT        IDC_EDIT_TITLE,14,127,236,11,ES_AUTOHSCROLL
+    LTEXT           "ç±»å(&C):",IDC_STATIC,14,141,90,8
+    EDITTEXT        IDC_EDIT_CLASSNAME,14,151,236,11,ES_AUTOHSCROLL
+    LTEXT           "(""*"" å’Œ ""?"" å¯ç”¨ä½œé€šé…ç¬¦)",IDC_STATIC,14,166,232,8
+    LTEXT           "å¤åˆ¶(&C):",IDC_STATIC,15,180,50,10
+    CONTROL         "",IDC_HOTKEY_COPY,"select_key",WS_BORDER | WS_TABSTOP,15,190,50,13
+    LTEXT           "å¤åˆ¶å»¶è¿Ÿ(&L):",IDC_STATIC,16,206,74,10
+    EDITTEXT        IDC_EDIT_COPY_WAIT,15,216,50,13,ES_RIGHT | ES_AUTOHSCROLL | ES_NUMBER
+    CONTROL         "Spin1",IDC_SPIN_COPY_WAIT,"msctls_updown32",UDS_SETBUDDYINT | UDS_ALIGNRIGHT | UDS_AUTOBUDDY | UDS_ARROWKEYS | UDS_NOTHOUSANDS,220,215,13,15
+    LTEXT           "æ¯«ç§’",IDC_STATIC,69,219,41,10
+    LTEXT           "ç²˜è´´(&P):",IDC_STATIC,116,180,50,10
+    CONTROL         "",IDC_HOTKEY_PASTE,"select_key",WS_BORDER | WS_TABSTOP,115,190,50,13
+    LTEXT           "ç²˜è´´å»¶è¿Ÿ(&Y):",IDC_STATIC,116,206,92,10
+    EDITTEXT        IDC_EDIT_PASTE_WAIT,115,216,50,13,ES_RIGHT | ES_AUTOHSCROLL | ES_NUMBER
+    CONTROL         "Spin2",IDC_SPIN_PASTE_WAIT,"msctls_updown32",UDS_SETBUDDYINT | UDS_ALIGNRIGHT | UDS_AUTOBUDDY | UDS_ARROWKEYS | UDS_NOTHOUSANDS,240,215,13,15
+    LTEXT           "æ¯«ç§’",IDC_STATIC,169,219,47,10
+    DEFPUSHBUTTON   "ç¡®å®š",IDOK,155,245,50,14
+    PUSHBUTTON      "å–æ¶ˆ",IDCANCEL,210,245,50,14
+    PUSHBUTTON      "æ›´æ–°(&U)",IDC_BUTTON_RELOAD,219,8,40,12
+END
+
+IDD_DIALOG_TOOL DIALOGEX 0, 0, 273, 227
+STYLE DS_SETFONT | DS_MODALFRAME | WS_POPUP | WS_CAPTION | WS_SYSMENU
+CAPTION "å·¥å…·"
+FONT 9, "å¾®è½¯é›…é»‘", 0, 0, 0x0
+BEGIN
+    LTEXT           "å·¥å…·è®¾ç½®(&S):",IDC_STATIC,10,10,200,8
+    CONTROL         "List1",IDC_LIST_TOOL,"SysListView32",LVS_REPORT | LVS_SINGLESEL | LVS_SHOWSELALWAYS | LVS_NOSORTHEADER | WS_BORDER | WS_TABSTOP,5,20,240,165
+    CONTROL         "ä¸Šç§»(&U)",IDC_BUTTON_UP,"Button",BS_OWNERDRAW | WS_TABSTOP,249,71,17,14
+    CONTROL         "ä¸‹ç§»(&D)",IDC_BUTTON_DOWN,"Button",BS_OWNERDRAW | WS_TABSTOP,249,122,17,14
+    PUSHBUTTON      "æ·»åŠ (&A)...",IDC_BUTTON_ADD,50,190,50,14
+    PUSHBUTTON      "ç¼–è¾‘(&E)...",IDC_BUTTON_EDIT,105,190,50,14
+    PUSHBUTTON      "åˆ é™¤(&D)",IDC_BUTTON_DELETE,160,190,50,14
+    PUSHBUTTON      "å±žæ€§(&P)...",IDC_BUTTON_PROP,216,190,50,14
+END
+
+IDD_DIALOG_TOOL_SET DIALOG 0, 0, 247, 263
+STYLE DS_SETFONT | DS_MODALFRAME | WS_POPUP | WS_CAPTION | WS_SYSMENU
+CAPTION "ç¼–è¾‘å·¥å…·"
+FONT 9, "å¾®è½¯é›…é»‘"
+BEGIN
+    LTEXT           "æ ‡é¢˜(&T):",IDC_STATIC,10,5,150,10
+    EDITTEXT        IDC_EDIT_TITLE,10,15,190,13,ES_AUTOHSCROLL
+    LTEXT           "(- åˆ†éš”)",IDC_STATIC,204,18,43,10
+    LTEXT           "DLL(&D):",IDC_STATIC,10,34,150,10
+    EDITTEXT        IDC_EDIT_LIB_PATH,10,44,190,13,ES_AUTOHSCROLL
+    PUSHBUTTON      "æµè§ˆ(&B)...",IDC_BUTTON_FILE_SELECT,205,44,35,13
+    LTEXT           "å‡½æ•°å(&F):",IDC_STATIC,10,62,150,10
+    EDITTEXT        IDC_EDIT_HEADER,10,72,190,13,ES_AUTOHSCROLL | ES_READONLY
+    PUSHBUTTON      "é€‰æ‹©(&S)...",IDC_BUTTON_FUNC_SELECT,205,72,35,13
+    LTEXT           "å‘½ä»¤è¡Œ(&C):",IDC_STATIC,10,88,150,10
+    EDITTEXT        IDC_EDIT_CMD_LINE,10,98,230,13,ES_AUTOHSCROLL
+    GROUPBOX        "è°ƒç”¨ç±»åž‹",IDC_STATIC,10,115,230,125
+    CONTROL         "åŠ¨ä½œèœå•(&A)",IDC_CHECK_MENU,"Button",BS_AUTOCHECKBOX | WS_TABSTOP,20,127,110,10
+    CONTROL         "å‘é€å¤åˆ¶å’Œç²˜è´´(&P)",IDC_CHECK_COPY_PATE,"Button",BS_AUTOCHECKBOX | WS_TABSTOP,30,139,100,10
+    LTEXT           "çƒ­é”®(&K):",IDC_STATIC,135,125,50,10
+    CONTROL         "",IDC_HOTKEY_TOOL,"select_key",WS_BORDER | WS_TABSTOP,135,135,95,13
+    CONTROL         "æŸ¥çœ‹å™¨èœå•(&V)",IDC_CHECK_VIEWER,"Button",BS_AUTOCHECKBOX | WS_TABSTOP,20,153,165,10
+    CONTROL         "æ‰“å¼€æŸ¥çœ‹å™¨æ—¶(&O)",IDC_CHECK_VIEWER_OPEN,"Button",BS_AUTOCHECKBOX | WS_TABSTOP,20,165,157,10
+    CONTROL         "å…³é—­æŸ¥çœ‹å™¨æ—¶(&C)",IDC_CHECK_VIEWER_CLOSE,"Button",BS_AUTOCHECKBOX | WS_TABSTOP,20,177,157,10
+    CONTROL         "æ•°æ®æ·»åŠ åˆ°åŽ†å²æ—¶(&H)",IDC_CHECK_HISTORY,
+                    "Button",BS_AUTOCHECKBOX | WS_TABSTOP,20,189,165,10
+    CONTROL         "æ•°æ®å‘é€åˆ°å‰ªè´´æ¿æ—¶(&C)",IDC_CHECK_CLIPBOARD,
+                    "Button",BS_AUTOCHECKBOX | WS_TABSTOP,20,201,165,10
+    CONTROL         "å¯åŠ¨æ—¶(&S)",IDC_CHECK_START,"Button",BS_AUTOCHECKBOX | WS_TABSTOP,20,213,165,10
+    CONTROL         "é€€å‡ºæ—¶(&E)",IDC_CHECK_END,"Button",BS_AUTOCHECKBOX | WS_TABSTOP,20,225,165,10
+    DEFPUSHBUTTON   "ç¡®å®š",IDOK,135,245,50,14
+    PUSHBUTTON      "å–æ¶ˆ",IDCANCEL,191,245,50,14
+    CONTROL         "old",IDC_CHECK_OLD,"Button",BS_AUTOCHECKBOX | NOT WS_VISIBLE | WS_TABSTOP,10,245,45,10
+END
+
+
+/////////////////////////////////////////////////////////////////////////////
+//
+// String Table
+//
+
+STRINGTABLE
+BEGIN
+    IDS_MENU_REGIST         "æ¨¡æ¿(&R)"
+    IDS_MENU_CANCEL         "å–æ¶ˆ(&C)"
+    IDS_MENU_EXIT           "é€€å‡º(&X)"
+    IDS_MENU_VIEWER         "æŸ¥çœ‹å™¨(&V)..."
+    IDS_MENU_OPTION         "é€‰é¡¹(&O)..."
+    IDS_MENU_CLIPBOARD_WATCH "å‰ªè´´æ¿ç›‘è§†(&W)"
+    IDS_TREEITEM_REGIST     "æ¨¡æ¿"
+END
+
+STRINGTABLE
+BEGIN
+    IDS_OPTION_TITLE        "CLCL - é€‰é¡¹"
+    IDS_OPTION_START_ERROR  "æŠ±æ­‰ï¼Œç”±äºŽ CLCL å’Œé€‰é¡¹ç‰ˆæœ¬ä¸åŒ¹é…ï¼Œæ— æ³•å¯åŠ¨ã€‚"
+    IDS_OPTION_DELETE       "ç¡®å®šè¦åˆ é™¤æ­¤é¡¹ç›®å—ï¼Ÿ"
+END
+
+STRINGTABLE
+BEGIN
+    IDS_MENU_FORMAT_1       "%1d - æ•°å­—ï¼ˆåè¿›åˆ¶ï¼‰"
+    IDS_MENU_FORMAT_2       "%1x - æ•°å­—ï¼ˆå°å†™åå…­è¿›åˆ¶ï¼‰"
+    IDS_MENU_FORMAT_3       "%1X - æ•°å­—ï¼ˆåå…­è¿›åˆ¶ï¼‰"
+    IDS_MENU_FORMAT_4       "%n - å•ä¸ªæ•°å­—é‡å¤"
+    IDS_MENU_FORMAT_5       "%a - å­—æ¯ï¼ˆå°å†™ï¼‰"
+    IDS_MENU_FORMAT_6       "%A - å­—æ¯"
+    IDS_MENU_FORMAT_7       "%b - å­—æ¯+æ•°å­—ï¼ˆå°å†™ï¼‰"
+    IDS_MENU_FORMAT_8       "%B - å­—æ¯+æ•°å­—"
+    IDS_MENU_FORMAT_9       "%c - æ•°å­—+å­—æ¯ï¼ˆå°å†™ï¼‰"
+    IDS_MENU_FORMAT_10      "%C - æ•°å­—+å­—æ¯"
+    IDS_MENU_FORMAT_11      "%t - æ–‡æœ¬"
+END
+
+STRINGTABLE
+BEGIN
+    IDS_VIEWER_CLIPBOARD    "å‰ªè´´æ¿"
+    IDS_VIEWER_HISTORY      "åŽ†å²"
+    IDS_VIEWER_REGIST       "æ¨¡æ¿"
+END
+
+STRINGTABLE
+BEGIN
+    IDS_FORMAT_LIST_NAME    "æ ¼å¼åç§°"
+    IDS_FORMAT_LIST_DLL     "DLL"
+    IDS_FORMAT_LIST_HEADER  "å‡½æ•°å¤´"
+    IDS_FORMAT_LIST_COMMENT "æ³¨é‡Š"
+    IDS_FORMAT_LIST_FORMAT  "æ ¼å¼"
+    IDS_FORMAT_NON_PROP     "æ­¤é¡¹ç›®æ²¡æœ‰å¯è®¾ç½®çš„é€‰é¡¹ã€‚"
+    IDS_FORMAT_COMMENT_TEXT "æ–‡æœ¬æ˜¾ç¤º"
+    IDS_FORMAT_COMMENT_BITMAP "å›¾ç‰‡æ˜¾ç¤º"
+END
+
+STRINGTABLE
+BEGIN
+    IDS_ACTION_LIST_HEAD_ACTION "åŠ¨ä½œ"
+    IDS_ACTION_LIST_HEAD_TYPE "è°ƒç”¨ç±»åž‹"
+    IDS_ACTION_POPUPMEMU    "èœå•"
+    IDS_ACTION_VIEWER       "æŸ¥çœ‹å™¨"
+    IDS_ACTION_OPTION       "é€‰é¡¹"
+    IDS_ACTION_CLIPBOARD_WATCH "å‰ªè´´æ¿ç›‘è§†"
+    IDS_ACTION_EXIT         "é€€å‡º"
+    IDS_ACTION_TYPE_HOTKEY  "çƒ­é”®"
+    IDS_ACTION_TYPE_CTRL_CTRL "Ctrl + Ctrl"
+    IDS_ACTION_TYPE_SHIFT_SHIFT "Shift + Shift"
+    IDS_ACTION_TYPE_ALT_ALT "Alt + Alt"
+    IDS_ACTION_TYPE_TRAY_LEFT "ç‚¹å‡»ç³»ç»Ÿæ‰˜ç›˜å·¦ä¾§"
+    IDS_ACTION_TYPE_TRAY_LEFT_DBLCLK "åŒå‡»ç³»ç»Ÿæ‰˜ç›˜å·¦ä¾§"
+    IDS_ACTION_TYPE_TRAY_RIGHT "ç‚¹å‡»ç³»ç»Ÿæ‰˜ç›˜å³ä¾§"
+    IDS_ACTION_TYPE_TRAY_RIGHT_DBLCLK "åŒå‡»ç³»ç»Ÿæ‰˜ç›˜å³ä¾§"
+    IDS_ACTION_CONTENT_SEPARATOR "åˆ†éš”ç¬¦"
+END
+
+STRINGTABLE
+BEGIN
+    IDS_ACTION_CONTENT_HISTORY "åŽ†å²(å‡åº)"
+    IDS_ACTION_CONTENT_HISTORY_DESC "åŽ†å²(é™åº)"
+    IDS_ACTION_CONTENT_REGIST "æ¨¡æ¿(å‡åº)"
+    IDS_ACTION_CONTENT_REGIST_DESC "æ¨¡æ¿(é™åº)"
+    IDS_ACTION_CONTENT_POPUP "å¼¹å‡ºèœå•"
+    IDS_ACTION_CONTENT_VIEWER "æŸ¥çœ‹å™¨"
+    IDS_ACTION_CONTENT_OPTION "é€‰é¡¹"
+    IDS_ACTION_CONTENT_CLIPBOARD_WATCH "å‰ªè´´æ¿ç›‘è§†"
+    IDS_ACTION_CONTENT_TOOL "å·¥å…·"
+    IDS_ACTION_CONTENT_APP  "å¤–éƒ¨åº”ç”¨ç¨‹åº"
+    IDS_ACTION_CONTENT_CANCEL "å–æ¶ˆ"
+    IDS_ACTION_CONTENT_EXIT "é€€å‡º"
+    IDS_ACTION_TREE_MENU    "èœå•"
+    IDS_ACTION_TREE_NEW     "(æ–°å»ºå†…å®¹)"
+    IDS_ACTION_TREE_SEP     "-------------------------"
+    IDS_ACTION_ERR_ACTION   "å¿…é¡»é€‰æ‹©ä¸€é¡¹""åŠ¨ä½œ""ã€‚"
+END
+
+STRINGTABLE
+BEGIN
+    IDS_FILTER_LIST_NAME    "æ ¼å¼åç§°"
+    IDS_FILTER_LIST_ACTION  "åŠ¨ä½œ"
+    IDS_FILTER_LIST_SIZE    "å¤§å°é™åˆ¶"
+    IDS_FILTER_ACTION_ADD   "æ·»åŠ "
+    IDS_FILTER_ACTION_ADD_NOSAVE "æ·»åŠ (ä¸ä¿å­˜)"
+    IDS_FILTER_ACTION_IGNORE "å¿½ç•¥"
+    IDS_FILTER_ERR_NAME     "å¿…é¡»è¾“å…¥""æ ¼å¼åç§°""ã€‚"
+END
+
+STRINGTABLE
+BEGIN
+    IDS_WINDOW_LIST_TITLE   "æ ‡é¢˜"
+    IDS_WINDOW_LIST_CLASSNAME "ç±»å"
+    IDS_WINDOW_LIST_IGNORE  "åŽ†å²"
+    IDS_WINDOW_LIST_FOCUS   "ç„¦ç‚¹"
+    IDS_WINDOW_LIST_PASTE   "ç²˜è´´"
+    IDS_WINDOW_LIST_IGNORE_ON "å¿½ç•¥"
+    IDS_WINDOW_LIST_IGNORE_OFF "æ·»åŠ "
+    IDS_WINDOW_LIST_FOCUS_ON "ä¸è®¾ç½®"
+END
+
+STRINGTABLE
+BEGIN
+    IDS_SENDKEY_LIST_TITLE  "æ ‡é¢˜"
+    IDS_SENDKEY_LIST_CLASSNAME "ç±»å"
+    IDS_SENDKEY_LIST_COPY   "å¤åˆ¶"
+    IDS_SENDKEY_LIST_PASTE  "ç²˜è´´"
+    IDS_SENDKEY_ERR_INPUT   "å¿…é¡»è¾“å…¥""æ ‡é¢˜""å’Œ""ç±»å""ã€‚"
+END
+
+STRINGTABLE
+BEGIN
+    IDS_ACTION_ERR_TYPE     "å¿…é¡»é€‰æ‹©ä¸€é¡¹""è°ƒç”¨ç±»åž‹""ã€‚"
+    IDS_ACTION_TYPE_NOTHING "æ— "
+    IDS_ACTION_TOOL_ALL     "(æ‰€æœ‰å·¥å…·)"
+    IDS_ACTION_TITLE_PATH   "è·¯å¾„(&P):"
+    IDS_ACTION_TITLE_TOOL   "å·¥å…·(&T):"
+END
+
+STRINGTABLE
+BEGIN
+    IDS_FORMAT_COMMENT_FILE "æ‹–æ”¾æ–‡ä»¶"
+    IDS_FORMAT_SELECT_TITLE "é€‰æ‹©å‰ªè´´æ¿æ ¼å¼"
+    IDS_FORMAT_SELECT_MSG   "è¯·é€‰æ‹©å‰ªè´´æ¿æ ¼å¼ã€‚"
+    IDS_FORMAT_HEAD_SELECT_TITLE "é€‰æ‹©å‡½æ•°å¤´"
+    IDS_FORMAT_HEAD_SELECT_MSG "è¯·é€‰æ‹©å‡½æ•°å¤´ã€‚"
+    IDS_FORMAT_ERR_NAME     "å¿…é¡»è¾“å…¥""æ ¼å¼åç§°""ã€‚"
+END
+
+STRINGTABLE
+BEGIN
+    IDS_TOOL_LIST_TITLE     "æ ‡é¢˜"
+    IDS_TOOL_LIST_DLL       "DLL"
+    IDS_TOOL_LIST_FUNC      "å‡½æ•°å"
+    IDS_TOOL_LIST_CMD_LINE  "å‘½ä»¤è¡Œ"
+    IDS_TOOL_LIST_HOTKEY    "çƒ­é”®"
+    IDS_TOOL_SELECT_TITLE   "é€‰æ‹©å·¥å…·"
+    IDS_TOOL_SELECT_MSG     "è¯·é€‰æ‹©å·¥å…·ã€‚"
+    IDS_TOOL_NON_PROP       "æ­¤é¡¹ç›®æ²¡æœ‰å¯è®¾ç½®çš„é€‰é¡¹ã€‚"
+END
+
+STRINGTABLE
+BEGIN
+    IDS_TOOL_ERR_TITLE      "å¿…é¡»è¾“å…¥""æ ‡é¢˜""ã€‚"
+END
+
+STRINGTABLE
+BEGIN
+    IDS_WINDOW_LIST_FOCUS_OFF "è®¾ç½®"
+    IDS_WINDOW_LIST_PASTE_ON "æ˜¯"
+    IDS_WINDOW_LIST_PASTE_OFF "å¦"
+    IDS_WINDOW_ERR_INPUT    "å¿…é¡»è¾“å…¥""æ ‡é¢˜""å’Œ""ç±»å""ã€‚"
+END
+
+#endif    // ä¸­æ–‡ (ä¸­å›½) resources
+/////////////////////////////////////////////////////////////////////////////
 
 
 #ifndef APSTUDIO_INVOKED

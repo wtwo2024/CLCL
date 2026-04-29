@@ -966,6 +966,356 @@ END
 /////////////////////////////////////////////////////////////////////////////
 
 
+/////////////////////////////////////////////////////////////////////////////
+// 中文 (中国) resources
+
+#if !defined(AFX_RESOURCE_DLL) || defined(AFX_TARG_CHS)
+LANGUAGE LANG_CHINESE, SUBLANG_CHINESE_SIMPLIFIED
+#pragma code_page(936)
+
+/////////////////////////////////////////////////////////////////////////////
+//
+// Menu
+//
+
+IDR_MENU_POPUP MENU
+BEGIN
+    POPUP "剪贴板"
+    BEGIN
+        MENUITEM "添加到模板(&R)...\tCtrl+R", ID_MENUITEM_REGIST_ADD
+        MENUITEM "另存为(&S)...\tCtrl+S",     ID_MENUITEM_DATA_SAVE
+        MENUITEM SEPARATOR
+        POPUP "设置(&O)"
+        BEGIN
+            MENUITEM "格式设置(&F)...",             ID_MENUITEM_SET_FORMAT
+            MENUITEM "过滤器设置(&L)...",           ID_MENUITEM_SET_FILTER
+        END
+    END
+    POPUP "历史(TV)"
+    BEGIN
+        MENUITEM "发送到剪贴板(&C)\tCtrl+C",  ID_MENUITEM_CLIPBOARD
+        MENUITEM "从剪贴板粘贴(&P)\tCtrl+V", ID_MENUITEM_PASTE
+        MENUITEM "添加到模板(&R)...\tCtrl+R", ID_MENUITEM_REGIST_ADD
+        MENUITEM "工具(&T)",                  ID_MENUITEM_TOOL_MENU
+        MENUITEM SEPARATOR
+        MENUITEM "上移(&U)\tAlt+↑",           ID_MENUITEM_UP
+        MENUITEM "下移(&D)\tAlt+↓",           ID_MENUITEM_DOWN
+        MENUITEM SEPARATOR
+        MENUITEM "新建(&N)...\tCtrl+N",        ID_MENUITEM_NEW_ITEM
+        MENUITEM "另存为(&S)...\tCtrl+S",     ID_MENUITEM_DATA_SAVE
+        POPUP "设置(&O)"
+        BEGIN
+            MENUITEM "格式设置(&F)...",             ID_MENUITEM_SET_FORMAT
+            MENUITEM "过滤器设置(&L)...",           ID_MENUITEM_SET_FILTER
+        END
+        MENUITEM SEPARATOR
+        MENUITEM "删除(&D)",                   ID_MENUITEM_DELETE
+    END
+    POPUP "历史(LV)"
+    BEGIN
+        MENUITEM "打开(&O)",                   ID_MENUITEM_OPEN
+        MENUITEM SEPARATOR
+        MENUITEM "发送到剪贴板(&C)\tCtrl+C",  ID_MENUITEM_CLIPBOARD
+        MENUITEM "从剪贴板粘贴(&P)\tCtrl+V", ID_MENUITEM_PASTE
+        MENUITEM "添加到模板(&R)...\tCtrl+R", ID_MENUITEM_REGIST_ADD
+        MENUITEM "工具(&T)",                  ID_MENUITEM_TOOL_MENU
+        MENUITEM SEPARATOR
+        MENUITEM "上移(&U)\tAlt+↑",           ID_MENUITEM_UP
+        MENUITEM "下移(&D)\tAlt+↓",           ID_MENUITEM_DOWN
+        MENUITEM SEPARATOR
+        MENUITEM "新建(&N)...\tCtrl+N",        ID_MENUITEM_NEW_ITEM
+        MENUITEM "另存为(&S)...\tCtrl+S",     ID_MENUITEM_DATA_SAVE
+        MENUITEM SEPARATOR
+        MENUITEM "删除(&D)",                   ID_MENUITEM_DELETE
+    END
+    POPUP "模板(TV)"
+    BEGIN
+        MENUITEM "发送到剪贴板(&C)\tCtrl+C",  ID_MENUITEM_CLIPBOARD
+        MENUITEM "从剪贴板粘贴(&P)\tCtrl+V", ID_MENUITEM_PASTE
+        MENUITEM "工具(&T)",                  ID_MENUITEM_TOOL_MENU
+        MENUITEM SEPARATOR
+        MENUITEM "上移(&U)\tAlt+↑",           ID_MENUITEM_UP
+        MENUITEM "下移(&D)\tAlt+↓",           ID_MENUITEM_DOWN
+        MENUITEM SEPARATOR
+        MENUITEM "新建(&N)...\tCtrl+N",        ID_MENUITEM_NEW_ITEM
+        MENUITEM "新建文件夹(&F)",             ID_MENUITEM_CREATE_FOLDER
+        MENUITEM "另存为(&S)...\tCtrl+S",     ID_MENUITEM_DATA_SAVE
+        MENUITEM "热键设置(&H)...",            ID_MENUITEM_SET_HOTKEY
+        POPUP "设置(&O)"
+        BEGIN
+            MENUITEM "格式设置(&F)...",             ID_MENUITEM_SET_FORMAT
+            MENUITEM "过滤器设置(&L)...",           ID_MENUITEM_SET_FILTER
+        END
+        MENUITEM SEPARATOR
+        MENUITEM "创建副本(&R)...\tCtrl+R",   ID_MENUITEM_REGIST_ADD
+        MENUITEM "移动到(&M)...\tSCtrl+R",    ID_MENUITEM_REGIST_MOVE
+        MENUITEM SEPARATOR
+        MENUITEM "重命名(&R)",                 ID_MENUITEM_RENAME
+        MENUITEM "清除名称(&I)",              ID_MENUITEM_CLEAR_NAME
+        MENUITEM SEPARATOR
+        MENUITEM "删除(&D)",                   ID_MENUITEM_DELETE
+    END
+    POPUP "模板(LV)"
+    BEGIN
+        MENUITEM "打开(&O)",                   ID_MENUITEM_OPEN
+        MENUITEM SEPARATOR
+        MENUITEM "发送到剪贴板(&C)\tCtrl+C",  ID_MENUITEM_CLIPBOARD
+        MENUITEM "从剪贴板粘贴(&P)\tCtrl+V", ID_MENUITEM_PASTE
+        MENUITEM "工具(&T)",                  ID_MENUITEM_TOOL_MENU
+        MENUITEM SEPARATOR
+        MENUITEM "上移(&U)\tAlt+↑",           ID_MENUITEM_UP
+        MENUITEM "下移(&D)\tAlt+↓",           ID_MENUITEM_DOWN
+        MENUITEM SEPARATOR
+        MENUITEM "新建(&N)...\tCtrl+N",        ID_MENUITEM_NEW_ITEM
+        MENUITEM "新建文件夹(&F)",             ID_MENUITEM_CREATE_FOLDER
+        MENUITEM "另存为(&S)...\tCtrl+S",     ID_MENUITEM_DATA_SAVE
+        MENUITEM "热键设置(&H)...",            ID_MENUITEM_SET_HOTKEY
+        MENUITEM SEPARATOR
+        MENUITEM "创建副本(&R)...\tCtrl+R",   ID_MENUITEM_REGIST_ADD
+        MENUITEM "移动到(&M)...\tSCtrl+R",    ID_MENUITEM_REGIST_MOVE
+        MENUITEM SEPARATOR
+        MENUITEM "重命名(&R)",                 ID_MENUITEM_RENAME
+        MENUITEM "清除名称(&I)",              ID_MENUITEM_CLEAR_NAME
+        MENUITEM SEPARATOR
+        MENUITEM "删除(&D)",                   ID_MENUITEM_DELETE
+    END
+    POPUP "拖放"
+    BEGIN
+        MENUITEM "复制到此处(&C)",              ID_MENU_DGDP_COPY
+        MENUITEM "移动到此处(&M)",             ID_MENU_DGDP_MOVE
+        MENUITEM SEPARATOR
+        MENUITEM "取消(&L)",                   IDCANCEL
+    END
+END
+
+IDR_MENU_VIEWER MENU
+BEGIN
+    POPUP "文件(&F)"
+    BEGIN
+        MENUITEM "新建(&N)...\tCtrl+N",        ID_MENUITEM_NEW_ITEM
+        MENUITEM "另存为(&S)...\tCtrl+S",     ID_MENUITEM_DATA_SAVE
+        MENUITEM SEPARATOR
+        MENUITEM "保存状态(&T)\tSCtrl+S",     ID_MENUITEM_SAVE
+        MENUITEM SEPARATOR
+        MENUITEM "导入(&I)...",                ID_MENUITEM_IMPORT
+        MENUITEM "导出(&E)...",               ID_MENUITEM_EXPORT
+        MENUITEM SEPARATOR
+        MENUITEM "剪贴板监视(&W)",            ID_MENUITEM_WATCH
+        MENUITEM SEPARATOR
+        MENUITEM "关闭窗口(&C)",               ID_MENUITEM_CLOSE
+        MENUITEM "退出(&X)",                   ID_MENUITEM_EXIT
+    END
+    POPUP "编辑(&E)"
+    BEGIN
+        MENUITEM "发送到剪贴板(&C)\tCtrl+C",  ID_MENUITEM_CLIPBOARD
+        MENUITEM "从剪贴板粘贴(&P)\tCtrl+V", ID_MENUITEM_PASTE
+        MENUITEM "添加到模板(&R)...\tCtrl+R", ID_MENUITEM_REGIST_ADD
+        MENUITEM SEPARATOR
+        MENUITEM "上移(&U)\tAlt+↑",           ID_MENUITEM_UP
+        MENUITEM "下移(&D)\tAlt+↓",           ID_MENUITEM_DOWN
+        MENUITEM SEPARATOR
+        MENUITEM "删除(&D)",                   ID_MENUITEM_DELETE
+        MENUITEM SEPARATOR
+        MENUITEM "全选(&A)\tCtrl+A",           ID_MENUITEM_SELECT_ALL
+    END
+    POPUP "视图(&V)"
+    BEGIN
+        MENUITEM "工具栏(&T)",                ID_MENUITEM_SHOW_TOOLBAR
+        MENUITEM "状态栏(&S)",                ID_MENUITEM_SHOW_STATUSBAR
+        MENUITEM SEPARATOR
+        MENUITEM "格式(&F)",                   ID_MENUITEM_SHOW_FORMAT
+        MENUITEM "二进制(&B)",                ID_MENUITEM_SHOW_BIN
+        MENUITEM SEPARATOR
+        MENUITEM "选项(&O)...",                ID_MENUITEM_OPTION
+    END
+    POPUP "工具(&T)"
+    BEGIN
+        MENUITEM "工具设置(&O)...",            ID_MENUITEM_TOOL_SET
+        MENUITEM SEPARATOR
+    END
+    POPUP "帮助(&H)"
+    BEGIN
+        MENUITEM "关于(&A)...",                ID_MENUITEM_ABOUT
+    END
+END
+
+
+/////////////////////////////////////////////////////////////////////////////
+//
+// Dialog
+//
+
+IDD_DIALOG_SELECT_FOLDER DIALOG 0, 0, 232, 195
+STYLE DS_SETFONT | DS_MODALFRAME | WS_POPUP | WS_CAPTION | WS_SYSMENU
+CAPTION "浏览文件夹"
+FONT 9, "微软雅黑"
+BEGIN
+    LTEXT           "msg",IDC_STATIC_MSG,5,5,220,19
+    CONTROL         "Tree1",IDC_TREE,"SysTreeView32",TVS_HASBUTTONS | TVS_HASLINES | TVS_DISABLEDRAGDROP | TVS_SHOWSELALWAYS | WS_BORDER | WS_TABSTOP,5,25,220,145
+    DEFPUSHBUTTON   "确定",IDOK,120,175,50,14
+    PUSHBUTTON      "取消",IDCANCEL,175,175,50,14
+END
+
+IDD_DIALOG_SELECT_FORMAT DIALOGEX 0, 0, 227, 105
+STYLE DS_SETFONT | DS_MODALFRAME | WS_POPUP | WS_CAPTION | WS_SYSMENU
+EXSTYLE WS_EX_ACCEPTFILES
+CAPTION "新建项目"
+FONT 9, "微软雅黑", 0, 0, 0x1
+BEGIN
+    LTEXT           "添加格式(&A):",IDC_STATIC,5,5,115,10
+    COMBOBOX        IDC_COMBO_FORMAT,5,15,215,145,CBS_DROPDOWN | WS_VSCROLL | WS_TABSTOP
+    CONTROL         "读取文件(&R)",IDC_CHECK_FILE_READ,"Button",BS_AUTOCHECKBOX | WS_TABSTOP,5,40,185,10
+    LTEXT           "文件名(&F):",IDC_STATIC_FILE,5,55,115,9
+    EDITTEXT        IDC_EDIT_FILE,5,65,195,13,ES_AUTOHSCROLL
+    PUSHBUTTON      "...",IDC_BUTTON_FILE_SELECT,203,65,15,13
+    DEFPUSHBUTTON   "确定",IDOK,115,85,50,14
+    PUSHBUTTON      "取消",IDCANCEL,171,85,50,14
+END
+
+IDD_DIALOG_SET_HOTKEY DIALOG 0, 0, 125, 72
+STYLE DS_SETFONT | DS_MODALFRAME | WS_POPUP | WS_CAPTION | WS_SYSMENU
+CAPTION "热键设置"
+FONT 9, "微软雅黑"
+BEGIN
+    LTEXT           "热键(&H):",IDC_STATIC,10,5,75,10
+    CONTROL         "HotKey1",IDC_HOTKEY_ITEM,"msctls_hotkey32",WS_BORDER | WS_TABSTOP,10,15,70,15
+    CONTROL         "+ Win",IDC_CHECK_WIN,"Button",BS_AUTOCHECKBOX | WS_TABSTOP,85,17,31,11
+    CONTROL         "粘贴(&P)",IDC_CHECK_PASTE,"Button",BS_AUTOCHECKBOX | WS_TABSTOP,10,35,75,10
+    DEFPUSHBUTTON   "确定",IDOK,10,50,50,14
+    PUSHBUTTON      "取消",IDCANCEL,65,50,50,14
+END
+
+
+/////////////////////////////////////////////////////////////////////////////
+//
+// String Table
+//
+
+STRINGTABLE
+BEGIN
+    IDS_MENU_REGIST         "模板(&R)"
+    IDS_MENU_CANCEL         "取消(&C)"
+    IDS_MENU_EXIT           "退出(&X)"
+    IDS_MENU_VIEWER         "查看器(&V)..."
+    IDS_MENU_OPTION         "选项(&O)..."
+    IDS_MENU_CLIPBOARD_WATCH "剪贴板监视(&W)"
+    IDS_TREEITEM_CLIPBOARD  "剪贴板"
+    IDS_TREEITEM_HISTORY    "历史"
+    IDS_TREEITEM_REGIST     "模板"
+    IDS_TREEITEM_NEWFOLDER  "新建文件夹"
+END
+
+STRINGTABLE
+BEGIN
+    IDS_ERROR_END           "保存时发生错误。\n继续终止操作吗？"
+    IDS_ERROR_HOTKEY        "热键注册失败。\n请检查设置。"
+    IDS_ERROR_WINDOW_INIT   "窗口初始化失败。"
+    IDS_ERROR_FILENAME      "文件名不能包含以下字符：\n\t\\ / : , ; * ? \" \" < > |"
+    IDS_ERROR_FOLDERNAME    "指定的文件夹名称已存在。请指定其他名称。"
+END
+
+STRINGTABLE
+BEGIN
+    IDS_LISTCOLUMN_DATA     "数据"
+    IDS_LISTCOLUMN_SIZE     "大小"
+    IDS_LISTCOLUMN_DATE     "修改日期"
+    IDS_LISTCOLUMN_WINDOW   "窗口"
+    IDS_LISTCOLUMN_HOTKEY   "热键"
+END
+
+STRINGTABLE
+BEGIN
+    IDS_QUESTION_DELETE     "确定要删除所选项目吗？"
+    IDS_QUESTION_REPLACE    "已存在同名格式。\n确定要替换数据吗？"
+END
+
+STRINGTABLE
+BEGIN
+    IDS_DIALOG_ADDPOS       "请选择要添加项目的文件夹。"
+    IDS_DIALOG_COPYPOS      "请选择要复制模板的文件夹。"
+    IDS_DIALOG_MOVEPOS      "请选择要移动模板的文件夹。"
+    IDS_DIALOG_IMPORT       "请选择要添加导入项目的文件夹。"
+END
+
+STRINGTABLE
+BEGIN
+    IDS_VIEWER_COPYNAME     "副本 ～ %s"
+    IDS_VIEWER_COPYNAME_NUM "副本 (%d) ～ %s"
+    IDS_VIEWER_MENU_TOOL_NOTHING "(无)"
+END
+
+STRINGTABLE
+BEGIN
+    IDS_STATUSBAR_ITEM_CNT  "%d 个项目"
+    IDS_STATUSBAR_BYTES     "%d bytes"
+    IDS_STATUSBAR_KB        "%d KB"
+END
+
+STRINGTABLE
+BEGIN
+    ID_MENUITEM_CLIPBOARD_TB "发送到剪贴板"
+    ID_MENUITEM_PASTE_TB    "从剪贴板粘贴"
+    ID_MENUITEM_REGIST_ADD_TB "添加到模板"
+    ID_MENUITEM_NEW_ITEM_TB "新建"
+    ID_MENUITEM_DELETE_TB   "删除"
+    ID_MENUITEM_UP_TB       "上移"
+    ID_MENUITEM_DOWN_TB     "下移"
+END
+
+STRINGTABLE
+BEGIN
+    IDS_TEXT_MENU_UNDO      "撤销(&U)"
+    IDS_TEXT_MENU_REDO      "重做(&R)"
+    IDS_TEXT_MENU_CUT       "剪切(&T)"
+    IDS_TEXT_MENU_COPY      "复制(&C)"
+END
+
+STRINGTABLE
+BEGIN
+    IDS_TEXT_MENU_PASTE     "粘贴(&P)"
+    IDS_TEXT_MENU_DELETE    "删除(&D)"
+    IDS_TEXT_MENU_SELECT_ALL "全选(&A)"
+    IDS_TEXT_MENU_WORDWRAP  "自动换行(&W)"
+    IDS_TEXT_MENU_SELECT_FONT "字体(&F)..."
+END
+
+STRINGTABLE
+BEGIN
+    IDS_BITMAP_MENU_STRETCH "拉伸图像以适应窗口(&S)"
+    IDS_BITMAP_MENU_ZOOM_IN "放大(&I)\tCtrl+↑"
+    IDS_BITMAP_MENU_ZOOM_OUT "缩小(&O)\tCtrl+↓"
+END
+
+STRINGTABLE
+BEGIN
+    IDS_FILE_LIST_NAME      "文件名"
+    IDS_FILE_LIST_FOLDER    "文件夹"
+    IDS_FILE_LIST_TYPE      "类型"
+    IDS_FILE_LIST_TYPE_DEF  "文件"
+    IDS_FILE_MENU_OPEN      "打开(&O)"
+    IDS_FILE_MENU_ADD       "添加(&A)...\tCtrl+D"
+    IDS_FILE_MENU_DELETE    "解除(&U)"
+    IDS_FILE_DELETE_MSG     "确定要解除与所选文件的链接吗？"
+    IDS_FILE_MENU_COPY_FILE "复制文件名(&F)\tCtrl+C"
+    IDS_FILE_MENU_COPY_PATH "复制路径(&P)\tSCtrl+C"
+END
+
+STRINGTABLE
+BEGIN
+    IDS_BIN_MENU_UNDO       "撤销(&U)"
+    IDS_BIN_MENU_REDO       "重做(&R)"
+    IDS_BIN_MENU_LOCK       "锁定编辑(&L)"
+    IDS_BIN_MENU_FONT       "字体(&F)..."
+END
+
+STRINGTABLE
+BEGIN
+    IDS_DIALOG_EXPORT       "请选择要导出的文件夹。"
+END
+
+#endif    // 中文 (中国) resources
+/////////////////////////////////////////////////////////////////////////////
+
 
 #ifndef APSTUDIO_INVOKED
 /////////////////////////////////////////////////////////////////////////////
